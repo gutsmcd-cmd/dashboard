@@ -1,6 +1,6 @@
 ---
 guide: matsapphouse-promotion-guide
-version: 1.1-draft
+version: 1.2-draft
 date: 2026-12-02
 author: Grok Bot (for Mat McDaniel)
 status: DRAFT_AWAITING_MAT
@@ -26,7 +26,7 @@ rule: BOTS MUST NOT POST ANYTHING while approved_by is blank.
 
 4. **Three things that could trip us up** (checked Dec 2, 2026; Mat answered the six questions the same day):
 
-    1. Mat upgraded to **Suno Pro on Dec 2, 2026**. Songs made from then on can be used commercially. Songs made earlier on the free plan stay non-commercial: upgrading does not grant retroactive rights [7][8][29]. Those tracks are free to post for audience-building, but must be remade on Pro before monetizing. Bandcamp still bans music made wholly or substantially by AI [12]. Newgrounds does not allow games generated from an AI prompt [17].
+    1. Mat upgraded to **Suno Pro on Saturday, Nov 28, 2026**. Songs made on or after that date can be used commercially. Songs made earlier on the free plan stay non-commercial: upgrading does not grant retroactive rights [7][8][29]. Those earlier tracks are free to post for audience-building, but must be remade on Pro before monetizing. The Christmas rap Suno version (Nov 29–30) is covered. The older catalog songs are not. Bandcamp still bans music made wholly or substantially by AI [12]. Newgrounds does not allow games generated from an AI prompt [17].
     2. YouTube already treats AI-made music as something creators must disclose, and it also has an 'inauthentic content' rule for mass-produced videos [3][4].
     3. The public hub is **App House**, never the dashboard (it shows personal items).
 
@@ -56,7 +56,7 @@ rule: BOTS MUST NOT POST ANYTHING while approved_by is blank.
 4. App? On-device AI and extra download size stated.
 5. Link goes to App House, the item's own page, YouTube, SoundCloud or itch.io. Never the dashboard, never a private Drive link.
 6. No personal details, no children, no private items.
-7. Music? Existing catalog songs (made before the Dec 2, 2026 Suno Pro upgrade) may be posted non-monetized only. No store distribution and no monetization until a track is remade on Pro.
+7. Music? Suno tracks made on or after Nov 28, 2026 (including the Christmas rap) may later be monetized. Older Suno tracks may be posted non-monetized only, and must be remade on Pro before monetizing. No store distribution of a pre-Nov 28 Suno track.
 8. Science? The facts match the item's own fact-checked script or pack.
 9. Time matches the schedule in section 8; log entry written.
 
@@ -104,7 +104,7 @@ rule: BOTS MUST NOT POST ANYTHING while approved_by is blank.
 | 4 | **The Bot Family Theme Song (Extended)** (S01 + V02) | SoundCloud track, YouTube Short clip, Threads | Charming, instantly shows Mat's world, and it points to the sitcom episodes. | Cover art 800x800 or larger; AI disclosure in the description. | 40% |
 | 5 | **Science Moment: Why Is the Sky Blue?** (D06) | Pinterest, X/Threads, Instagram carousel; teacher-audience wording | A 2-minute classroom experiment is genuinely useful and free to share. | One cover image + 3 step images from the PDF. | 45% |
 
-**Seasonal add-on (approved):** *Christmas Rap: Hedwig Ruins Christmas (Almost)* (V16) may be promoted on social platforms from roughly Dec 10-24. The Suno track was made before Pro: remake on Pro before monetizing.
+**Seasonal add-on (approved):** *Christmas Rap: Hedwig Ruins Christmas (Almost)* (V16) may be promoted on social platforms from roughly Dec 10-24. The Suno version was made Nov 29–30, after the Pro upgrade, so it is commercially usable and needs no remake.
 
 **Wave 0 (before any post, after approval):** create/dress the free accounts with the brand kit and bios, and set the bio link to App House. This is setup, not posting.
 
@@ -114,7 +114,7 @@ rule: BOTS MUST NOT POST ANYTHING while approved_by is blank.
 |---|---|---|
 | Long music videos and episodes | **YouTube** (home base), later Facebook Page via link | Bandcamp (AI ban) |
 | 15-60 s clips of videos | **YouTube Shorts, TikTok, Instagram Reels, Facebook Reels** (same vertical file, native captions) | Reposting with another app's watermark |
-| Songs (audio only) | **SoundCloud**, **Audius**, plus the YouTube video | **Bandcamp** [12]; store distribution only for songs remade on Suno Pro [7][25][29] |
+| Songs (audio only) | **SoundCloud**, **Audius**, plus the YouTube video | **Bandcamp** [12]; store distribution only for Suno songs made or remade on Pro on or after Nov 28, 2026 [7][25][29] |
 | Browser games | **itch.io**, **Game Jolt**, **r/WebGames**, X | **Newgrounds** for AI-built games [17] |
 | Apps | **App House** (hub), short demo clips on Shorts/TikTok/Reels, X/Threads/Bluesky posts, careful Reddit posts | Google Play until Mat pays the fee [26] |
 | Printables, packs, wallpapers, science cards | **Pinterest**, Instagram carousels, X/Threads | pixiv and DeviantArt are optional later for the Marbling pack |
@@ -142,16 +142,16 @@ Numbers below are only ones I found on the cited page. [S] = secondary source (a
 | **Bandcamp** | Free. | **Not for us:** music generated wholly or in substantial part by AI is not permitted [12]. | skip |
 | **Newgrounds** | Free. | **Not for us yet:** games generated from an AI prompt, AI thumbnails, and AI art/audio in their portals are not allowed; AI-assisted work must be disclosed [17][S]. I could not open the Newgrounds wiki (it blocked my fetch). | skip |
 | **pixiv / DeviantArt** | Free. | pixiv requires the 'AI-generated work' flag, and mismatched flags are prohibited since March 2026 [27]. | optional later |
-| **RouteNote Free** (streaming stores) | Free; 85% of net revenue [25]. | Accepts AI music with disclosure and commercial rights; no artist imitation [25]. | **Later**, and only for songs made (or remade) on Suno Pro after Dec 2, 2026. |
+| **RouteNote Free** (streaming stores) | Free; 85% of net revenue [25]. | Accepts AI music with disclosure and commercial rights; no artist imitation [25]. | **Later**, and only for songs made (or remade) on Suno Pro on or after Nov 28, 2026. |
 | **Google Play** | **US$25 one-time**; new personal accounts need a closed test with at least 12 testers for 14 days [26]. | Not free, so it is outside this plan. | n/a |
 
 ## 7. AI, music and kids: the special rules
 
 **Music and Suno (important for later money).**
 
-1. Mat upgraded to **Suno Pro on Dec 2, 2026**. Songs made from then on, and downloaded while subscribed, carry commercial rights (kept even after cancelling) [9][10].
+1. Mat upgraded to **Suno Pro on Saturday, Nov 28, 2026**. Songs made on or after that date, and downloaded while subscribed, carry commercial rights (kept even after cancelling) [9][10].
 2. Songs made earlier on the **free** plan stay non-commercial. Subscribing does **not** grant retroactive commercial rights [29][7][8]. Those tracks may be posted to build an audience, but must be **remade on Pro before monetizing** (no store distribution, no YouTube monetization, no selling).
-3. Every existing catalog song (S01-S09) and the Christmas rap song were made before that upgrade. Treat them as pre-Pro, including Treblo and Study Songs until a tool is confirmed. Flag: remake on Pro before monetizing.
+3. Date check (dashboard git history; McReel festival notes where they exist): the **Christmas rap** Suno version was switched in on Nov 29 (commit f0c3ceb, 21:55 JST) and went public on YouTube on Nov 30, so it is commercially usable and needs no remake. **S01** first appeared Nov 10. **S02–S09** first appeared Oct 16 (related videos mid-Oct). All of those predate Nov 28. None needed a 'check date' flag. S02–S05 are labelled Treblo, not Suno, so the Suno remake rule does not apply (McReel's Oct 17, 2026 review of Treblo terms said free-tier outputs may be used commercially; re-check Treblo terms before monetizing). S01 and S06–S09 have an unconfirmed tool: if they are Suno, remake on Pro before monetizing.
 4. Bandcamp still bans music made wholly or substantially by AI, even after a remake [12].
 
 **Disclosure wording.** Use the same honest line everywhere (section 9). On YouTube, every music video has AI-made music as its main focus, so the 'AI use' answer should be **Yes** [3]. McCompetitor: audit the 17 existing uploads once and flag any where it is off (I cannot see Studio settings).
@@ -360,22 +360,22 @@ Source: the dashboard repo at commit cbe898c and the App House data, Dec 2, 2026
 | V13 | The Octopus Mind (rough cut, Glass Bells music) | Video | NOT READY | when ready | none | Rough cut on private Drive, unreleased music. | - |
 | V14 | The Octopus Mind (rough cut, Tender Currents music) | Video | NOT READY | when ready | none | Rough cut on private Drive, unreleased music. | - |
 | V15 | One Little Domino (kids animated story) | Video | NEEDS OK | after Mat's OK | YT only, set 'Made for kids' correctly | Kid-facing. YouTube requires the audience setting to be set accurately; no TikTok/IG push. Mat to confirm. | https://www.youtube.com/watch?v=ze-DHY9A5-c |
-| V16 | Christmas Rap: Hedwig Ruins Christmas (Almost) | Video | READY | seasonal (Dec 10-24) | YT (live) + SH TT IG FB X (Dec 10-24) | Mat approved seasonal social promotion (Dec 10-24). Soft-toy names appear only in the cover title. Suno track was made before the Dec 2 Pro upgrade: remake on Pro before monetizing. | https://www.youtube.com/watch?v=-Zy1vvNOac8 |
+| V16 | Christmas Rap: Hedwig Ruins Christmas (Almost) | Video | READY | seasonal (Dec 10-24) | YT (live) + SH TT IG FB X (Dec 10-24) | Mat approved seasonal social promotion (Dec 10-24). Soft-toy names appear only in the cover title. Suno version was cut in on Nov 29–30 (dashboard commit f0c3ceb, Nov 29 21:55 JST), after the Nov 28 Pro upgrade: commercially usable, no remake needed. | https://www.youtube.com/watch?v=-Zy1vvNOac8 |
 | V17 | Miss You, Love You, Mwah (Version 3) | Video | PRIVATE | never | do not promote | Personal video for Rie. Leave its YouTube visibility as it is; bots do not promote it. | https://www.youtube.com/watch?v=sI7sGiz2El0 |
 | V18 | Miss You, Love You, Mwah (Version 2) | Video | PRIVATE | never | do not promote | Personal video for Rie. Leave its YouTube visibility as it is; bots do not promote it. | https://www.youtube.com/watch?v=J6SsTKsWFSg |
 | V19 | Sire and Domina | Video | PRIVATE | never | do not promote | Personal 'Miss You, Love You, Mwah!' video for Rie. Leave its YouTube visibility as it is; bots do not promote it. | https://www.youtube.com/watch?v=x8-wiqVTCVU |
 | V20 | Obsessed with The Guest | Video | PRIVATE | never | none | Private crossover story (fan-made, Drive only). Do not post. | - |
 | V21 | Oct 15: A Real Transformer? (Roadster dream story) | Video | NEEDS OK | after Mat's OK | YT (live) | Story video that touches a real company/person. Mat to confirm it is fine to push. | https://www.youtube.com/watch?v=MSKhL4KTNlQ |
 | V22 | The Hugging Face Attack: The Complete Story | Video | NEEDS OK | after Mat's OK | YT (live) | Names a real company in a story. Facts must be checked before any promotion. | https://www.youtube.com/watch?v=4Va8Bd3mWnw |
-| S01 | The Bot Family Theme Song (Extended) | Song | READY | 1 (wk 1-2) | SC AU + video V02 | Free to post for audience-building. Made before the Dec 2, 2026 Suno Pro upgrade: remake on Pro before monetizing. | https://gutsmcd-cmd.github.io/dashboard/media/the-bot-family-theme-song-extended.mp3 |
-| S02 | Steel That Learned to Walk: Red Light, Teal Light (Treblo) | Song | READY | 2 (wk 3-8) | SC AU + video V04 | Free to post for audience-building. Made before the Dec 2, 2026 Suno Pro upgrade: remake on Pro before monetizing (treat as pre-Pro even if the tool is unconfirmed). | https://gutsmcd-cmd.github.io/dashboard/media/steel-that-learned-to-walk-red-light-teal-light.mp3 |
-| S03 | Steel That Learned to Walk: The Dream Won't Stop (Treblo) | Song | READY | 2 (wk 3-8) | SC AU + video V05 | Free to post for audience-building. Made before the Dec 2, 2026 Suno Pro upgrade: remake on Pro before monetizing (treat as pre-Pro even if the tool is unconfirmed). | https://gutsmcd-cmd.github.io/dashboard/media/steel-that-learned-to-walk-the-dream-won-t-stop.mp3 |
-| S04 | Night Shift in Your Head: Fire Together, Wire Together (Treblo) | Song | READY | 2 (wk 3-8) | SC AU + video V06 | Neuroscience song. Free to post for audience-building. Made before the Dec 2, 2026 Suno Pro upgrade: remake on Pro before monetizing (treat as pre-Pro even if the tool is unconfirmed). | https://gutsmcd-cmd.github.io/dashboard/media/night-shift-in-your-head-fire-together-wire-togeth.mp3 |
-| S05 | Night Shift in Your Head: Eighty-Six Billion Stars (Treblo) | Song | READY | 1 (wk 1-2) | SC AU + video V03 | Neuroscience song. Free to post for audience-building. Made before the Dec 2, 2026 Suno Pro upgrade: remake on Pro before monetizing (treat as pre-Pro even if the tool is unconfirmed). | https://gutsmcd-cmd.github.io/dashboard/media/night-shift-in-your-head-eighty-six-billion-stars.mp3 |
-| S06 | Pink and Green (Study Songs) | Song | READY | 2 (wk 3-8) | SC AU + video V07 | Brand theme song, English + Japanese lyrics. Free to post for audience-building. Made before the Dec 2, 2026 Suno Pro upgrade: remake on Pro before monetizing (treat as pre-Pro even if the tool is unconfirmed). | https://gutsmcd-cmd.github.io/dashboard/media/pink-and-green-study-songs.mp3 |
-| S07 | Osaka Night Run (Study Songs) | Song | READY | 3 (wk 9+) | SC AU | Osaka-themed; good for Japan-based listeners. Free to post for audience-building. Made before the Dec 2, 2026 Suno Pro upgrade: remake on Pro before monetizing (treat as pre-Pro even if the tool is unconfirmed). | https://gutsmcd-cmd.github.io/dashboard/media/osaka-night-run-study-songs.mp3 |
-| S08 | The Mc Family (Study Songs) | Song | READY | 3 (wk 9+) | SC AU | Family-of-bots call-and-response song; niche, best for existing fans. Free to post for audience-building. Made before the Dec 2, 2026 Suno Pro upgrade: remake on Pro before monetizing (treat as pre-Pro even if the tool is unconfirmed). | https://gutsmcd-cmd.github.io/dashboard/media/the-mc-family-study-songs.mp3 |
-| S09 | Lost Media Hunter (Study Songs) | Song | READY | 3 (wk 9+) | SC AU | About searching for lost TV and film; niche hobby audience. Free to post for audience-building. Made before the Dec 2, 2026 Suno Pro upgrade: remake on Pro before monetizing (treat as pre-Pro even if the tool is unconfirmed). | https://gutsmcd-cmd.github.io/dashboard/media/lost-media-hunter-study-songs.mp3 |
+| S01 | The Bot Family Theme Song (Extended) | Song | READY | 1 (wk 1-2) | SC AU + video V02 | First on the dashboard Nov 10, 2026 (before the Nov 28 Pro upgrade). Free to post for audience-building. Remake on Pro before monetizing (if this is a Suno track). | https://gutsmcd-cmd.github.io/dashboard/media/the-bot-family-theme-song-extended.mp3 |
+| S02 | Steel That Learned to Walk: Red Light, Teal Light (Treblo) | Song | READY | 2 (wk 3-8) | SC AU + video V04 | Treblo, not Suno. First on the dashboard Oct 16, 2026 (videos from mid-Oct), before the Nov 28 Pro upgrade. The Suno remake rule does not apply. McReel's Oct 17, 2026 review of Treblo terms said free-tier outputs may be used commercially; re-check Treblo terms before monetizing. | https://gutsmcd-cmd.github.io/dashboard/media/steel-that-learned-to-walk-red-light-teal-light.mp3 |
+| S03 | Steel That Learned to Walk: The Dream Won't Stop (Treblo) | Song | READY | 2 (wk 3-8) | SC AU + video V05 | Treblo, not Suno. First on the dashboard Oct 16, 2026 (videos from mid-Oct), before the Nov 28 Pro upgrade. The Suno remake rule does not apply. McReel's Oct 17, 2026 review of Treblo terms said free-tier outputs may be used commercially; re-check Treblo terms before monetizing. | https://gutsmcd-cmd.github.io/dashboard/media/steel-that-learned-to-walk-the-dream-won-t-stop.mp3 |
+| S04 | Night Shift in Your Head: Fire Together, Wire Together (Treblo) | Song | READY | 2 (wk 3-8) | SC AU + video V06 | Neuroscience song. Treblo, not Suno. First on the dashboard Oct 16, 2026 (videos from mid-Oct), before the Nov 28 Pro upgrade. The Suno remake rule does not apply. McReel's Oct 17, 2026 review of Treblo terms said free-tier outputs may be used commercially; re-check Treblo terms before monetizing. | https://gutsmcd-cmd.github.io/dashboard/media/night-shift-in-your-head-fire-together-wire-togeth.mp3 |
+| S05 | Night Shift in Your Head: Eighty-Six Billion Stars (Treblo) | Song | READY | 1 (wk 1-2) | SC AU + video V03 | Neuroscience song. Treblo, not Suno. First on the dashboard Oct 16, 2026 (videos from mid-Oct), before the Nov 28 Pro upgrade. The Suno remake rule does not apply. McReel's Oct 17, 2026 review of Treblo terms said free-tier outputs may be used commercially; re-check Treblo terms before monetizing. | https://gutsmcd-cmd.github.io/dashboard/media/night-shift-in-your-head-eighty-six-billion-stars.mp3 |
+| S06 | Pink and Green (Study Songs) | Song | READY | 2 (wk 3-8) | SC AU + video V07 | Brand theme song, English + Japanese lyrics. Free to post for audience-building. First on the dashboard Oct 16, 2026 (before the Nov 28 Pro upgrade). Tool not confirmed. Free to post for audience-building. If this is a Suno track, remake on Pro before monetizing. | https://gutsmcd-cmd.github.io/dashboard/media/pink-and-green-study-songs.mp3 |
+| S07 | Osaka Night Run (Study Songs) | Song | READY | 3 (wk 9+) | SC AU | Osaka-themed; good for Japan-based listeners. Free to post for audience-building. First on the dashboard Oct 16, 2026 (before the Nov 28 Pro upgrade). Tool not confirmed. Free to post for audience-building. If this is a Suno track, remake on Pro before monetizing. | https://gutsmcd-cmd.github.io/dashboard/media/osaka-night-run-study-songs.mp3 |
+| S08 | The Mc Family (Study Songs) | Song | READY | 3 (wk 9+) | SC AU | Family-of-bots call-and-response song; niche, best for existing fans. Free to post for audience-building. First on the dashboard Oct 16, 2026 (before the Nov 28 Pro upgrade). Tool not confirmed. Free to post for audience-building. If this is a Suno track, remake on Pro before monetizing. | https://gutsmcd-cmd.github.io/dashboard/media/the-mc-family-study-songs.mp3 |
+| S09 | Lost Media Hunter (Study Songs) | Song | READY | 3 (wk 9+) | SC AU | About searching for lost TV and film; niche hobby audience. Free to post for audience-building. First on the dashboard Oct 16, 2026 (before the Nov 28 Pro upgrade). Tool not confirmed. Free to post for audience-building. If this is a Suno track, remake on Pro before monetizing. | https://gutsmcd-cmd.github.io/dashboard/media/lost-media-hunter-study-songs.mp3 |
 | S10 | Narrator voice samples (all 14) | Song | NOT READY | when ready | none | Internal voice test file, not a song. | https://gutsmcd-cmd.github.io/dashboard/media/narrator-voice-samples-all-14.mp3 |
 | G01 | Cube Drop: Kernelport (v1.0) | Game | READY | 2 (wk 3-8) | IT GJ RD(r/WebGames) X | 5 games in one: racer, platformer, shooter, fighter + Packet Catch. Phone touch pad and controllers, medals, offline zip. Easy mode by default. | https://gutsmcd-cmd.github.io/dashboard/apps/cube-drop/ |
 | G02 | Neon Skyway (v1.2) | Game | READY | 1 (wk 1-2) | IT GJ RD(r/WebGames) X | 30 tracks, fall off the edges, Insane Mode, keyboard or gamepad. | https://gutsmcd-cmd.github.io/dashboard/apps/neon-skyway/ |
@@ -497,7 +497,7 @@ Source: the dashboard repo at commit cbe898c and the App House data, Dec 2, 2026
 
 These were Mat's answers to the six questions in v1. They are now locked. The guide is still a draft: `approved_by` stays blank until Mat gives final approval.
 
-1. **Suno.** Mat upgraded to Suno Pro on Dec 2, 2026. New songs can be used commercially. Songs made earlier on the free plan stay non-commercial (Suno does not grant retroactive rights [29]). Post them to build an audience; remake on Pro before monetizing.
+1. **Suno.** Mat upgraded to Suno Pro on Saturday, Nov 28, 2026. Songs made on or after that date can be used commercially. Songs made earlier on the free plan stay non-commercial (Suno does not grant retroactive rights [29]). Post those earlier tracks to build an audience; remake on Pro before monetizing. The Christmas rap (Nov 29–30) is covered; S01 and S06–S09 predate Nov 28.
 2. **Public hub.** App House (https://gutsmcd-cmd.github.io/app-house-site/) is the public hub. The dashboard is never linked publicly.
 3. **Names.** The YouTube channel stays **M@ Land**. Use **matsapphouse** on all the new platforms.
 4. **Rie videos on YouTube** (Miss You, Love You, Mwah Versions 2 and 3, and Sire and Domina). Leave their visibility as it is. Bots still do not promote them.
@@ -545,7 +545,7 @@ These were Mat's answers to the six questions in v1. They are now locked. The gu
 5. The 'odds' in section 4 and the time windows in section 8 are my judgement, not measured results.
 6. I did not post anything, contact anyone, or open any account.
 7. The App House apps with no live/unpublished tag: I did not open or test them (their web pages do load).
-8. Whether Treblo and Study Songs tracks were made on Suno. Until confirmed, treat every existing catalog song as pre-Pro and remake on Pro before monetizing.
+8. S02–S05 are labelled Treblo on the dashboard; I did not re-check Treblo terms on Dec 2 (McReel last reviewed them Oct 17, 2026). S01 and S06–S09 have an unconfirmed tool.
 
 ## 14. Keeping this guide true
 
