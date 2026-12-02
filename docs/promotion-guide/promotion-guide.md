@@ -1,6 +1,6 @@
 ---
 guide: matsapphouse-promotion-guide
-version: 1.0-draft
+version: 1.1-draft
 date: 2026-12-02
 author: Grok Bot (for Mat McDaniel)
 status: DRAFT_AWAITING_MAT
@@ -20,23 +20,23 @@ rule: BOTS MUST NOT POST ANYTHING while approved_by is blank.
 
 1. **What this is:** one shared playbook. For each of Mat's 147 things it says whether it can be promoted, where (free platforms only), roughly when, and what to say.
 
-2. **Status of the 147 items:** READY to post **55 (37%)**, NEEDS Mat's OK **44 (30%)**, NOT READY **36 (24%)**, PRIVATE **12 (8%)**. The full table is in section 11.
+2. **Status of the 147 items:** READY to post **57 (39%)**, NEEDS Mat's OK **39 (27%)**, NOT READY **39 (27%)**, PRIVATE **12 (8%)**. The full table is in section 11.
 
-3. **Best first moves** (section 4): Neon Skyway, the *Eighty-Six Billion Stars* clip, the Animal Senses app + printable, the Bot Family theme song, and the *Why Is the Sky Blue?* classroom card.
+3. **Best first moves** (section 4): Neon Skyway, the *Eighty-Six Billion Stars* clip, the Animal Senses app + printable, the Bot Family theme song, and the *Why Is the Sky Blue?* classroom card. Seasonal add-on: Christmas Rap, Dec 10-24.
 
-4. **Three things that could trip us up** (all checked live on Dec 2, 2026):
+4. **Three things that could trip us up** (checked Dec 2, 2026; Mat answered the six questions the same day):
 
-    1. Suno's free plan allows non-commercial use only, so songs made on it cannot be monetized later [7][8]. Bandcamp bans music made wholly or substantially by AI [12]. Newgrounds does not allow games generated from an AI prompt [17].
+    1. Mat upgraded to **Suno Pro on Dec 2, 2026**. Songs made from then on can be used commercially. Songs made earlier on the free plan stay non-commercial: upgrading does not grant retroactive rights [7][8][29]. Those tracks are free to post for audience-building, but must be remade on Pro before monetizing. Bandcamp still bans music made wholly or substantially by AI [12]. Newgrounds does not allow games generated from an AI prompt [17].
     2. YouTube already treats AI-made music as something creators must disclose, and it also has an 'inauthentic content' rule for mass-produced videos [3][4].
-    3. The dashboard shows personal items (Rie's gifts, family files, private Drive videos). The public hub should be **App House**, not the dashboard (Q2).
+    3. The public hub is **App House**, never the dashboard (it shows personal items).
 
-5. **Six yes/no questions for Mat** are in section 12. Everything else can start once Mat says approved.
+5. **Locked decisions** are in section 12. The guide is still a draft: nothing is posted until Mat gives final approval.
 
 ## 2. Rules every bot follows
 
 1. **Approval gate.** Nothing is posted until `approved_by` (top of this file) is filled in. After that: READY items may be posted in wave order; NEEDS OK items need Mat's yes for that item (send as a yes/no through McNanny's daily ~8pm JST batch); PRIVATE items are never posted; NOT READY items wait.
 2. **Free only.** Free accounts, free tools, no ads, no boosting, no paid tiers, no paid link shorteners. Google Play costs a one-time US$25 [26], so it is *not* part of this plan until Mat chooses to pay.
-3. **One identity.** Public name and handle: **matsapphouse**. Use the brand kit (D19) and the bios in section 9. YouTube already has a channel called 'M@ Land' (Q3).
+3. **One identity.** Public name and handle: **matsapphouse** on all new platforms. The existing YouTube channel **M@ Land** stays the main YouTube home. Use the brand kit (D19) and the bios in section 9.
 4. **Say it's AI-assisted, every time.** Add the disclosure line from section 9 to every post and tick each platform's own AI toggle when it exists (table in section 6).
 5. **Plain English names.** Use the names in this table (Breathe, Color Mix, Count Once). Never post romanized Japanese file names such as iki-wo-suu or iroawase.
 6. **Apps with on-device AI** must say so and give the extra download size, in the post and on the listing. The sizes are in the table (section 11) and section 7.
@@ -56,7 +56,7 @@ rule: BOTS MUST NOT POST ANYTHING while approved_by is blank.
 4. App? On-device AI and extra download size stated.
 5. Link goes to App House, the item's own page, YouTube, SoundCloud or itch.io. Never the dashboard, never a private Drive link.
 6. No personal details, no children, no private items.
-7. Music? Check the answer to Q1 (Suno plan). Until it is 'yes, paid plan', no streaming-store distribution and no monetization.
+7. Music? Existing catalog songs (made before the Dec 2, 2026 Suno Pro upgrade) may be posted non-monetized only. No store distribution and no monetization until a track is remade on Pro.
 8. Science? The facts match the item's own fact-checked script or pack.
 9. Time matches the schedule in section 8; log entry written.
 
@@ -67,7 +67,7 @@ rule: BOTS MUST NOT POST ANYTHING while approved_by is blank.
 | **Elon McCompetitor** | Owns public posting. Takes READY items in wave order, builds each post from the copy bank (section 10), runs the pre-post checklist, posts from the matsapphouse accounts, logs it. Prepares festival submissions (checking each festival's rules on public posting first). Sends NEEDS OK items to Mat as yes/no via McNanny. | Post anything while `approved_by` is blank; post NEEDS OK, NOT READY or PRIVATE items; send messages instead of drafting them. |
 | **Elon McReel** | Makes the vertical clips (9:16, up to 60 s, burned-in English captions, Japanese where it exists) from READY videos; makes thumbnails; ensures new videos are uploaded with the AI-use setting on and the right 'made for kids' answer; proposes new rows for new videos. | Re-cut or republish Rie videos; change an item's status. |
 | **Elon McApp** | Keeps App House accurate: every public app page shows AI use and extra download size; confirms the 23 App House entries with no live/unpublished tag; adds a 'Watch / Listen / Play' strip to App House that links to YouTube, SoundCloud and itch.io; writes one-line plain-English blurbs for apps that lack one. | Publish apps that are 'not yet published' without Mat's OK. |
-| **Elon McGamer** | Repackages browser games as itch.io ZIPs (the Godot games need the shared engine files bundled, because they currently load them from a sibling folder); makes 3-5 screenshots and a short GIF per game; writes a 2-line 'what is it' and content notes; confirms which parts are AI-made; plays each game start-to-finish before launch. | Launch Alley Quest (v0.3) or the spooky games without Mat's OK. |
+| **Elon McGamer** | Repackages browser games as itch.io ZIPs (the Godot games need the shared engine files bundled, because they currently load them from a sibling folder); makes 3-5 screenshots and a short GIF per game; writes a 2-line 'what is it' and content notes; confirms which parts are AI-made; plays each game start-to-finish before launch. | Launch Alley Quest (v0.3), or Night Audit, Vine Night or Last Copy (those three are on hold). |
 | **Grok Bot** | Owns this guide: updates statuses when the dashboard changes, publishes new versions that replace old ones, refreshes the platform rules monthly. | Let two versions of the guide disagree. |
 | **Elon McNanny** | Carries Mat's yes/no approvals in the daily ~8pm JST batch and returns the answers to the right bot. | Batch anything urgent or sensitive. |
 | **Writing Bot / Researchy** (on request) | Fact-check science lines and polish copy in Mat's warm voice. | Add claims that cannot be sourced. |
@@ -76,21 +76,21 @@ rule: BOTS MUST NOT POST ANYTHING while approved_by is blank.
 
 | Status | Meaning | Items | Share |
 |---|---|---|---|
-| READY | Public or safe to share, passes the platform rules in this guide. Can post in wave order once Mat approves the guide. | 55 | 37% |
-| NEEDS OK | Sensitive, kid-facing, personal, spooky, or not verified. Needs Mat's yes for that item first. | 44 | 30% |
-| NOT READY | Unfinished, untested, internal, or not published yet. Wait. | 36 | 24% |
+| READY | Public or safe to share, passes the platform rules in this guide. Can post in wave order once Mat approves the guide. | 57 | 39% |
+| NEEDS OK | Sensitive, kid-facing, personal, spooky, or not verified. Needs Mat's yes for that item first. | 39 | 27% |
+| NOT READY | Unfinished, untested, internal, or not published yet. Wait. | 39 | 27% |
 | PRIVATE | Personal or private. Never promote. | 12 | 8% |
 | **Total** | | **147** | 100% |
 
 | Type | READY | NEEDS OK | NOT READY | PRIVATE | Total |
 |---|---|---|---|---|---|
-| Videos | 11 | 5 | 2 | 4 | 22 |
+| Videos | 12 | 4 | 2 | 4 | 22 |
 | Songs | 9 | 0 | 1 | 0 | 10 |
-| Games | 2 | 4 | 1 | 0 | 7 |
+| Games | 3 | 0 | 4 | 0 | 7 |
 | Apps and sites | 18 | 33 | 23 | 5 | 79 |
 | Printables, packs and docs | 15 | 2 | 9 | 3 | 29 |
 
-*Why NEEDS OK is large:* 23 of the 44 are App House apps that have no live/unpublished tag on the dashboard. They are probably fine; they just need a quick working check and one yes from Mat as a batch. *Counting notes:* the Photoroom library (14 packs, about 318 files) is one item; apps listed in both 'My sites' and 'Apps' on the dashboard are counted once.
+*Why NEEDS OK is large:* 23 of the 39 are App House apps that have no live/unpublished tag on the dashboard. They are probably fine; they just need a quick working check and one yes from Mat as a batch. *Counting notes:* the Photoroom library (14 packs, about 318 files) is one item; apps listed in both 'My sites' and 'Apps' on the dashboard are counted once.
 
 ### Top 5 recommended first posts
 
@@ -104,7 +104,7 @@ rule: BOTS MUST NOT POST ANYTHING while approved_by is blank.
 | 4 | **The Bot Family Theme Song (Extended)** (S01 + V02) | SoundCloud track, YouTube Short clip, Threads | Charming, instantly shows Mat's world, and it points to the sitcom episodes. | Cover art 800x800 or larger; AI disclosure in the description. | 40% |
 | 5 | **Science Moment: Why Is the Sky Blue?** (D06) | Pinterest, X/Threads, Instagram carousel; teacher-audience wording | A 2-minute classroom experiment is genuinely useful and free to share. | One cover image + 3 step images from the PDF. | 45% |
 
-**Bonus, only if Mat says yes (Q5):** *Christmas Rap: Hedwig Ruins Christmas (Almost)* (V16) is already public on YouTube and is seasonal, so the useful window is roughly Dec 10-24.
+**Seasonal add-on (approved):** *Christmas Rap: Hedwig Ruins Christmas (Almost)* (V16) may be promoted on social platforms from roughly Dec 10-24. The Suno track was made before Pro: remake on Pro before monetizing.
 
 **Wave 0 (before any post, after approval):** create/dress the free accounts with the brand kit and bios, and set the bio link to App House. This is setup, not posting.
 
@@ -114,7 +114,7 @@ rule: BOTS MUST NOT POST ANYTHING while approved_by is blank.
 |---|---|---|
 | Long music videos and episodes | **YouTube** (home base), later Facebook Page via link | Bandcamp (AI ban) |
 | 15-60 s clips of videos | **YouTube Shorts, TikTok, Instagram Reels, Facebook Reels** (same vertical file, native captions) | Reposting with another app's watermark |
-| Songs (audio only) | **SoundCloud**, **Audius**, plus the YouTube video | **Bandcamp** [12], store distribution until Suno plan is confirmed [7][25] |
+| Songs (audio only) | **SoundCloud**, **Audius**, plus the YouTube video | **Bandcamp** [12]; store distribution only for songs remade on Suno Pro [7][25][29] |
 | Browser games | **itch.io**, **Game Jolt**, **r/WebGames**, X | **Newgrounds** for AI-built games [17] |
 | Apps | **App House** (hub), short demo clips on Shorts/TikTok/Reels, X/Threads/Bluesky posts, careful Reddit posts | Google Play until Mat pays the fee [26] |
 | Printables, packs, wallpapers, science cards | **Pinterest**, Instagram carousels, X/Threads | pixiv and DeviantArt are optional later for the Marbling pack |
@@ -142,17 +142,17 @@ Numbers below are only ones I found on the cited page. [S] = secondary source (a
 | **Bandcamp** | Free. | **Not for us:** music generated wholly or in substantial part by AI is not permitted [12]. | skip |
 | **Newgrounds** | Free. | **Not for us yet:** games generated from an AI prompt, AI thumbnails, and AI art/audio in their portals are not allowed; AI-assisted work must be disclosed [17][S]. I could not open the Newgrounds wiki (it blocked my fetch). | skip |
 | **pixiv / DeviantArt** | Free. | pixiv requires the 'AI-generated work' flag, and mismatched flags are prohibited since March 2026 [27]. | optional later |
-| **RouteNote Free** (streaming stores) | Free; 85% of net revenue [25]. | Accepts AI music with disclosure and commercial rights; no artist imitation [25]. | **Later**, and only for songs made on a paid Suno plan. |
+| **RouteNote Free** (streaming stores) | Free; 85% of net revenue [25]. | Accepts AI music with disclosure and commercial rights; no artist imitation [25]. | **Later**, and only for songs made (or remade) on Suno Pro after Dec 2, 2026. |
 | **Google Play** | **US$25 one-time**; new personal accounts need a closed test with at least 12 testers for 14 days [26]. | Not free, so it is outside this plan. | n/a |
 
 ## 7. AI, music and kids: the special rules
 
 **Music and Suno (important for later money).**
 
-1. Songs made on Suno's **free** plan are for personal, non-commercial use and cannot be monetized; they may be shared with a Suno link [7][8][10].
-2. Songs made while on **Pro or Premier** and downloaded then carry commercial rights, even after cancelling [9][10]. From Sept 2026 the free plan has up to 7 lifetime trial downloads, with no commercial rights [11].
-3. So until Mat answers Q1: post music **non-monetized only**, never sell it, never send it to streaming stores, and never turn on YouTube monetization for it.
-4. I do not know which tool made 'Treblo' and 'Study Songs' tracks or which plan was used. That is part of Q1.
+1. Mat upgraded to **Suno Pro on Dec 2, 2026**. Songs made from then on, and downloaded while subscribed, carry commercial rights (kept even after cancelling) [9][10].
+2. Songs made earlier on the **free** plan stay non-commercial. Subscribing does **not** grant retroactive commercial rights [29][7][8]. Those tracks may be posted to build an audience, but must be **remade on Pro before monetizing** (no store distribution, no YouTube monetization, no selling).
+3. Every existing catalog song (S01-S09) and the Christmas rap song were made before that upgrade. Treat them as pre-Pro, including Treblo and Study Songs until a tool is confirmed. Flag: remake on Pro before monetizing.
+4. Bandcamp still bans music made wholly or substantially by AI, even after a remake [12].
 
 **Disclosure wording.** Use the same honest line everywhere (section 9). On YouTube, every music video has AI-made music as its main focus, so the 'AI use' answer should be **Yes** [3]. McCompetitor: audit the 17 existing uploads once and flag any where it is off (I cannot see Studio settings).
 
@@ -211,16 +211,16 @@ Numbers below are only ones I found on the cited page. [S] = secondary source (a
 
 **Order of work:** Wave 0 setup, then Wave 1 (weeks 1-2: the 8 items in the Wave column), Wave 2 (weeks 3-8), Wave 3 (week 9 onward). Reddit: at most one promotional post per subreddit per month [24].
 
-**Seasonal:** Christmas Rap, Dec 10-24 (needs Q5). Check the Osaka sky printables are for the current month before posting.
+**Seasonal:** Christmas Rap, Dec 10-24 (approved). Check the Osaka sky printables are for the current month before posting.
 
 ## 9. Cross-promotion plan and house copy
 
-1. **Hub:** App House, https://gutsmcd-cmd.github.io/app-house-site/ . Every bio and every post that links anywhere links here first. The old app-house.grok.me address returns 404 and should not be used.
+1. **Hub:** App House, https://gutsmcd-cmd.github.io/app-house-site/ . Every bio and every post that links anywhere links here first. Never link the dashboard publicly. The old app-house.grok.me address returns 404 and should not be used.
 2. **Home bases by type:** videos = YouTube, songs = SoundCloud, games = itch.io, printables = Pinterest, apps = App House.
 3. **Pinned 'start here' post** on every platform with the bio line below.
 4. **Chain, one step each:** clip -> full video -> song on SoundCloud -> game or app. Printable -> matching app. One call to action per post.
 5. **YouTube description footer** on every video: App House link, SoundCloud link, itch.io link (once they exist).
-6. **Never link the dashboard publicly** (Q2) and never link a private Drive file.
+6. **Never link the dashboard publicly** and never link a private Drive file.
 7. **Measure with the platforms' own free analytics.** No paid link tools.
 8. **McApp to-do:** add a Watch / Listen / Play strip on App House so the hub covers videos, songs and games too.
 
@@ -324,7 +324,7 @@ Voice: warm, curious, a bit playful, never pushy. Replace `{link}` with the item
 **Description:** `My two favourite colours in a song, in English and 日本語. AI-generated music, made by Mat in Osaka. Free pink-and-green wallpapers: {link}`  
 **Hashtags:** `#pinkandgreen #AIMusic #matsapphouse`
 
-### V16 Christmas Rap (needs OK, Q5)
+### V16 Christmas Rap (seasonal, Dec 10-24)
 
 **Post:** `A soft-toy Christmas rap, with English and 日本語 subtitles 🎄 Hedwig Ruins Christmas (Almost). Made with AI tools as a Christmas gift. {link}`  
 **Hashtags:** `#christmas #christmasrap #softtoys #matsapphouse`  
@@ -360,31 +360,31 @@ Source: the dashboard repo at commit cbe898c and the App House data, Dec 2, 2026
 | V13 | The Octopus Mind (rough cut, Glass Bells music) | Video | NOT READY | when ready | none | Rough cut on private Drive, unreleased music. | - |
 | V14 | The Octopus Mind (rough cut, Tender Currents music) | Video | NOT READY | when ready | none | Rough cut on private Drive, unreleased music. | - |
 | V15 | One Little Domino (kids animated story) | Video | NEEDS OK | after Mat's OK | YT only, set 'Made for kids' correctly | Kid-facing. YouTube requires the audience setting to be set accurately; no TikTok/IG push. Mat to confirm. | https://www.youtube.com/watch?v=ze-DHY9A5-c |
-| V16 | Christmas Rap: Hedwig Ruins Christmas (Almost) | Video | NEEDS OK | after Mat's OK | YT (live) + seasonal clips | Made as a gift for Rie; Mat put it on YouTube on Nov 30. Promotion beyond YouTube needs Mat's yes (Q5). Soft-toy names appear only in the cover title. | https://www.youtube.com/watch?v=-Zy1vvNOac8 |
-| V17 | Miss You, Love You, Mwah (Version 3) | Video | PRIVATE | never | do not promote | Personal video for Rie. It is on YouTube; Mat to decide if it should be Unlisted (Q4). | https://www.youtube.com/watch?v=sI7sGiz2El0 |
-| V18 | Miss You, Love You, Mwah (Version 2) | Video | PRIVATE | never | do not promote | Personal video for Rie. It is on YouTube; see Q4. | https://www.youtube.com/watch?v=J6SsTKsWFSg |
-| V19 | Sire and Domina | Video | PRIVATE | never | do not promote | Personal 'Miss You, Love You, Mwah!' video for Rie. It is on YouTube; see Q4. | https://www.youtube.com/watch?v=x8-wiqVTCVU |
+| V16 | Christmas Rap: Hedwig Ruins Christmas (Almost) | Video | READY | seasonal (Dec 10-24) | YT (live) + SH TT IG FB X (Dec 10-24) | Mat approved seasonal social promotion (Dec 10-24). Soft-toy names appear only in the cover title. Suno track was made before the Dec 2 Pro upgrade: remake on Pro before monetizing. | https://www.youtube.com/watch?v=-Zy1vvNOac8 |
+| V17 | Miss You, Love You, Mwah (Version 3) | Video | PRIVATE | never | do not promote | Personal video for Rie. Leave its YouTube visibility as it is; bots do not promote it. | https://www.youtube.com/watch?v=sI7sGiz2El0 |
+| V18 | Miss You, Love You, Mwah (Version 2) | Video | PRIVATE | never | do not promote | Personal video for Rie. Leave its YouTube visibility as it is; bots do not promote it. | https://www.youtube.com/watch?v=J6SsTKsWFSg |
+| V19 | Sire and Domina | Video | PRIVATE | never | do not promote | Personal 'Miss You, Love You, Mwah!' video for Rie. Leave its YouTube visibility as it is; bots do not promote it. | https://www.youtube.com/watch?v=x8-wiqVTCVU |
 | V20 | Obsessed with The Guest | Video | PRIVATE | never | none | Private crossover story (fan-made, Drive only). Do not post. | - |
 | V21 | Oct 15: A Real Transformer? (Roadster dream story) | Video | NEEDS OK | after Mat's OK | YT (live) | Story video that touches a real company/person. Mat to confirm it is fine to push. | https://www.youtube.com/watch?v=MSKhL4KTNlQ |
 | V22 | The Hugging Face Attack: The Complete Story | Video | NEEDS OK | after Mat's OK | YT (live) | Names a real company in a story. Facts must be checked before any promotion. | https://www.youtube.com/watch?v=4Va8Bd3mWnw |
-| S01 | The Bot Family Theme Song (Extended) | Song | READY | 1 (wk 1-2) | SC AU + video V02 | Audio-only for SoundCloud/Audius. Non-monetized only until Q1 is answered. | https://gutsmcd-cmd.github.io/dashboard/media/the-bot-family-theme-song-extended.mp3 |
-| S02 | Steel That Learned to Walk: Red Light, Teal Light (Treblo) | Song | READY | 2 (wk 3-8) | SC AU + video V04 | Audio-only. | https://gutsmcd-cmd.github.io/dashboard/media/steel-that-learned-to-walk-red-light-teal-light.mp3 |
-| S03 | Steel That Learned to Walk: The Dream Won't Stop (Treblo) | Song | READY | 2 (wk 3-8) | SC AU + video V05 | Audio-only. | https://gutsmcd-cmd.github.io/dashboard/media/steel-that-learned-to-walk-the-dream-won-t-stop.mp3 |
-| S04 | Night Shift in Your Head: Fire Together, Wire Together (Treblo) | Song | READY | 2 (wk 3-8) | SC AU + video V06 | Neuroscience song. | https://gutsmcd-cmd.github.io/dashboard/media/night-shift-in-your-head-fire-together-wire-togeth.mp3 |
-| S05 | Night Shift in Your Head: Eighty-Six Billion Stars (Treblo) | Song | READY | 1 (wk 1-2) | SC AU + video V03 | Neuroscience song. | https://gutsmcd-cmd.github.io/dashboard/media/night-shift-in-your-head-eighty-six-billion-stars.mp3 |
-| S06 | Pink and Green (Study Songs) | Song | READY | 2 (wk 3-8) | SC AU + video V07 | Brand theme song, English + Japanese lyrics. | https://gutsmcd-cmd.github.io/dashboard/media/pink-and-green-study-songs.mp3 |
-| S07 | Osaka Night Run (Study Songs) | Song | READY | 3 (wk 9+) | SC AU | Osaka-themed; good for Japan-based listeners. | https://gutsmcd-cmd.github.io/dashboard/media/osaka-night-run-study-songs.mp3 |
-| S08 | The Mc Family (Study Songs) | Song | READY | 3 (wk 9+) | SC AU | Family-of-bots call-and-response song; niche, best for existing fans. | https://gutsmcd-cmd.github.io/dashboard/media/the-mc-family-study-songs.mp3 |
-| S09 | Lost Media Hunter (Study Songs) | Song | READY | 3 (wk 9+) | SC AU | About searching for lost TV and film; niche hobby audience. | https://gutsmcd-cmd.github.io/dashboard/media/lost-media-hunter-study-songs.mp3 |
+| S01 | The Bot Family Theme Song (Extended) | Song | READY | 1 (wk 1-2) | SC AU + video V02 | Free to post for audience-building. Made before the Dec 2, 2026 Suno Pro upgrade: remake on Pro before monetizing. | https://gutsmcd-cmd.github.io/dashboard/media/the-bot-family-theme-song-extended.mp3 |
+| S02 | Steel That Learned to Walk: Red Light, Teal Light (Treblo) | Song | READY | 2 (wk 3-8) | SC AU + video V04 | Free to post for audience-building. Made before the Dec 2, 2026 Suno Pro upgrade: remake on Pro before monetizing (treat as pre-Pro even if the tool is unconfirmed). | https://gutsmcd-cmd.github.io/dashboard/media/steel-that-learned-to-walk-red-light-teal-light.mp3 |
+| S03 | Steel That Learned to Walk: The Dream Won't Stop (Treblo) | Song | READY | 2 (wk 3-8) | SC AU + video V05 | Free to post for audience-building. Made before the Dec 2, 2026 Suno Pro upgrade: remake on Pro before monetizing (treat as pre-Pro even if the tool is unconfirmed). | https://gutsmcd-cmd.github.io/dashboard/media/steel-that-learned-to-walk-the-dream-won-t-stop.mp3 |
+| S04 | Night Shift in Your Head: Fire Together, Wire Together (Treblo) | Song | READY | 2 (wk 3-8) | SC AU + video V06 | Neuroscience song. Free to post for audience-building. Made before the Dec 2, 2026 Suno Pro upgrade: remake on Pro before monetizing (treat as pre-Pro even if the tool is unconfirmed). | https://gutsmcd-cmd.github.io/dashboard/media/night-shift-in-your-head-fire-together-wire-togeth.mp3 |
+| S05 | Night Shift in Your Head: Eighty-Six Billion Stars (Treblo) | Song | READY | 1 (wk 1-2) | SC AU + video V03 | Neuroscience song. Free to post for audience-building. Made before the Dec 2, 2026 Suno Pro upgrade: remake on Pro before monetizing (treat as pre-Pro even if the tool is unconfirmed). | https://gutsmcd-cmd.github.io/dashboard/media/night-shift-in-your-head-eighty-six-billion-stars.mp3 |
+| S06 | Pink and Green (Study Songs) | Song | READY | 2 (wk 3-8) | SC AU + video V07 | Brand theme song, English + Japanese lyrics. Free to post for audience-building. Made before the Dec 2, 2026 Suno Pro upgrade: remake on Pro before monetizing (treat as pre-Pro even if the tool is unconfirmed). | https://gutsmcd-cmd.github.io/dashboard/media/pink-and-green-study-songs.mp3 |
+| S07 | Osaka Night Run (Study Songs) | Song | READY | 3 (wk 9+) | SC AU | Osaka-themed; good for Japan-based listeners. Free to post for audience-building. Made before the Dec 2, 2026 Suno Pro upgrade: remake on Pro before monetizing (treat as pre-Pro even if the tool is unconfirmed). | https://gutsmcd-cmd.github.io/dashboard/media/osaka-night-run-study-songs.mp3 |
+| S08 | The Mc Family (Study Songs) | Song | READY | 3 (wk 9+) | SC AU | Family-of-bots call-and-response song; niche, best for existing fans. Free to post for audience-building. Made before the Dec 2, 2026 Suno Pro upgrade: remake on Pro before monetizing (treat as pre-Pro even if the tool is unconfirmed). | https://gutsmcd-cmd.github.io/dashboard/media/the-mc-family-study-songs.mp3 |
+| S09 | Lost Media Hunter (Study Songs) | Song | READY | 3 (wk 9+) | SC AU | About searching for lost TV and film; niche hobby audience. Free to post for audience-building. Made before the Dec 2, 2026 Suno Pro upgrade: remake on Pro before monetizing (treat as pre-Pro even if the tool is unconfirmed). | https://gutsmcd-cmd.github.io/dashboard/media/lost-media-hunter-study-songs.mp3 |
 | S10 | Narrator voice samples (all 14) | Song | NOT READY | when ready | none | Internal voice test file, not a song. | https://gutsmcd-cmd.github.io/dashboard/media/narrator-voice-samples-all-14.mp3 |
 | G01 | Cube Drop: Kernelport (v1.0) | Game | READY | 2 (wk 3-8) | IT GJ RD(r/WebGames) X | 5 games in one: racer, platformer, shooter, fighter + Packet Catch. Phone touch pad and controllers, medals, offline zip. Easy mode by default. | https://gutsmcd-cmd.github.io/dashboard/apps/cube-drop/ |
 | G02 | Neon Skyway (v1.2) | Game | READY | 1 (wk 1-2) | IT GJ RD(r/WebGames) X | 30 tracks, fall off the edges, Insane Mode, keyboard or gamepad. | https://gutsmcd-cmd.github.io/dashboard/apps/neon-skyway/ |
-| G03 | Rie Quest 3D (v1.0.1) | Game | NEEDS OK | after Mat's OK | IT GJ after OK | 3D marsh adventure: sniff out axolotls with Korgnir, 12 levels + endless. Named for Rie, so ask (Q6). | https://gutsmcd-cmd.github.io/dashboard/apps/rie-quest-3d/ |
-| G04 | Night Audit (v1.3.0) | Game | NEEDS OK | after Mat's OK | IT after OK | Dark, spooky tone ('3:14 AM'). Not kid-facing. Needs content notes and Mat's OK (Q6). | https://gutsmcd-cmd.github.io/dashboard/apps/night-audit/ |
-| G05 | Vine Night (v1.0.1) | Game | NEEDS OK | after Mat's OK | IT after OK | Dark, atmospheric. Not kid-facing. Needs content notes and Mat's OK (Q6). | https://gutsmcd-cmd.github.io/dashboard/apps/vine-night/ |
+| G03 | Rie Quest 3D (v1.0.1) | Game | READY | 2 (wk 3-8) | IT GJ RD(r/WebGames) X | 3D marsh adventure: sniff out axolotls with Korgnir, 12 levels + endless. Mat approved public listing as ages 13+. | https://gutsmcd-cmd.github.io/dashboard/apps/rie-quest-3d/ |
+| G04 | Night Audit (v1.3.0) | Game | NOT READY | hold | none (hold) | On hold: Mat said this is not public for now. | https://gutsmcd-cmd.github.io/dashboard/apps/night-audit/ |
+| G05 | Vine Night (v1.0.1) | Game | NOT READY | hold | none (hold) | On hold: Mat said this is not public for now. | https://gutsmcd-cmd.github.io/dashboard/apps/vine-night/ |
 | G06 | Alley Quest (v0.3) | Game | NOT READY | when ready | none yet | Early version (0.3). 'A rainy night in Osaka.' Wait for McGamer's next build. | https://gutsmcd-cmd.github.io/dashboard/apps/alley-quest/ |
-| G07 | Last Copy (v1.0) | Game | NEEDS OK | after Mat's OK | IT after OK | Dark, atmospheric ('a receipt from a closed arcade'). Not kid-facing. Needs Mat's OK (Q6). | https://gutsmcd-cmd.github.io/dashboard/apps/last-copy/ |
-| A01 | App House | Site | READY | 0 (setup) | all platforms (this is the hub) | A pink-and-green house of free little apps (rooms: Study, Workshop, Kitchen, Lounge, Game room). Public front door for every app: link here, not to the dashboard (Q2). | https://gutsmcd-cmd.github.io/app-house-site/ |
+| G07 | Last Copy (v1.0) | Game | NOT READY | hold | none (hold) | On hold: Mat said this is not public for now. | https://gutsmcd-cmd.github.io/dashboard/apps/last-copy/ |
+| A01 | App House | Site | READY | 0 (setup) | all platforms (this is the hub) | A pink-and-green house of free little apps (rooms: Study, Workshop, Kitchen, Lounge, Game room). Public front door for every app: link here; never link the dashboard publicly. | https://gutsmcd-cmd.github.io/app-house-site/ |
 | A02 | Universe 74 | App | NEEDS OK | after Mat's OK | after Mat's OK | Experimental 'alternate-timeline' twin of App House; apps may go online there. | https://gutsmcd-cmd.github.io/universe-74/ |
 | A03 | The OG Site | Site | READY | 3 (wk 9+) | secondary link | Mat's original free-apps site. | https://gutsmcd-cmd.github.io/free-apps/ |
 | A04 | Mom's Art Gallery (demo) | App | NEEDS OK | after Mat's OK | after Mat's OK | Placeholder-art demo made to show Mom; low promo value. | https://gutsmcd-cmd.github.io/shirley-art-demo/ |
@@ -493,14 +493,16 @@ Source: the dashboard repo at commit cbe898c and the App House data, Dec 2, 2026
 | D32 | Phone PC Share (send files over home Wi-Fi) | App | NEEDS OK | after Mat's OK | GitHub; X Threads | Unsigned downloads show security warnings; Mat to confirm. | https://github.com/gutsmcd-cmd/phone-pc-share |
 | D33 | M@ Offline Apps update folder | Doc | NOT READY | when ready | none | Internal phone-update folder. | https://gutsmcd-cmd.github.io/dashboard/oct28/offline-apps-checklist.html |
 
-## 12. Questions for Mat (yes/no)
+## 12. Decisions already made (Dec 2, 2026)
 
-- **Q1.** Were the Suno songs made on the **free** plan? (Yes = they stay non-monetized forever; No/paid = they can be monetized and distributed later.)
-- **Q2.** Is it OK that the public hub is **App House**, and the dashboard is never linked publicly (it shows private items)?
-- **Q3.** Keep the existing YouTube channel **M@ Land** as the main one, and use **matsapphouse** on all the new platforms?
-- **Q4.** Should the Rie videos on YouTube (Miss You, Love You, Mwah Versions 2 and 3, and Sire and Domina) be set to **Unlisted**? I could not tell from outside whether they are public or unlisted.
-- **Q5.** Is it OK to promote **Christmas Rap: Hedwig Ruins Christmas (Almost)** on social platforms before Christmas?
-- **Q6.** Are **Rie Quest 3D, Night Audit, Vine Night and Last Copy** OK to make public as 'spooky, ages 13+' games (Rie Quest 3D is named for Rie)?
+These were Mat's answers to the six questions in v1. They are now locked. The guide is still a draft: `approved_by` stays blank until Mat gives final approval.
+
+1. **Suno.** Mat upgraded to Suno Pro on Dec 2, 2026. New songs can be used commercially. Songs made earlier on the free plan stay non-commercial (Suno does not grant retroactive rights [29]). Post them to build an audience; remake on Pro before monetizing.
+2. **Public hub.** App House (https://gutsmcd-cmd.github.io/app-house-site/) is the public hub. The dashboard is never linked publicly.
+3. **Names.** The YouTube channel stays **M@ Land**. Use **matsapphouse** on all the new platforms.
+4. **Rie videos on YouTube** (Miss You, Love You, Mwah Versions 2 and 3, and Sire and Domina). Leave their visibility as it is. Bots still do not promote them.
+5. **Christmas Rap** may be promoted on social platforms before Christmas (roughly Dec 10-24). It is READY.
+6. **Rie Quest 3D** may go public as ages 13+ (READY). **Night Audit, Vine Night and Last Copy** stay not public for now (NOT READY / hold).
 
 ## 13. Sources and what I could not verify
 
@@ -532,6 +534,7 @@ Source: the dashboard repo at commit cbe898c and the App House data, Dec 2, 2026
 26. Google Play Console: get started; testing requirements for new personal accounts: https://support.google.com/googleplay/android-developer/answer/6112435 ; https://support.google.com/googleplay/android-developer/answer/14151465
 27. pixiv Help: What is AI-generated work; ITmedia on the March 2026 guideline change: https://www.pixiv.help/hc/en-us/articles/13276278766489-What-is-AI-generated-work ; https://www.itmedia.co.jp/aiplus/article/2602/18/1260218132/
 28. [S] EU Better Internet for Kids: age limits on social media (TikTok and Instagram: 13): https://better-internet-for-kids.europa.eu/en/news/age-limit-social-media-platforms
+29. Suno Help: If I subscribe, do I get rights for the songs I made before subscribing? (also: distributing to Spotify): https://help.suno.com/en/articles/2425729 ; https://help.suno.com/en/articles/2410177
 
 **What I could not verify, and what I did not do:**
 
@@ -542,7 +545,7 @@ Source: the dashboard repo at commit cbe898c and the App House data, Dec 2, 2026
 5. The 'odds' in section 4 and the time windows in section 8 are my judgement, not measured results.
 6. I did not post anything, contact anyone, or open any account.
 7. The App House apps with no live/unpublished tag: I did not open or test them (their web pages do load).
-8. Whether Treblo and Study Songs tracks came from Suno, and on which plan (Q1).
+8. Whether Treblo and Study Songs tracks were made on Suno. Until confirmed, treat every existing catalog song as pre-Pro and remake on Pro before monetizing.
 
 ## 14. Keeping this guide true
 
