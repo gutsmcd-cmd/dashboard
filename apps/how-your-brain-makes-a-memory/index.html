@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How Your Brain Makes a Memory</title>
+<style>
+:root{
+  --bg:#f7f3f1; --card:#fffdfb; --ink:#3b3a3c; --muted:#7a7478;
+  --pink:#d98ca5; --pink-soft:#f3d9e1; --pink-deep:#b9657f;
+  --green:#7fae8f; --green-soft:#dcebdf; --green-deep:#4f8463;
+  --line:#e7dfe1;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;font-size:16px}
+header{padding:2.2rem 1.2rem 1.4rem;text-align:center;background:linear-gradient(160deg,var(--pink-soft),var(--green-soft))}
+header h1{margin:.2rem 0;font-size:clamp(1.6rem,6vw,2.4rem);color:var(--pink-deep);letter-spacing:.01em}
+header p{margin:.3rem auto;max-width:36rem;color:var(--muted)}
+nav{position:sticky;top:0;z-index:5;background:rgba(255,253,251,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);display:flex;gap:.3rem;overflow-x:auto;padding:.45rem .6rem}
+nav a{flex:0 0 auto;text-decoration:none;color:var(--green-deep);font-size:.85rem;padding:.3rem .65rem;border-radius:999px;background:var(--green-soft)}
+nav a:hover{background:var(--pink-soft);color:var(--pink-deep)}
+main{max-width:760px;margin:0 auto;padding:1rem}
+section{scroll-margin-top:56px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:1.1rem 1.1rem 1.3rem;margin:1.1rem 0;box-shadow:0 2px 10px rgba(120,90,100,.05)}
+h2{margin:.1rem 0 .5rem;color:var(--green-deep);font-size:1.35rem}
+h2 .n{display:inline-block;width:1.7rem;height:1.7rem;line-height:1.7rem;text-align:center;border-radius:50%;background:var(--pink-soft);color:var(--pink-deep);font-size:.95rem;margin-right:.4rem}
+.stage{background:linear-gradient(180deg,#fbf8f7,#f4f8f4);border:1px solid var(--line);border-radius:14px;padding:.4rem;margin:.7rem 0}
+svg,canvas{display:block;width:100%;height:auto}
+.controls{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin:.5rem 0}
+button{font:inherit;font-size:.92rem;border:none;border-radius:999px;padding:.55rem 1rem;cursor:pointer;background:var(--green);color:#fff;transition:transform .1s,background .2s}
+button:hover{background:var(--green-deep)}
+button:active{transform:scale(.96)}
+button.pink{background:var(--pink)}
+button.pink:hover{background:var(--pink-deep)}
+button.ghost{background:transparent;color:var(--green-deep);border:1px solid var(--green)}
+button.ghost.on{background:var(--green-soft)}
+input[type=range]{flex:1;min-width:140px;accent-color:var(--pink)}
+label{font-size:.9rem;color:var(--muted)}
+.readout{font-variant-numeric:tabular-nums;font-size:.92rem;background:var(--pink-soft);color:var(--pink-deep);padding:.25rem .6rem;border-radius:8px}
+.note{font-size:.9rem;color:var(--muted);background:#faf6f7;border-left:3px solid var(--pink);padding:.5rem .7rem;border-radius:0 8px 8px 0;margin:.6rem 0}
+.fact{border-left-color:var(--green)}
+.status{min-height:1.5em;font-size:.95rem;color:var(--green-deep);font-weight:600}
+.key{display:flex;flex-wrap:wrap;gap:.8rem;font-size:.82rem;color:var(--muted);margin:.3rem 0}
+.key span::before{content:"";display:inline-block;width:.75rem;height:.75rem;border-radius:50%;margin-right:.3rem;vertical-align:-1px;background:var(--c)}
+/* quiz */
+.q{border:1px solid var(--line);border-radius:12px;padding:.8rem;margin:.7rem 0}
+.q p{margin:.1rem 0 .5rem;font-weight:600}
+.q button.opt{display:block;width:100%;text-align:left;margin:.3rem 0;background:#f6f1f2;color:var(--ink);border-radius:10px}
+.q button.opt:hover{background:var(--pink-soft)}
+.q button.opt.right{background:var(--green-soft);color:var(--green-deep);font-weight:600}
+.q button.opt.wrong{background:#f6dce3;color:var(--pink-deep);text-decoration:line-through}
+.q .why{display:none;font-size:.88rem;color:var(--muted);margin-top:.4rem}
+.q.done .why{display:block}
+#score{font-size:1.1rem;font-weight:700;color:var(--pink-deep);text-align:center;margin:.8rem 0}
+ol.src{font-size:.86rem;padding-left:1.2rem}
+ol.src li{margin:.35rem 0}
+footer{text-align:center;color:var(--muted);font-size:.8rem;padding:1.5rem 1rem 2.5rem}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+  <div style="font-size:2.2rem" aria-hidden="true">🧠🌙</div>
+  <h1>How Your Brain Makes a Memory</h1>
+  <p>From a single spark in one neuron to a memory that lasts for years, and why sleep does a lot of the work. Tap the diagrams to play.</p>
+</header>
+<nav>
+  <a href="#neuron">1 · Neuron fires</a><a href="#synapse">2 · Synapse</a><a href="#ltp">3 · Strengthening</a><a href="#consol">4 · Hippocampus → cortex</a><a href="#sleep">5 · Sleep</a><a href="#quiz">Quiz</a><a href="#sources">Sources</a>
+</nav>
+<main>
+
+<section id="intro">
+  <h2>The big picture</h2>
+  <p>Your brain has roughly <b>86 billion neurons</b>. A memory isn't stored in one of them. It's a pattern of connections across many cells, sometimes called an <b>engram</b>. Making a memory has three stages:</p>
+  <ol>
+    <li><b>Encoding:</b> neurons fire together while you experience something.</li>
+    <li><b>Consolidation:</b> the connections between those neurons get physically stronger, and over days to years the memory is reorganised from the hippocampus into the cortex.</li>
+    <li><b>Retrieval:</b> a cue reactivates part of the pattern, and the rest of it fills back in.</li>
+  </ol>
+  <div class="note fact">"Cells that fire together, wire together." That's a short version of Donald Hebb's 1949 idea, and it's still the core principle.</div>
+</section>
+
+<!-- 1 NEURON -->
+<section id="neuron">
+  <h2><span class="n">1</span>A neuron fires</h2>
+  <p>Each neuron keeps a voltage across its membrane, about <b>−70 mV</b> at rest. Inputs nudge that voltage up. If it crosses a <b>threshold (about −55 mV)</b>, sodium channels snap open, Na⁺ rushes in, and the voltage spikes to about <b>+30 mV</b>. That's an <b>action potential</b>. Then K⁺ flows out and the voltage resets. The spike travels down the axon like a wave.</p>
+  <div class="stage">
+    <svg id="neuronSvg" viewBox="0 0 640 200" role="img" aria-label="Neuron diagram with traveling action potential">
+      <defs>
+        <radialGradient id="soma" cx="45%" cy="40%"><stop offset="0" stop-color="#f7dbe4"/><stop offset="1" stop-color="#d98ca5"/></radialGradient>
+        <filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+      </defs>
+      <g stroke="#c27b93" stroke-width="4" stroke-linecap="round" fill="none">
+        <path d="M95 100 L40 55 M60 72 L30 80 M95 100 L35 145 M58 128 L28 115 M95 100 L55 20 M95 100 L60 185"/>
+      </g>
+      <circle cx="105" cy="100" r="30" fill="url(#soma)"/>
+      <circle cx="102" cy="96" r="9" fill="#b9657f" opacity=".55"/>
+      <path id="axonPath" d="M135 100 C220 100 260 80 340 100 S470 120 560 100" stroke="#a9c9b3" stroke-width="7" fill="none" stroke-linecap="round"/>
+      <g fill="#dcebdf" stroke="#7fae8f" stroke-width="1.5">
+        <rect x="170" y="91" width="34" height="18" rx="9"/><rect x="250" y="84" width="34" height="18" rx="9"/><rect x="330" y="91" width="34" height="18" rx="9"/><rect x="410" y="101" width="34" height="18" rx="9"/><rect x="490" y="100" width="34" height="18" rx="9"/>
+      </g>
+      <g stroke="#7fae8f" stroke-width="4" stroke-linecap="round" fill="#4f8463">
+        <path d="M560 100 L600 70 M560 100 L605 102 M560 100 L598 135" fill="none"/>
+        <circle cx="603" cy="68" r="7"/><circle cx="609" cy="102" r="7"/><circle cx="601" cy="138" r="7"/>
+      </g>
+      <circle id="spike" r="11" fill="#f2b8ca" filter="url(#glow)" opacity="0"/>
+      <text x="105" y="168" text-anchor="middle" font-size="26" font-weight="600" font-family="system-ui,sans-serif" fill="#7a7478">soma</text>
+      <text x="8" y="28" font-size="26" font-weight="600" font-family="system-ui,sans-serif" fill="#7a7478">dendrites</text>
+      <text x="345" y="152" text-anchor="middle" font-size="26" font-weight="600" font-family="system-ui,sans-serif" fill="#7a7478">axon (myelin sheaths)</text>
+      <text x="575" y="178" text-anchor="middle" font-size="26" font-weight="600" font-family="system-ui,sans-serif" fill="#7a7478">terminals</text>
+    </svg>
+    <canvas id="vTrace" width="640" height="170"></canvas>
+  </div>
+  <div class="controls">
+    <label for="stim">Input strength</label>
+    <input id="stim" type="range" min="0" max="30" value="20">
+    <span class="readout" id="stimVal">+20 mV</span>
+  </div>
+  <div class="controls">
+    <button class="pink" id="fireBtn">⚡ Stimulate</button>
+    <span class="status" id="neuronStatus"></span>
+  </div>
+  <div class="note">Try a weak input (below 15 mV): the voltage bumps up and fades with no spike. Anything over threshold gives the <b>same-sized</b> spike. That's the <b>all-or-none</b> rule. Neurons signal "stronger" by firing <i>more often</i>, not bigger. Myelin lets the spike jump between gaps (nodes of Ranvier), which makes it much faster.</div>
+</section>
+
+<!-- 2 SYNAPSE -->
+<section id="synapse">
+  <h2><span class="n">2</span>Crossing the synapse</h2>
+  <p>When the spike reaches the axon terminal, calcium (Ca²⁺) enters and tiny bubbles called <b>vesicles</b> fuse with the membrane. They release <b>glutamate</b>, the brain's main excitatory neurotransmitter, into a gap about 20 nanometres wide. Glutamate binds receptors on the next neuron and opens channels that nudge <i>that</i> cell toward threshold.</p>
+  <div class="stage">
+    <svg id="synSvg" viewBox="0 0 640 300" role="img" aria-label="Synapse with vesicles releasing glutamate">
+      <path d="M120 0 L520 0 L520 80 C520 125 470 135 320 135 C170 135 120 125 120 80 Z" fill="#f3d9e1" stroke="#d98ca5" stroke-width="3"/>
+      <text x="320" y="32" text-anchor="middle" font-size="26" font-weight="600" font-family="system-ui,sans-serif" fill="#b9657f">presynaptic terminal (sending)</text>
+      <path d="M120 300 L520 300 L520 215 C520 180 470 168 320 168 C170 168 120 180 120 215 Z" fill="#dcebdf" stroke="#7fae8f" stroke-width="3"/>
+      <text x="320" y="288" text-anchor="middle" font-size="26" font-weight="600" font-family="system-ui,sans-serif" fill="#4f8463">postsynaptic spine (receiving)</text>
+      <text x="538" y="162" font-size="26" font-weight="600" font-family="system-ui,sans-serif" fill="#7a7478">cleft</text>
+      <g id="vesicles"></g>
+      <g id="receptors"></g>
+      <g id="glu"></g>
+      <g id="ions"></g>
+    </svg>
+  </div>
+  <div class="key"><span style="--c:#d98ca5">vesicle</span><span style="--c:#e9a23b">glutamate</span><span style="--c:#4f8463">AMPA receptor</span><span style="--c:#8a6fb0">NMDA receptor</span><span style="--c:#5aa0c8">Na⁺/Ca²⁺ ions</span></div>
+  <div class="controls"><button class="pink" id="releaseBtn">Send a spike across</button><span class="status" id="synStatus"></span></div>
+  <div class="note">Glutamate gets cleared from the cleft within milliseconds, so each message is short and sharp. Other neurotransmitters, like GABA (inhibitory) and dopamine (signals importance and reward), shape which memories get stronger.</div>
+</section>
+
+<!-- 3 LTP -->
+<section id="ltp">
+  <h2><span class="n">3</span>Strengthening: long-term potentiation</h2>
+  <p>This is where learning becomes physical. The <b>NMDA receptor</b> is a <b>coincidence detector</b>. Its channel is plugged by a magnesium ion (Mg²⁺), and the plug only pops out when the receiving cell is <i>already</i> strongly active. So when sending and receiving neurons fire together, Ca²⁺ floods in. That triggers enzymes (such as CaMKII), which insert <b>more AMPA receptors</b> into the synapse. Next time, the same signal has a bigger effect. That's <b>LTP</b>, first described by Bliss &amp; Lømo in 1973.</p>
+  <div class="stage"><canvas id="ltpCanvas" width="640" height="260"></canvas></div>
+  <div class="controls">
+    <button id="weakBtn" class="ghost">Single pulse</button>
+    <button id="tetBtn" class="pink">High-frequency burst (fire together!)</button>
+    <button id="ltpReset" class="ghost">Reset</button>
+  </div>
+  <div class="controls"><span class="readout" id="ltpRead">Synapse strength: 100%</span><span class="status" id="ltpStatus"></span></div>
+  <div class="note">Early LTP lasts minutes to hours. To last days or longer ("late LTP"), the neuron has to make new proteins and can even grow new synaptic structures. That's one reason memories need time, and sleep, to stabilise. The reverse process, <b>LTD</b>, weakens synapses, and forgetting matters just as much.</div>
+</section>
+
+<!-- 4 CONSOLIDATION -->
+<section id="consol">
+  <h2><span class="n">4</span>From hippocampus to cortex</h2>
+  <p>A single experience, like a beach day, involves sights, sounds, smells and feelings, each processed in a different area of the <b>cortex</b>. The <b>hippocampus</b>, a seahorse-shaped structure deep in the temporal lobe, acts like an index that quickly binds those scattered pieces together. Over time, repeated reactivation builds direct cortex-to-cortex links, and the memory relies less on the hippocampus. This is called <b>systems consolidation</b>.</p>
+  <div class="stage"><canvas id="consCanvas" width="640" height="400"></canvas></div>
+  <div class="controls">
+    <label for="timeSl">Time since event</label>
+    <input id="timeSl" type="range" min="0" max="100" value="0">
+    <span class="readout" id="timeVal">just now</span>
+  </div>
+  <div class="controls"><button class="pink" id="recallBtn">Recall it (cue: the smell 🌊)</button><button class="ghost" id="playTime">▶ Play time</button><span class="status" id="consStatus"></span></div>
+  <div class="note">The famous patient <b>H.M.</b> (Henry Molaison) had both hippocampi largely removed in 1953 to treat epilepsy. Afterwards he couldn't form new lasting memories of events, but he kept many older memories and could still learn new motor skills. That's strong evidence the hippocampus is needed to <i>make</i> these memories, not to store everything forever.</div>
+  <div class="note fact">Scientists still debate this. The "standard model" says memories eventually become hippocampus-independent. "Multiple trace" and "trace transformation" theories argue that vivid, detailed episodic memories always need the hippocampus, while the cortex keeps the gist.</div>
+</section>
+
+<!-- 5 SLEEP -->
+<section id="sleep">
+  <h2><span class="n">5</span>Sleep: the overnight editor</h2>
+  <p>During <b>deep, slow-wave (NREM) sleep</b>, the hippocampus <b>replays</b> the day's activity patterns, often several times faster than real time. These bursts ride on <b>sharp-wave ripples</b>, which nest inside <b>sleep spindles</b>, which ride on <b>slow oscillations</b> in the cortex. When the three rhythms line up, hippocampus and cortex are "listening" at the same moment, and that timing helps move memories into long-term storage. <b>REM sleep</b>, when most vivid dreaming happens, seems to help with emotional and procedural memories and with stabilising new connections.</p>
+  <p style="font-size:.88rem;color:var(--muted);margin:.4rem 0 0">A typical night: deep sleep comes early, and REM periods get longer towards morning.</p>
+  <div class="stage"><canvas id="hypno" width="640" height="210"></canvas></div>
+  <div class="controls">
+    <button class="ghost on" data-stage="wake">Awake</button>
+    <button class="ghost" data-stage="nrem">Deep NREM</button>
+    <button class="ghost" data-stage="rem">REM</button>
+    <button class="pink" id="nightBtn">🌙 Play a whole night</button>
+  </div>
+  <div class="stage"><canvas id="waves" width="640" height="260"></canvas></div>
+  <div class="status" id="sleepStatus"></div>
+  <div class="note">Rats running a track fire "place cells" in a sequence. During later sleep, the same sequence replays (Wilson &amp; McNaughton, 1994). In people, a night of sleep after learning usually improves recall compared with the same hours awake. Sleep may also <i>downscale</i> synapses overall, which frees capacity for the next day.</div>
+</section>
+
+<!-- QUIZ -->
+<section id="quiz">
+  <h2>🧪 Quick quiz (10 questions)</h2>
+  <p style="color:var(--muted);font-size:.9rem">Tap an answer. You'll see the explanation straight away.</p>
+  <div id="quizBox"></div>
+  <div id="score"></div>
+  <div style="text-align:center"><button class="ghost" id="quizReset">Try again</button></div>
+</section>
+
+<!-- SOURCES -->
+<section id="sources">
+  <h2>📚 Sources &amp; further reading</h2>
+  <ol class="src">
+    <li>Hodgkin, A. L. &amp; Huxley, A. F. (1952). A quantitative description of membrane current and its application to conduction and excitation in nerve. <i>Journal of Physiology</i>, 117(4), 500–544.</li>
+    <li>Hebb, D. O. (1949). <i>The Organization of Behavior</i>. New York: Wiley.</li>
+    <li>Scoville, W. B. &amp; Milner, B. (1957). Loss of recent memory after bilateral hippocampal lesions. <i>Journal of Neurology, Neurosurgery &amp; Psychiatry</i>, 20(1), 11–21.</li>
+    <li>Bliss, T. V. P. &amp; Lømo, T. (1973). Long-lasting potentiation of synaptic transmission in the dentate area of the anaesthetized rabbit following stimulation of the perforant path. <i>Journal of Physiology</i>, 232(2), 331–356.</li>
+    <li>Malenka, R. C. &amp; Bear, M. F. (2004). LTP and LTD: an embarrassment of riches. <i>Neuron</i>, 44(1), 5–21.</li>
+    <li>Kandel, E. R. (2001). The molecular biology of memory storage: a dialogue between genes and synapses. <i>Science</i>, 294(5544), 1030–1038.</li>
+    <li>Wilson, M. A. &amp; McNaughton, B. L. (1994). Reactivation of hippocampal ensemble memories during sleep. <i>Science</i>, 265(5172), 676–679.</li>
+    <li>Squire, L. R. &amp; Alvarez, P. (1995). Retrograde amnesia and memory consolidation: a neurobiological perspective. <i>Current Opinion in Neurobiology</i>, 5(2), 169–177.</li>
+    <li>Nadel, L. &amp; Moscovitch, M. (1997). Memory consolidation, retrograde amnesia and the hippocampal complex. <i>Current Opinion in Neurobiology</i>, 7(2), 217–227.</li>
+    <li>Frankland, P. W. &amp; Bontempi, B. (2005). The organization of recent and remote memories. <i>Nature Reviews Neuroscience</i>, 6(2), 119–130.</li>
+    <li>Azevedo, F. A. C. et al. (2009). Equal numbers of neuronal and nonneuronal cells make the human brain an isometrically scaled-up primate brain. <i>Journal of Comparative Neurology</i>, 513(5), 532–541.</li>
+    <li>Diekelmann, S. &amp; Born, J. (2010). The memory function of sleep. <i>Nature Reviews Neuroscience</i>, 11(2), 114–126.</li>
+    <li>Rasch, B. &amp; Born, J. (2013). About sleep's role in memory. <i>Physiological Reviews</i>, 93(2), 681–766.</li>
+    <li>Tononi, G. &amp; Cirelli, C. (2014). Sleep and the price of plasticity. <i>Neuron</i>, 81(1), 12–34.</li>
+    <li>Klinzing, J. G., Niethard, N. &amp; Born, J. (2019). Mechanisms of systems memory consolidation during sleep. <i>Nature Neuroscience</i>, 22(10), 1598–1610.</li>
+    <li>Josselyn, S. A. &amp; Tonegawa, S. (2020). Memory engrams: recalling the past and imagining the future. <i>Science</i>, 367(6473), eaaw4325.</li>
+  </ol>
+  <p class="note">All 16 references were checked against the published papers (titles, years, journals and page numbers) in December 2026. The diagrams are simplified teaching animations, not real recordings. Voltages, timings and proportions are approximate.</p>
+</section>
+</main>
+<footer>Made for Mat · works fully offline · 🌸🌿</footer>
+
+<script>
+(()=>{
+const C={pink:'#d98ca5',pinkD:'#b9657f',pinkS:'#f3d9e1',green:'#7fae8f',greenD:'#4f8463',greenS:'#dcebdf',ink:'#3b3a3c',muted:'#7a7478',gold:'#e9a23b',violet:'#8a6fb0',blue:'#5aa0c8'};
+const $=id=>document.getElementById(id);
+const NS='http://www.w3.org/2000/svg';
+const mk=(t,a,p)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);p&&p.appendChild(e);return e};
+const visible=el=>{const r=el.getBoundingClientRect();return r.bottom>0&&r.top<innerHeight};
+
+/* ---------- 1. NEURON ---------- */
+const stim=$('stim'),stimVal=$('stimVal'),vc=$('vTrace'),vx=vc.getContext('2d');
+const axon=$('axonPath'),spike=$('spike'),axLen=axon.getTotalLength();
+stim.oninput=()=>stimVal.textContent='+'+stim.value+' mV';
+let trace=new Array(320).fill(-70),events=[],tN=0,spikeAnim=null;
+function vAt(t){ // t ms since stimulus
+  const s=+stim.value; const peak=-70+s;
+  if(s<15){ // subthreshold EPSP
+    if(t<0)return -70; return -70+s*(t/3)*Math.exp(1-t/3);
+  }
+  // suprathreshold: rise to threshold then spike
+  if(t<0)return -70;
+  if(t<1.5)return -70+15*(t/1.5);
+  if(t<2.5)return -55+85*((t-1.5)/1);
+  if(t<4)return 30-110*((t-2.5)/1.5);
+  if(t<12)return -80+10*((t-4)/8);
+  return -70;
+}
+let stimT=null;
+$('fireBtn').onclick=()=>{
+  stimT=performance.now(); const s=+stim.value;
+  if(s>=15){$('neuronStatus').textContent='Threshold crossed → action potential! ⚡';
+    spikeAnim=performance.now();}
+  else $('neuronStatus').textContent='Below threshold: a small bump that fades. No spike.';
+};
+function drawTrace(){
+  const W=vc.width,H=vc.height;vx.clearRect(0,0,W,H);
+  const y=v=>H-18-(v+90)/(130)*(H-36);
+  vx.font='600 22px system-ui';vx.fillStyle=C.muted;
+  [[30,'+30 mV'],[-55,'threshold −55'],[-70,'rest −70']].forEach(([v,l])=>{
+    vx.strokeStyle=v===-55?C.pink:'#e7dfe1';vx.setLineDash(v===-55?[5,4]:[]);
+    vx.beginPath();vx.moveTo(40,y(v));vx.lineTo(W,y(v));vx.stroke();vx.fillText(l,v===-55?W-200:4,y(v)-4)});
+  vx.setLineDash([]);
+  
+  vx.strokeStyle=C.greenD;vx.lineWidth=2.2;vx.beginPath();
+  trace.forEach((v,i)=>{const X=40+i*(W-40)/trace.length;i?vx.lineTo(X,y(v)):vx.moveTo(X,y(v))});vx.stroke();vx.lineWidth=1;
+}
+/* ---------- 2. SYNAPSE ---------- */
+const vesG=$('vesicles'),recG=$('receptors'),gluG=$('glu'),ionG=$('ions');
+const ves=[];for(let i=0;i<9;i++){const x=180+i*35+(i%2)*8,y=60+(i%3)*18;
+  const c=mk('circle',{cx:x,cy:y,r:12,fill:C.pinkS,stroke:C.pink,'stroke-width':2},vesG);
+  for(let j=0;j<4;j++)mk('circle',{cx:x-5+(j%2)*10,cy:y-4+(j>1?8:0),r:2.2,fill:C.gold},vesG);
+  ves.push({x,y,c});}
+let receptors=[];
+function buildReceptors(nAmpa){
+  recG.innerHTML='';receptors=[];
+  const total=nAmpa+3;const xs=[];for(let i=0;i<total;i++)xs.push(170+i*(300/(total-1)));
+  // interleave NMDA at positions 1, mid, last-1
+  const nm=new Set([1,Math.floor(total/2),total-2]);
+  xs.forEach((x,i)=>{const t=nm.has(i)?'N':'A';
+    const r=mk('rect',{x:x-7,y:166,width:14,height:20,rx:4,fill:t==='N'?C.violet:C.greenD},recG);
+    receptors.push({x,t,r});});
+}
+buildReceptors(4);
+let glus=[],ions=[];
+$('releaseBtn').onclick=()=>{
+  $('synStatus').textContent='Ca²⁺ in → vesicles fuse → glutamate released…';
+  ves.slice(0,4+Math.floor(Math.random()*3)).forEach((v,k)=>{
+    for(let j=0;j<6;j++){const e=mk('circle',{r:3.2,fill:C.gold},gluG);
+      glus.push({e,x:v.x+(Math.random()-.5)*10,y:138,vx:(Math.random()-.5)*1.4,vy:.6+Math.random()*.9,life:0,delay:k*6});}
+    v.c.animate([{transform:'translateY(0)'},{transform:'translateY(55px)',opacity:.3},{transform:'translateY(0)',opacity:1}],{duration:900});
+  });
+  setTimeout(()=>$('synStatus').textContent='Glutamate binds AMPA receptors → Na⁺ flows in → the receiving cell is excited.',900);
+};
+function stepSyn(){
+  glus=glus.filter(g=>{
+    if(g.delay>0){g.delay--;g.e.setAttribute('opacity',0);return true}
+    g.e.setAttribute('opacity',1);g.life++;g.x+=g.vx;g.y+=g.vy;
+    if(g.y>162){g.y=162;g.vy=0;g.vx*=.9;
+      const hit=receptors.find(r=>Math.abs(r.x-g.x)<9);
+      if(hit&&!g.bound){g.bound=1;
+        if(hit.t==='A'){hit.r.animate([{fill:'#bfe3cb'},{fill:C.greenD}],{duration:500});
+          for(let i=0;i<2;i++){const e=mk('circle',{r:2.6,fill:C.blue},ionG);ions.push({e,x:hit.x,y:175,vy:1.2+Math.random(),life:0})}}}}
+    g.e.setAttribute('cx',g.x);g.e.setAttribute('cy',g.y);
+    if(g.life>110){g.e.remove();return false}return true});
+  ions=ions.filter(o=>{o.life++;o.y+=o.vy;o.e.setAttribute('cx',o.x+(Math.random()-.5)*2);o.e.setAttribute('cy',o.y);
+    if(o.life>45){o.e.remove();return false}return true});
+}
+/* ---------- 3. LTP ---------- */
+const lc=$('ltpCanvas'),lx=lc.getContext('2d');
+let ampa=4,strength=100,epsps=[],mgOut=0,caFlash=0,pulses=[];
+function ltpReset(){ampa=4;strength=100;epsps=[];mgOut=0;caFlash=0;$('ltpRead').textContent='Synapse strength: 100%';$('ltpStatus').textContent='';}
+$('ltpReset').onclick=ltpReset;
+$('weakBtn').onclick=()=>{pulses.push({t:0});epsps.push({amp:strength/100,t:0});
+  $('ltpStatus').textContent=ampa>4?'Same small input, bigger response. The synapse remembers.':'Single pulse: AMPA responds, NMDA stays plugged by Mg²⁺.';};
+$('tetBtn').onclick=()=>{
+  for(let i=0;i<8;i++)setTimeout(()=>{pulses.push({t:0});epsps.push({amp:strength/100,t:0})},i*90);
+  setTimeout(()=>{mgOut=90;caFlash=90;
+    if(ampa<12){ampa+=2;strength=Math.round(100*ampa/4*0.85+15);}
+    $('ltpRead').textContent='Synapse strength: '+strength+'%';
+    $('ltpStatus').textContent='Both cells active → Mg²⁺ pops out → Ca²⁺ in → more AMPA receptors inserted!';
+  },760);
+};
+function drawLTP(){
+  const W=lc.width,H=lc.height;lx.clearRect(0,0,W,H);
+  // spine
+  lx.fillStyle=C.greenS;lx.strokeStyle=C.green;lx.lineWidth=3;
+  lx.beginPath();lx.ellipse(170,150,120,62,0,0,Math.PI*2);lx.fill();lx.stroke();
+  lx.fillRect(140,200,60,60);lx.beginPath();lx.moveTo(140,205);lx.lineTo(140,260);lx.moveTo(200,205);lx.lineTo(200,260);lx.stroke();
+  // presyn bar
+  lx.fillStyle=C.pinkS;lx.strokeStyle=C.pink;lx.beginPath();lx.ellipse(170,30,120,34,0,0,Math.PI*2);lx.fill();lx.stroke();
+  lx.lineWidth=1;lx.fillStyle=C.pinkD;lx.font='600 22px system-ui';lx.textAlign='center';lx.fillText('sending neuron',170,34);
+  lx.fillStyle=C.greenD;lx.fillText('receiving spine',170,235);
+  // receptors
+  const n=ampa+2,span=200;
+  for(let i=0;i<n;i++){const x=70+i*span/(n-1);const isN=(i===1||i===n-2);
+    lx.fillStyle=isN?C.violet:C.greenD;lx.beginPath();lx.roundRect?lx.roundRect(x-6,86,12,20,4):lx.rect(x-6,86,12,20);lx.fill();
+    if(isN&&mgOut<=0){lx.fillStyle='#c9c2c6';lx.beginPath();lx.arc(x,84,5,0,7);lx.fill();}
+  }
+  if(mgOut>0){mgOut--;}
+  if(caFlash>0){lx.fillStyle=`rgba(90,160,200,${caFlash/90*.6})`;for(let k=0;k<14;k++){lx.beginPath();lx.arc(110+Math.random()*120,120+Math.random()*60,3,0,7);lx.fill();}caFlash--;}
+  // pulses traveling
+  pulses=pulses.filter(p=>{p.t+=4;const y=50+p.t;lx.fillStyle=C.gold;for(let k=0;k<5;k++){lx.beginPath();lx.arc(120+k*25,y,3,0,7);lx.fill();}return p.t<32});
+  // EPSP graph
+  const gx=330,gw=W-gx-15,gy=40,gh=180;
+  lx.strokeStyle='#e7dfe1';lx.strokeRect(gx,gy,gw,gh);
+  lx.fillStyle=C.muted;lx.textAlign='left';lx.fillText('response in receiving cell',gx+6,gy-8);
+  lx.strokeStyle=C.pinkD;lx.lineWidth=2;lx.beginPath();
+  let pts=[];for(let i=0;i<gw;i++){let v=0;epsps.forEach(e=>{const t=(e.t- (gw-i))/6;if(t>0)v+=e.amp*t*Math.exp(1-t)});pts.push(v)}
+  pts.forEach((v,i)=>{const Y=gy+gh-12-v*38;i?lx.lineTo(gx+i,Math.max(gy+2,Y)):lx.moveTo(gx+i,Y)});lx.stroke();lx.lineWidth=1;
+  epsps.forEach(e=>e.t+=1.6);epsps=epsps.filter(e=>e.t<gw+80);
+  lx.fillStyle=C.greenD;lx.fillText('AMPA receptors: '+ampa,gx+6,gy+gh+20);
+}
+/* ---------- 4. CONSOLIDATION ---------- */
+const cc=$('consCanvas'),cx=cc.getContext('2d');
+const nodes=[{n:'sight 🏖️',x:90,y:70},{n:'sound 🌊',x:320,y:40},{n:'smell 🧂',x:550,y:70},{n:'feeling 😊',x:110,y:220},{n:'who 👫',x:530,y:220}];
+const hip={x:320,y:250};let cueAnim=0,timeT=0,playing=false;
+const timeSl=$('timeSl');
+const labels=t=>t<8?'just now':t<25?'a few hours':t<45?'a few days':t<65?'weeks':t<85?'months':'years';
+timeSl.oninput=()=>{timeT=+timeSl.value;$('timeVal').textContent=labels(timeT);};
+$('recallBtn').onclick=()=>{cueAnim=1;
+  const t=timeT/100;
+  $('consStatus').textContent=t<.4?'Cue → hippocampus re-links all the pieces (pattern completion).':t<.8?'Both the hippocampus and the new cortical links help bring it back.':'Mostly cortex-to-cortex now. The gist comes back even with little hippocampal help.';};
+$('playTime').onclick=()=>{playing=!playing;$('playTime').textContent=playing?'⏸ Pause':'▶ Play time';};
+function drawCons(ts){
+  if(playing){timeT=Math.min(100,timeT+.25);timeSl.value=timeT;$('timeVal').textContent=labels(timeT);if(timeT>=100)playing=false,$('playTime').textContent='▶ Play time';}
+  const W=cc.width,H=cc.height,t=timeT/100;cx.clearRect(0,0,W,H);
+  // cortex arc
+  cx.strokeStyle=C.pinkS;cx.lineWidth=34;cx.beginPath();cx.arc(320,330,300,Math.PI*1.08,Math.PI*1.92);cx.stroke();cx.lineWidth=1;
+  cx.fillStyle=C.muted;cx.font='600 22px system-ui';cx.textAlign='center';cx.fillText('cortex',320,18);
+  const hW=Math.max(.08,1-t*1.05),cW=Math.min(1,Math.max(0,(t-.1)*1.4));
+  const pulse=cueAnim>0?(Math.sin(cueAnim*.25)+1)/2:0;
+  // hip links
+  nodes.forEach(n=>{cx.strokeStyle=`rgba(127,174,143,${.15+hW*.85})`;cx.lineWidth=1+hW*5;cx.setLineDash(hW<.3?[4,6]:[]);
+    cx.beginPath();cx.moveTo(hip.x,hip.y);cx.quadraticCurveTo((hip.x+n.x)/2,(hip.y+n.y)/2+30,n.x,n.y);cx.stroke();});
+  cx.setLineDash([]);
+  // cortical links
+  for(let i=0;i<nodes.length;i++)for(let j=i+1;j<nodes.length;j++){const a=nodes[i],b=nodes[j];
+    cx.strokeStyle=`rgba(217,140,165,${cW*.9})`;cx.lineWidth=cW*4;cx.beginPath();cx.moveTo(a.x,a.y);cx.lineTo(b.x,b.y);cx.stroke();}
+  cx.lineWidth=1;
+  // replay dots along hip links (hippocampus teaching cortex)
+  const ph=(ts/1400)%1;
+  if(t<.95)nodes.forEach((n,k)=>{const p=(ph+k*.2)%1;const X=hip.x+(n.x-hip.x)*p,Y=hip.y+(n.y-hip.y)*p+30*4*p*(1-p)*.5;
+    cx.fillStyle=`rgba(79,132,99,${hW})`;cx.beginPath();cx.arc(X,Y,3.5,0,7);cx.fill();});
+  // nodes
+  nodes.forEach((n,k)=>{const lit=cueAnim>0&&(k===2||cueAnim>20);
+    cx.fillStyle=lit?`rgba(242,184,202,${.6+pulse*.4})`:'#fffdfb';cx.strokeStyle=C.pinkD;cx.lineWidth=2;
+    cx.beginPath();cx.arc(n.x,n.y,26+(lit?pulse*5:0),0,7);cx.fill();cx.stroke();cx.lineWidth=1;
+    cx.fillStyle=C.ink;cx.font='600 22px system-ui';cx.fillText(n.n,n.x,n.y+44);});
+  // hippocampus seahorse-ish
+  cx.save();cx.translate(hip.x,hip.y);cx.fillStyle=`rgba(127,174,143,${.35+hW*.65})`;
+  cx.beginPath();cx.moveTo(-40,0);cx.bezierCurveTo(-40,-30,10,-34,30,-14);cx.bezierCurveTo(48,4,30,30,10,22);cx.bezierCurveTo(-4,16,4,4,14,6);cx.bezierCurveTo(2,-14,-28,-10,-26,8);cx.bezierCurveTo(-24,30,-50,30,-40,0);cx.fill();
+  cx.restore();cx.fillStyle=C.greenD;cx.fillText('hippocampus',hip.x,hip.y+50);
+  if(cueAnim>0){cueAnim++;if(cueAnim>140)cueAnim=0;}
+  // meter
+  cx.textAlign='left';cx.fillStyle=C.muted;cx.font='600 20px system-ui';
+  cx.fillText('hippocampus needed',8,H-28);cx.fillStyle=C.green;cx.fillRect(180,H-40,140*hW,12);
+  cx.fillStyle=C.muted;cx.fillText('cortical links',8,H-10);cx.fillStyle=C.pink;cx.fillRect(180,H-20,140*cW,12);
+}
+/* ---------- 5. SLEEP ---------- */
+const hc=$('hypno'),hx=hc.getContext('2d'),wc=$('waves'),wx=wc.getContext('2d');
+// stylised 8h hypnogram: stages 0 wake,1 REM,2 N1,3 N2,4 N3
+const hyp=[[0,0],[.15,2],[.3,3],[.55,4],[1.1,3],[1.3,1],[1.5,3],[1.8,4],[2.3,3],[2.7,1],[3.05,3],[3.4,4],[3.6,3],[4.1,1],[4.6,3],[5.3,1],[5.9,3],[6.4,1],[7.2,2],[7.4,3],[7.7,1],[8,0]];
+const stageAt=h=>{let s=0;for(const [t,v] of hyp)if(h>=t)s=v;return s};
+let sleepMode='wake',nightH=-1;
+document.querySelectorAll('[data-stage]').forEach(b=>b.onclick=()=>{nightH=-1;setMode(b.dataset.stage)});
+function setMode(m){sleepMode=m;document.querySelectorAll('[data-stage]').forEach(b=>b.classList.toggle('on',b.dataset.stage===m));
+  $('sleepStatus').textContent={wake:'Awake: fast, low-amplitude activity. The hippocampus is busy encoding new experiences.',
+   nrem:'Deep NREM: slow oscillations (~1 Hz) + spindles (~12–15 Hz) + ripples (~150–250 Hz) line up. Hippocampal replay → cortex.',
+   rem:'REM: wake-like, fast activity with theta rhythm; muscles relaxed, vivid dreams. Linked to emotional and skill memory.'}[m];}
+setMode('wake');
+$('nightBtn').onclick=()=>{nightH=0;};
+function drawHyp(){
+  const W=hc.width,H=hc.height,L=114,R=W-10,T=22,B=H-34;hx.clearRect(0,0,W,H);
+  const yS=s=>T+[0,1,2,3,4][s]*(B-T)/4; const xH=h=>L+h/8*(R-L);
+  hx.font='600 20px system-ui';hx.fillStyle=C.muted;hx.textAlign='right';
+  ['Awake','REM','N1','N2','N3 deep'].forEach((l,i)=>hx.fillText(l,L-6,yS(i)+4));
+  hx.textAlign='center';for(let h=0;h<=8;h+=2)hx.fillText(h+'h',xH(h)+(h===0?14:0),H-12);
+  hx.strokeStyle='#efe8ea';for(let i=0;i<5;i++){hx.beginPath();hx.moveTo(L,yS(i));hx.lineTo(R,yS(i));hx.stroke();}
+  hx.lineWidth=2.5;
+  for(let i=0;i<hyp.length-1;i++){const [t,s]=hyp[i],[t2,s2]=hyp[i+1];
+    hx.strokeStyle=s===1?C.pink:s===4?C.greenD:C.green;hx.beginPath();hx.moveTo(xH(t),yS(s));hx.lineTo(xH(t2),yS(s));hx.stroke();
+    hx.strokeStyle='#cfc4c8';hx.lineWidth=1;hx.beginPath();hx.moveTo(xH(t2),yS(s));hx.lineTo(xH(t2),yS(s2));hx.stroke();hx.lineWidth=2.5;}
+  hx.lineWidth=1;
+  if(nightH>=0){hx.strokeStyle=C.pinkD;hx.beginPath();hx.moveTo(xH(nightH),T-6);hx.lineTo(xH(nightH),B);hx.stroke();
+    hx.fillStyle=C.pinkD;hx.beginPath();hx.arc(xH(nightH),yS(stageAt(nightH)),5,0,7);hx.fill();}
+  
+}
+let wt=0;
+function drawWaves(){
+  const W=wc.width,H=wc.height;wx.clearRect(0,0,W,H);wt+=1;
+  if(nightH>=0){nightH+=.012;const s=stageAt(nightH);const m=s===4||s===3?'nrem':s===1?'rem':'wake';if(m!==sleepMode)setMode(m);if(nightH>=8){nightH=-1;}}
+  const rows=[['Cortex EEG',45],['Hippocampus',125],['Replay (place cells)',205]];
+  wx.font='600 20px system-ui';wx.fillStyle=C.muted;rows.forEach(([l,y])=>wx.fillText(l,6,y-30));
+  const N=W-20;
+  // cortex
+  wx.strokeStyle=C.pinkD;wx.lineWidth=1.6;wx.beginPath();
+  for(let i=0;i<N;i++){const t=(i+wt*2)/60;let v;
+    if(sleepMode==='nrem'){const so=Math.sin(t*0.9);v=so*20;const spin=Math.max(0,so)**3*Math.sin(t*14)*7;v+=spin;}
+    else if(sleepMode==='rem'){v=Math.sin(t*6.3)*5+Math.sin(t*17+1)*3+Math.sin(t*29)*2;}
+    else v=Math.sin(t*19)*3+Math.sin(t*33+2)*2.5+Math.sin(t*47)*1.5;
+    const Y=45-v;i?wx.lineTo(10+i,Y):wx.moveTo(10,Y);}wx.stroke();
+  // hippocampus
+  wx.strokeStyle=C.greenD;wx.beginPath();
+  for(let i=0;i<N;i++){const t=(i+wt*2)/60;let v;
+    if(sleepMode==='nrem'){const so=Math.sin(t*0.9);const burst=so>.85?Math.sin(t*90)*14*(so-.85)/.15:0;v=burst+Math.sin(t*5)*1.5;}
+    else if(sleepMode==='rem'||sleepMode==='wake'){v=Math.sin(t*5.5)*9+Math.sin(t*40)*1.5;}
+    const Y=125-v;i?wx.lineTo(10+i,Y):wx.moveTo(10,Y);}wx.stroke();wx.lineWidth=1;
+  wx.fillStyle=C.muted;wx.textAlign='right';
+  wx.fillText(sleepMode==='nrem'?'slow oscillation + spindles':sleepMode==='rem'?'fast, wake-like':'fast, low-amplitude',W-8,80);
+  wx.fillText(sleepMode==='nrem'?'sharp-wave ripples ride the up-states':'theta rhythm (~4–8 Hz)',W-8,160);wx.textAlign='left';
+  // replay raster: 6 cells
+  const cols=[C.pink,C.pinkD,C.gold,C.green,C.greenD,C.violet];
+  for(let c=0;c<6;c++){const y=180+c*12;wx.fillStyle='#efe8ea';wx.fillRect(10,y,N,1);
+    wx.fillStyle=cols[c];
+    for(let i=0;i<N;i+=1){const t=(i+wt*2)/60;let fire=false;
+      if(sleepMode==='wake'){const pos=(t*.5)%6;fire=Math.abs(pos-c)<.12&&((i*7)%3===0);}
+      else if(sleepMode==='nrem'){const so=Math.sin(t*0.9);if(so>.85){const ph=((so-.85)/.15)*6;fire=Math.abs(ph-c)<.25&&(i%2===0);}}
+      else fire=Math.random()<.004;
+      if(fire)wx.fillRect(10+i,y-5,2,10);}
+  }
+}
+/* ---------- QUIZ ---------- */
+const Q=[
+ ['At rest, a typical neuron\'s membrane voltage is about…',['+30 mV','0 mV','−70 mV','−200 mV'],2,'Around −70 mV. The inside is negative compared with the outside.'],
+ ['What does "all-or-none" mean for an action potential?',['Every neuron fires at once','Once threshold is reached, the spike is always the same size','Neurons only fire when you sleep','Bigger inputs make bigger spikes'],1,'Spike size is fixed. Stronger inputs raise the firing rate instead.'],
+ ['Which ion rushes INTO the neuron to cause the rising phase of the spike?',['Sodium (Na⁺)','Potassium (K⁺)','Chloride (Cl⁻)','Iron (Fe²⁺)'],0,'Voltage-gated Na⁺ channels open and Na⁺ flows in. Then K⁺ flows out to reset.'],
+ ['What is the brain\'s main excitatory neurotransmitter?',['GABA','Glutamate','Melatonin','Insulin'],1,'Glutamate excites. GABA is the main inhibitory one.'],
+ ['Why is the NMDA receptor called a "coincidence detector"?',['It only opens if glutamate binds AND the cell is already depolarised','It counts how many times you blink','It opens only during REM sleep','It detects light'],0,'The Mg²⁺ plug leaves only when the receiving cell is active, so it needs both cells active together.'],
+ ['Long-term potentiation (LTP) makes a synapse stronger mainly by…',['Making the neuron bigger','Adding more AMPA receptors (and later, structural growth)','Removing all glutamate','Turning the neuron off'],1,'Ca²⁺ through NMDA receptors triggers insertion of more AMPA receptors.'],
+ ['Patient H.M. lost both hippocampi. What could he NOT do afterwards?',['Speak','Remember his childhood at all','Form new lasting memories of events','Learn any new motor skill'],2,'He kept many older memories and could learn skills like mirror drawing, but couldn\'t form new episodic memories.'],
+ ['In systems consolidation, over time a memory comes to depend more on…',['The cortex','The spinal cord','The retina','The stomach'],0,'Repeated reactivation builds cortex-to-cortex links. How fully the hippocampus drops out is still debated.'],
+ ['During deep NREM sleep, hippocampal replay happens during…',['Sneezes','Sharp-wave ripples','Rapid eye movements only','Muscle twitches'],1,'Ripples, often coupled to spindles and slow oscillations, carry compressed replay of recent experience.'],
+ ['When in the night do we get the most deep (N3) sleep?',['Evenly through the night','Mostly in the first half','Only right before waking','Never in adults'],1,'Deep slow-wave sleep dominates early cycles. REM gets longer towards morning.'],
+];
+let answered=0,right=0;
+function buildQuiz(){const box=$('quizBox');box.innerHTML='';answered=0;right=0;$('score').textContent='';
+  Q.forEach(([q,opts,ans,why],i)=>{const d=document.createElement('div');d.className='q';
+    d.innerHTML=`<p>${i+1}. ${q}</p>`;
+    opts.forEach((o,j)=>{const b=document.createElement('button');b.className='opt';b.textContent=o;
+      b.onclick=()=>{if(d.classList.contains('done'))return;d.classList.add('done');answered++;
+        if(j===ans){b.classList.add('right');right++}else{b.classList.add('wrong');d.querySelectorAll('.opt')[ans].classList.add('right')}
+        if(answered===Q.length){$('score').textContent=`You scored ${right}/10 ${right>=9?'🧠✨ Memory master!':right>=6?'🌿 Nicely consolidated!':'🌸 Sleep on it and try again!'}`;}};
+      d.appendChild(b)});
+    const w=document.createElement('div');w.className='why';w.textContent=why;d.appendChild(w);box.appendChild(d);});}
+$('quizReset').onclick=buildQuiz;buildQuiz();
+
+/* ---------- MAIN LOOP ---------- */
+function loop(ts){
+  // neuron trace
+  let v=-70;if(stimT!==null){const t=(ts-stimT)/40; v=vAt(t-1); if(t>60)stimT=null;}
+  trace.push(v+(Math.random()-.5)*.6);trace.shift();
+  if(visible(vc))drawTrace();
+  if(spikeAnim!==null){const p=(ts-spikeAnim)/900;
+    if(p>.12&&p<1.12){const pt=axon.getPointAtLength(Math.min(1,p-.12)*axLen);spike.setAttribute('cx',pt.x);spike.setAttribute('cy',pt.y);spike.setAttribute('opacity',1);}
+    else if(p>=1.12){spike.setAttribute('opacity',0);spikeAnim=null;}}
+  stepSyn();
+  if(visible(lc))drawLTP();
+  if(visible(cc))drawCons(ts);
+  if(visible(hc))drawHyp();
+  if(visible(wc))drawWaves();
+  requestAnimationFrame(loop);
+}
+requestAnimationFrame(loop);
+})();
+</script>
+</body>
+</html>
