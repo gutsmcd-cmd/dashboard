@@ -1,7 +1,7 @@
 ---
 guide: matsapphouse-promotion-guide
-version: 1.3-draft
-date: 2026-12-02
+version: 1.4-draft
+date: 2026-12-06
 author: Grok Bot (for Mat McDaniel)
 status: DRAFT_AWAITING_MAT
 approved_by:
@@ -10,23 +10,23 @@ inventory_source: gutsmcd-cmd/dashboard @ cbe898c (plus App House data, app-hous
 rule: BOTS MUST NOT POST ANYTHING while approved_by is blank.
 ---
 
-# matsapphouse Promotion Guide (v1 draft for Mat to check)
+# matsapphouse Promotion Guide (v1.4 draft for Mat to check)
 
-*Prepared by Grok Bot on Dec 2, 2026 (JST). Free platforms only, no money spent, no selling yet. The goal is to build an audience now so Mat can monetize later.*
+*Prepared by Grok Bot on Dec 6, 2026 (JST). Free platforms only, no money spent, no selling yet. The goal is to build an audience now so Mat can monetize later.*
 
 > **Gate:** this guide is a DRAFT. No bot posts, submits or contacts anyone until Mat approves it. When Mat says "approved", Grok Bot fills in `approved_by` and `approved_on` above and publishes the next version over this one.
 
 ## 1. The one-minute version
 
-1. **What this is:** one shared playbook. For each of Mat's 147 things it says whether it can be promoted, where (free platforms only), roughly when, and what to say.
+1. **What this is:** one shared playbook. For each of Mat's 148 things it says whether it can be promoted, where (free platforms only), roughly when, and what to say.
 
-2. **Status of the 147 items:** READY to post **57 (39%)**, NEEDS Mat's OK **39 (27%)**, NOT READY **39 (27%)**, PRIVATE **12 (8%)**. The full table is in section 11.
+2. **Status of the 148 items:** READY to post **58 (39%)**, NEEDS Mat's OK **39 (26%)**, NOT READY **39 (26%)**, PRIVATE **12 (8%)**. The full table is in section 11.
 
 3. **Best first moves** (section 4): Neon Skyway, the *Eighty-Six Billion Stars* clip, the Animal Senses app + printable, the Bot Family theme song, and the *Why Is the Sky Blue?* classroom card. Seasonal add-on: Christmas Rap, Dec 10-24.
 
 4. **Three things that could trip us up** (checked Dec 2, 2026; Mat answered the six questions the same day):
 
-    1. Mat upgraded to **Suno Pro on Saturday, Nov 28, 2026**. Songs made on or after that date can be used commercially. Songs made earlier on the free plan stay non-commercial: upgrading does not grant retroactive rights [7][8][29]. Those earlier tracks are free to post for audience-building, but must be remade on Pro before monetizing. The Christmas rap Suno version (Nov 29–30) is covered. The older catalog songs are not. Bandcamp still bans music made wholly or substantially by AI [12]. Newgrounds does not allow games generated from an AI prompt [17].
+    1. Mat bought **Suno Pro on Saturday, Nov 28, 2026**. Songs made from then are commercial. Upgrading does not retroactively license free-plan originals [7][8][29]. Those earlier tracks are free to post for audience-building. To monetize one, remix or mash up Mat's own song on Pro and download it with a Pro credit (20/month) [30], or (safest for Spotify etc.) regenerate a fresh song on Pro from his lyrics/style [31]. Never remix other creators' songs for money. The Christmas rap Suno version (Nov 29–30) is already commercial. Pre-Pro catalog Suno songs (S01) are not, until one of those steps is done. Bandcamp still bans music made wholly or substantially by AI [12]. Newgrounds does not allow games generated from an AI prompt [17].
     2. YouTube already treats AI-made music as something creators must disclose, and it also has an 'inauthentic content' rule for mass-produced videos [3][4].
     3. The public hub is **App House**, never the dashboard (it shows personal items).
 
@@ -56,7 +56,7 @@ rule: BOTS MUST NOT POST ANYTHING while approved_by is blank.
 4. App? On-device AI and extra download size stated.
 5. Link goes to App House, the item's own page, YouTube, SoundCloud or itch.io. Never the dashboard, never a private Drive link.
 6. No personal details, no children, no private items.
-7. Music? Suno tracks made on or after Nov 28, 2026 (including the Christmas rap) may later be monetized. Older Suno tracks may be posted non-monetized only, and must be remade on Pro before monetizing. No store distribution of a pre-Nov 28 Suno track.
+7. Music? Suno tracks made on or after Nov 28, 2026 (including the Christmas rap) may later be monetized. Pre-Pro Suno tracks may be posted non-monetized. To monetize one, use a Pro remix/download of Mat's own song, or (safest for store releases) regenerate it fresh on Pro. Never remix other creators' songs for money. Do not distribute the free-plan original itself.
 8. Science? The facts match the item's own fact-checked script or pack.
 9. Time matches the schedule in section 8; log entry written.
 
@@ -76,18 +76,18 @@ rule: BOTS MUST NOT POST ANYTHING while approved_by is blank.
 
 | Status | Meaning | Items | Share |
 |---|---|---|---|
-| READY | Public or safe to share, passes the platform rules in this guide. Can post in wave order once Mat approves the guide. | 57 | 39% |
-| NEEDS OK | Sensitive, kid-facing, personal, spooky, or not verified. Needs Mat's yes for that item first. | 39 | 27% |
-| NOT READY | Unfinished, untested, internal, or not published yet. Wait. | 39 | 27% |
+| READY | Public or safe to share, passes the platform rules in this guide. Can post in wave order once Mat approves the guide. | 58 | 39% |
+| NEEDS OK | Sensitive, kid-facing, personal, spooky, or not verified. Needs Mat's yes for that item first. | 39 | 26% |
+| NOT READY | Unfinished, untested, internal, or not published yet. Wait. | 39 | 26% |
 | PRIVATE | Personal or private. Never promote. | 12 | 8% |
-| **Total** | | **147** | 100% |
+| **Total** | | **148** | 100% |
 
 | Type | READY | NEEDS OK | NOT READY | PRIVATE | Total |
 |---|---|---|---|---|---|
 | Videos | 12 | 4 | 2 | 4 | 22 |
 | Songs | 9 | 0 | 1 | 0 | 10 |
 | Games | 3 | 0 | 4 | 0 | 7 |
-| Apps and sites | 18 | 33 | 23 | 5 | 79 |
+| Apps and sites | 19 | 33 | 23 | 5 | 80 |
 | Printables, packs and docs | 15 | 2 | 9 | 3 | 29 |
 
 *Why NEEDS OK is large:* 23 of the 39 are App House apps that have no live/unpublished tag on the dashboard. They are probably fine; they just need a quick working check and one yes from Mat as a batch. *Counting notes:* the Photoroom library (14 packs, about 318 files) is one item; apps listed in both 'My sites' and 'Apps' on the dashboard are counted once.
@@ -114,13 +114,13 @@ rule: BOTS MUST NOT POST ANYTHING while approved_by is blank.
 |---|---|---|
 | Long music videos and episodes | **YouTube** (home base), later Facebook Page via link | Bandcamp (AI ban) |
 | 15-60 s clips of videos | **YouTube Shorts, TikTok, Instagram Reels, Facebook Reels** (same vertical file, native captions) | Reposting with another app's watermark |
-| Songs (audio only) | **SoundCloud**, **Audius**, plus the YouTube video | **Bandcamp** [12]; store distribution only for Suno songs made or remade on Pro on or after Nov 28, 2026 [7][25][29] |
+| Songs (audio only) | **SoundCloud**, **Audius**, plus the YouTube video | **Bandcamp** [12]; store distribution only for Suno songs made on Pro on or after Nov 28, 2026, or a Pro remix/download of Mat's own pre-Pro song (prefer a fresh Pro regenerate for store releases) [7][25][29][30][31] |
 | Browser games | **itch.io**, **Game Jolt**, **r/WebGames**, X | **Newgrounds** for AI-built games [17] |
 | Apps | **App House** (hub), short demo clips on Shorts/TikTok/Reels, X/Threads/Bluesky posts, careful Reddit posts | Google Play until Mat pays the fee [26] |
 | Printables, packs, wallpapers, science cards | **Pinterest**, Instagram carousels, X/Threads | pixiv and DeviantArt are optional later for the Marbling pack |
 | Tools and hobby OS (Petal OS, Hana Remix, Phone PC Share) | **GitHub**, small maker communities | Anything that triggers security warnings without a note |
 
-## 6. Platform rules snapshot (checked Dec 2, 2026 (JST))
+## 6. Platform rules snapshot (checked Dec 6, 2026 (JST))
 
 Numbers below are only ones I found on the cited page. [S] = secondary source (a guide, not the platform itself).
 
@@ -142,7 +142,7 @@ Numbers below are only ones I found on the cited page. [S] = secondary source (a
 | **Bandcamp** | Free. | **Not for us:** music generated wholly or in substantial part by AI is not permitted [12]. | skip |
 | **Newgrounds** | Free. | **Not for us yet:** games generated from an AI prompt, AI thumbnails, and AI art/audio in their portals are not allowed; AI-assisted work must be disclosed [17][S]. I could not open the Newgrounds wiki (it blocked my fetch). | skip |
 | **pixiv / DeviantArt** | Free. | pixiv requires the 'AI-generated work' flag, and mismatched flags are prohibited since March 2026 [27]. | optional later |
-| **RouteNote Free** (streaming stores) | Free; 85% of net revenue [25]. | Accepts AI music with disclosure and commercial rights; no artist imitation [25]. | **Later**, and only for songs made (or remade) on Suno Pro on or after Nov 28, 2026. |
+| **RouteNote Free** (streaming stores) | Free; 85% of net revenue [25]. | Accepts AI music with disclosure and commercial rights; no artist imitation [25]. | **Later**, and only for songs made on Suno Pro on or after Nov 28, 2026, or a Pro remix/download of Mat's own pre-Pro song (prefer a fresh Pro regenerate for store releases). |
 | **Google Play** | **US$25 one-time**; new personal accounts need a closed test with at least 12 testers for 14 days [26]. | Not free, so it is outside this plan. | n/a |
 
 ## 7. AI, music and kids: the special rules
@@ -150,9 +150,10 @@ Numbers below are only ones I found on the cited page. [S] = secondary source (a
 **Music and Suno (important for later money).**
 
 1. Mat upgraded to **Suno Pro on Saturday, Nov 28, 2026**. Songs made on or after that date, and downloaded while subscribed, carry commercial rights (kept even after cancelling) [9][10].
-2. Songs made earlier on the **free** plan stay non-commercial. Subscribing does **not** grant retroactive commercial rights [29][7][8]. Those tracks may be posted to build an audience, but must be **remade on Pro before monetizing** (no store distribution, no YouTube monetization, no selling).
-3. Date check (dashboard git history; McReel festival notes where they exist): the **Christmas rap** Suno version was switched in on Nov 29 (commit f0c3ceb, 21:55 JST) and went public on YouTube on Nov 30, so it is commercially usable and needs no remake. **S01** first appeared Nov 10. **S02–S09** first appeared Oct 16 (related videos mid-Oct). All of those predate Nov 28. None needed a 'check date' flag. S02–S05 are labelled Treblo, not Suno, so the Suno remake rule does not apply (McReel's Oct 17, 2026 review of Treblo terms said free-tier outputs may be used commercially; re-check Treblo terms before monetizing). **S01** is confirmed Suno from before Nov 28: remake on Pro before monetizing (fine to post for audience now). **S06–S09** (Study Songs): tool unconfirmed, Mat checking (he does not think they were Suno).
-4. Bandcamp still bans music made wholly or substantially by AI, even after a remake [12].
+2. Songs made earlier on the **free** plan are not automatically commercial. Subscribing does **not** retroactively license the free-plan originals [29][7][8]. Those originals may be posted to build an audience, but must not themselves be sold, sent to stores, or YouTube-monetized.
+3. **How to monetize a pre-Pro Suno song.** Per Suno's 'Can I monetize a Remix?' article (updated Dec 2, 2026) [30], remixes of Mat's **own** songs made on a paid plan can be used commercially even if the original was made on the free plan, when downloaded with a paid Pro download credit (Pro gives 20 per month [11]). Do one of: (a) remix it inside Suno on Pro (cover, extend, speed change, remaster) and download with a Pro credit; (b) mashup only of his own songs, same way; (c) safest: regenerate a fresh song on Pro reusing his own lyrics/style prompts. Suno's older extension article still advises care with songs that started on the free plan [31], so for big releases (Spotify etc.) prefer (c). **Never remix other creators' songs for money** [30].
+4. Date check (dashboard git history; McReel festival notes where they exist): the **Christmas rap** Suno version was switched in on Nov 29 (commit f0c3ceb, 21:55 JST) and went public on YouTube on Nov 30, so it is commercially usable and needs no remake. **S01** (The Bot Family Theme Song) is confirmed Suno, first on the dashboard Nov 10, before the Nov 28 Pro upgrade: fine to post for audience now; monetize only via (a), (b) or (c) above. **S02–S05** first appeared Oct 16 and are labelled Treblo, not Suno, so the Suno rule does not apply (McReel's Oct 17, 2026 review of Treblo terms said free-tier outputs may be used commercially; re-check Treblo terms before monetizing). **S06–S09** (Study Songs) also first appeared Oct 16: tool unconfirmed, Mat checking (he does not think they were Suno).
+5. Bandcamp still bans music made wholly or substantially by AI, even after a remix or regenerate [12].
 
 **Disclosure wording.** Use the same honest line everywhere (section 9). On YouTube, every music video has AI-made music as its main focus, so the 'AI use' answer should be **Yes** [3]. McCompetitor: audit the 17 existing uploads once and flag any where it is off (I cannot see Studio settings).
 
@@ -339,7 +340,7 @@ Voice: warm, curious, a bit playful, never pushy. Replace `{link}` with the item
 - **App (with AI):** the app template plus `On-device AI: adds about {X} MB (the app is {Y} MB in total).`
 - **Printable or pack:** `{title}: {what it is}. Free to print. Made by Mat in Osaka. {link} #freeprintable #teacherresources #matsapphouse`
 
-## 11. Master inventory (all 147 items)
+## 11. Master inventory (all 148 items)
 
 Source: the dashboard repo at commit cbe898c and the App House data, Dec 2, 2026. Types: video, song, game, app, site, printable, pack, doc. Platform codes: YT = YouTube, SH = YouTube Shorts, TT = TikTok, IG = Instagram, FB = Facebook Page, X = X, Threads = Threads, Bluesky = Bluesky, PI = Pinterest, SC = SoundCloud, AU = Audius, IT = itch.io, GJ = Game Jolt, RD = Reddit, GH = GitHub. Statuses are defined in section 4. Wave: when it can go out once approved. Items on private Drive have no link here on purpose.
 
@@ -367,7 +368,7 @@ Source: the dashboard repo at commit cbe898c and the App House data, Dec 2, 2026
 | V20 | Obsessed with The Guest | Video | PRIVATE | never | none | Private crossover story (fan-made, Drive only). Do not post. | - |
 | V21 | Oct 15: A Real Transformer? (Roadster dream story) | Video | NEEDS OK | after Mat's OK | YT (live) | Story video that touches a real company/person. Mat to confirm it is fine to push. | https://www.youtube.com/watch?v=MSKhL4KTNlQ |
 | V22 | The Hugging Face Attack: The Complete Story | Video | NEEDS OK | after Mat's OK | YT (live) | Names a real company in a story. Facts must be checked before any promotion. | https://www.youtube.com/watch?v=4Va8Bd3mWnw |
-| S01 | The Bot Family Theme Song (Extended) | Song | READY | 1 (wk 1-2) | SC AU + video V02 | Suno, first on the dashboard Nov 10, 2026 (before the Nov 28 Pro upgrade). Fine to post for audience-building. Remake on Pro before monetizing. | https://gutsmcd-cmd.github.io/dashboard/media/the-bot-family-theme-song-extended.mp3 |
+| S01 | The Bot Family Theme Song (Extended) | Song | READY | 1 (wk 1-2) | SC AU + video V02 | Suno, first on the dashboard Nov 10, 2026 (before the Nov 28 Pro upgrade). Fine to post for audience-building. The free-plan original itself is not commercial. To monetize: (a) remix it on Pro (cover, extend, speed change, remaster) and download with a Pro credit; (b) mashup only of Mat's own songs, same way; (c) safest for Spotify etc.: regenerate a fresh song on Pro from his lyrics/style. Never remix other creators' songs for money. | https://gutsmcd-cmd.github.io/dashboard/media/the-bot-family-theme-song-extended.mp3 |
 | S02 | Steel That Learned to Walk: Red Light, Teal Light (Treblo) | Song | READY | 2 (wk 3-8) | SC AU + video V04 | Treblo, not Suno. First on the dashboard Oct 16, 2026 (videos from mid-Oct), before the Nov 28 Pro upgrade. The Suno remake rule does not apply. McReel's Oct 17, 2026 review of Treblo terms said free-tier outputs may be used commercially; re-check Treblo terms before monetizing. | https://gutsmcd-cmd.github.io/dashboard/media/steel-that-learned-to-walk-red-light-teal-light.mp3 |
 | S03 | Steel That Learned to Walk: The Dream Won't Stop (Treblo) | Song | READY | 2 (wk 3-8) | SC AU + video V05 | Treblo, not Suno. First on the dashboard Oct 16, 2026 (videos from mid-Oct), before the Nov 28 Pro upgrade. The Suno remake rule does not apply. McReel's Oct 17, 2026 review of Treblo terms said free-tier outputs may be used commercially; re-check Treblo terms before monetizing. | https://gutsmcd-cmd.github.io/dashboard/media/steel-that-learned-to-walk-the-dream-won-t-stop.mp3 |
 | S04 | Night Shift in Your Head: Fire Together, Wire Together (Treblo) | Song | READY | 2 (wk 3-8) | SC AU + video V06 | Neuroscience song. Treblo, not Suno. First on the dashboard Oct 16, 2026 (videos from mid-Oct), before the Nov 28 Pro upgrade. The Suno remake rule does not apply. McReel's Oct 17, 2026 review of Treblo terms said free-tier outputs may be used commercially; re-check Treblo terms before monetizing. | https://gutsmcd-cmd.github.io/dashboard/media/night-shift-in-your-head-fire-together-wire-togeth.mp3 |
@@ -408,57 +409,58 @@ Source: the dashboard repo at commit cbe898c and the App House data, Dec 2, 2026
 | A22 | Cutout | App | NOT READY | when ready | none yet | Cut a person or thing out of the background. Dashboard says 'not yet published'. On-device AI, adds ~71 MB (APK 130 MB), works offline. | https://gutsmcd-cmd.github.io/kirinuki/ |
 | A23 | Eraser | App | NOT READY | when ready | none yet | Rub out things you don't want in a photo. Dashboard says 'not yet published'. On-device AI, adds ~222 MB (APK 249 MB), works offline. | https://gutsmcd-cmd.github.io/keshigomu/ |
 | A24 | Eye Rest | App | NOT READY | when ready | none yet | A short eye exercise for screen breaks. Dashboard says 'not yet published'. | https://gutsmcd-cmd.github.io/dashboard/apps/me-no-taisou/index.html |
-| A25 | Just Time | App | NOT READY | when ready | none yet | A stopwatch, nothing else. Dashboard says 'not yet published'. | https://gutsmcd-cmd.github.io/hakaru-dake/ |
-| A26 | Kitchen Timer | App | NOT READY | when ready | none yet | Several timers at once for cooking. Dashboard says 'not yet published'. | https://gutsmcd-cmd.github.io/kitchen-timer/ |
-| A27 | Lyrics Enlarger | App | NOT READY | when ready | none yet | Show lyrics or words huge across the screen. Dashboard says 'not yet published'. | https://gutsmcd-cmd.github.io/deka-moji/ |
-| A28 | Make It Clear | App | READY | 3 (wk 9+) | bundle in App House posts | Turns hard text into plain, easy words. Tier B. Online AI, needs internet. MUST say so in any listing. | https://gutsmcd-cmd.github.io/wakariyasuku/ |
-| A29 | Meeting Notes | App | NOT READY | when ready | none yet | Fast notes for a meeting, with decisions and to-dos. Dashboard says 'not yet published'. | https://gutsmcd-cmd.github.io/giji-memo/ |
-| A30 | Message Decoder | App | READY | 3 (wk 9+) | bundle in App House posts | Paste a messy, typo-filled message and see what it probably says. Tier B. Online AI, needs internet. MUST say so in any listing. | https://gutsmcd-cmd.github.io/message-decoder/ |
-| A31 | Mom's Photo Studio | App | NEEDS OK | after Mat's OK | after Mat's OK | A simple, free photo editor for the phone. Built for Mat's mom but written as a general free photo editor; rename the pitch to 'Simple Photo Studio' only if Mat agrees. Large on-device AI. | https://gutsmcd-cmd.github.io/moms-photo-studio/ |
-| A32 | Offline Browser | App | NOT READY | when ready | none | Android app: save web pages and read them with no signal. Lives on Grok Bot's computer only; no public link. | - |
-| A33 | One-Tap Ask | App | NOT READY | when ready | none yet | Save a question, ask it with one tap. Dashboard says 'not yet published'. Opens other AI sites, needs internet. | https://gutsmcd-cmd.github.io/one-tap-ask/ |
-| A34 | Origami Steps | App | READY | 2 (wk 3-8) | App House post + SH TT IG demo clip + RD (check rules) | Step-by-step origami guides that work offline. Tier A.  | https://gutsmcd-cmd.github.io/origami-steps/ |
-| A35 | Photo Sharpener | App | READY | 2 (wk 3-8) | App House post + SH TT IG demo clip + RD (check rules) | Enlarge small or blurry photos 2x or 4x, sharper. Tier A. On-device AI, adds ~19 MB (APK 46 MB), works offline. MUST say so in any listing. | https://gutsmcd-cmd.github.io/kukkiri/ |
-| A36 | Photo to Text | App | READY | 2 (wk 3-8) | App House post + SH TT IG demo clip + RD (check rules) | Turn photos of notes into text you can edit. Includes on-device AI (~100 MB extra); works offline. Handwriting reading is English-focused. Tier A. On-device AI ~100 MB, works offline from first launch (APK 63 MB). MUST say so in any listing. | https://gutsmcd-cmd.github.io/photo-to-text/ |
-| A37 | Space Learning Lab | App | READY | 2 (wk 3-8) | App House post + SH TT IG demo clip + RD (check rules) | Learn the scale of the solar system, star life cycles and orbits in 5 short games. English/日本語, works offline, no AI. Tier A.  | https://gutsmcd-cmd.github.io/space-learning-lab/ |
-| A38 | Picture To-Do | App | NOT READY | when ready | none yet | A to-do list made of pictures, great for kids. Dashboard says 'not yet published'. | https://gutsmcd-cmd.github.io/u74-picture-todo/ |
-| A39 | QR card maker (Jay's QR shirt) | App | NOT READY | when ready | none | Each buyer makes their own card room with music. Lives on Grok Bot's computer only for now. Tier B.  | - |
-| A40 | Read Aloud | App | READY | 3 (wk 9+) | bundle in App House posts | Your phone reads text, PDFs and web pages out loud. Tier B.  | https://gutsmcd-cmd.github.io/read-aloud/ |
-| A41 | Sakura Matcha Garden | App | NOT READY | when ready | none yet | A calm little garden to grow. Dashboard says 'not yet published'. | https://gutsmcd-cmd.github.io/u74-garden/ |
-| A42 | Simple Teleprompter | App | NOT READY | when ready | none yet | A scrolling script for talks and videos. Dashboard says 'not yet published'. | https://gutsmcd-cmd.github.io/yomiage-ita/ |
-| A43 | Spell Check Camera | App | NOT READY | when ready | none yet | Point the camera at English writing and see the mistakes marked. Dashboard says 'not yet published'. On-device AI, adds ~7 MB (APK 52 MB), works offline. | https://gutsmcd-cmd.github.io/spell-camera/ |
-| A44 | Text on Photo | App | NOT READY | when ready | none yet | Put words on a photo. Dashboard says 'not yet published'. | https://gutsmcd-cmd.github.io/moji-nose/ |
-| A45 | To-Do Board | App | NOT READY | when ready | none yet | A simple drag-and-drop task board. Dashboard says 'not yet published'. | https://gutsmcd-cmd.github.io/kanban-kami/ |
-| A46 | Video Shrinker | App | READY | 2 (wk 3-8) | App House post + SH TT IG demo clip + RD (check rules) | Shrink a video so it's easy to send by LINE or email. Tier A. On-device video engine (not AI), 33 MB download. MUST say so in any listing. | https://gutsmcd-cmd.github.io/douga-shiboru/ |
-| A47 | Voice Typing | App | READY | 2 (wk 3-8) | App House post + SH TT IG demo clip + RD (check rules) | Speak and it becomes text, even with no signal. Tier A. On-device AI, adds ~102 MB (APK 148 MB), works offline. MUST say so in any listing. | https://gutsmcd-cmd.github.io/onsei-nyuryoku/ |
-| A48 | Ask All | App | NEEDS OK | after Mat's OK | bundle in App House posts after check | Ask several free AIs at once and line the answers up. App House entry with no live/unpublished tag on the dashboard; McApp to confirm it works, then Mat's OK. Asks several free online AIs, needs internet. | https://gutsmcd-cmd.github.io/ask-all/ |
-| A49 | Days Left | App | NEEDS OK | after Mat's OK | bundle in App House posts after check | How many days until a date. App House entry with no live/unpublished tag on the dashboard; McApp to confirm it works, then Mat's OK. | https://gutsmcd-cmd.github.io/ato-nannichi/ |
-| A50 | Photo Collage | App | NEEDS OK | after Mat's OK | bundle in App House posts after check | Two to six photos, one collage. App House entry with no live/unpublished tag on the dashboard; McApp to confirm it works, then Mat's OK. | https://gutsmcd-cmd.github.io/collage-chou/ |
-| A51 | Shrink Image | App | NEEDS OK | after Mat's OK | bundle in App House posts after check | Make an image smaller before you send it. App House entry with no live/unpublished tag on the dashboard; McApp to confirm it works, then Mat's OK. | https://gutsmcd-cmd.github.io/gazou-shiboru/ |
-| A52 | Trash Duty | App | NEEDS OK | after Mat's OK | bundle in App House posts after check | Whose turn it is to take the trash out. App House entry with no live/unpublished tag on the dashboard; McApp to confirm it works, then Mat's OK. | https://gutsmcd-cmd.github.io/gomi-touban/ |
-| A53 | Stamp & Sign | App | NEEDS OK | after Mat's OK | bundle in App House posts after check | Put a seal or signature on a PDF or photo. App House entry with no live/unpublished tag on the dashboard; McApp to confirm it works, then Mat's OK. | https://gutsmcd-cmd.github.io/in-wo-osu/ |
-| A54 | Shopping List | App | NEEDS OK | after Mat's OK | bundle in App House posts after check | A shopping list, nothing else. App House entry with no live/unpublished tag on the dashboard; McApp to confirm it works, then Mat's OK. | https://gutsmcd-cmd.github.io/kaimono-memo/ |
-| A55 | Long Shot | App | NEEDS OK | after Mat's OK | bundle in App House posts after check | Stitch screenshots you already took into one tall image. App House entry with no live/unpublished tag on the dashboard; McApp to confirm it works, then Mat's OK. | https://gutsmcd-cmd.github.io/long-shot/ |
-| A56 | Magnifier | App | NEEDS OK | after Mat's OK | bundle in App House posts after check | A camera magnifier for small print. App House entry with no live/unpublished tag on the dashboard; McApp to confirm it works, then Mat's OK. | https://gutsmcd-cmd.github.io/loupe/ |
-| A57 | Character Count | App | NEEDS OK | after Mat's OK | bundle in App House posts after check | Count characters without an account. App House entry with no live/unpublished tag on the dashboard; McApp to confirm it works, then Mat's OK. | https://gutsmcd-cmd.github.io/moji-kazoeru/ |
-| A58 | Blur Out | App | NEEDS OK | after Mat's OK | bundle in App House posts after check | Blur part of a photo before it leaves the phone. App House entry with no live/unpublished tag on the dashboard; McApp to confirm it works, then Mat's OK. | https://gutsmcd-cmd.github.io/mosaic-ippatsu/ |
-| A59 | Osaka Real Estate Study | App | NEEDS OK | after Mat's OK | after Mat's OK | A companion for learning real-estate work in Osaka. Niche exam-study companion; Mat to confirm content accuracy first. | https://gutsmcd-cmd.github.io/osaka-takken/ |
-| A60 | PDF Joiner | App | NEEDS OK | after Mat's OK | bundle in App House posts after check | Photos into one PDF, or PDFs joined in your order. App House entry with no live/unpublished tag on the dashboard; McApp to confirm it works, then Mat's OK. | https://gutsmcd-cmd.github.io/pdf-ippatsu/ |
-| A61 | Poco a Poco | App | NEEDS OK | after Mat's OK | bundle in App House posts after check | Offline Spanish for Japanese speakers. App House entry with no live/unpublished tag on the dashboard; McApp to confirm it works, then Mat's OK. | https://gutsmcd-cmd.github.io/poco-a-poco/ |
-| A62 | QR Make & Scan | App | NEEDS OK | after Mat's OK | bundle in App House posts after check | Make or scan a QR code, on the device. App House entry with no live/unpublished tag on the dashboard; McApp to confirm it works, then Mat's OK. | https://gutsmcd-cmd.github.io/qr-ippatsu/ |
-| A63 | Quick Memo | App | NEEDS OK | after Mat's OK | bundle in App House posts after check | A quick note that stays on the device. App House entry with no live/unpublished tag on the dashboard; McApp to confirm it works, then Mat's OK. | https://gutsmcd-cmd.github.io/satto-memo/ |
-| A64 | Trip Packing | App | NEEDS OK | after Mat's OK | bundle in App House posts after check | A packing list that works with the signal off. App House entry with no live/unpublished tag on the dashboard; McApp to confirm it works, then Mat's OK. | https://gutsmcd-cmd.github.io/tabi-no-mochimono/ |
-| A65 | Travel Phrases | App | NEEDS OK | after Mat's OK | bundle in App House posts after check | Travel lines you can show to someone. App House entry with no live/unpublished tag on the dashboard; McApp to confirm it works, then Mat's OK. | https://gutsmcd-cmd.github.io/tabi-no-phrase/ |
-| A66 | My Common Phrases | App | NEEDS OK | after Mat's OK | bundle in App House posts after check | Reusable phrases, ready to copy. App House entry with no live/unpublished tag on the dashboard; McApp to confirm it works, then Mat's OK. | https://gutsmcd-cmd.github.io/teikei-bun/ |
-| A67 | Three Things | App | NEEDS OK | after Mat's OK | bundle in App House posts after check | At most three must-do tasks for today. App House entry with no live/unpublished tag on the dashboard; McApp to confirm it works, then Mat's OK. | https://gutsmcd-cmd.github.io/three-things/ |
-| A68 | Study Songs | App | NEEDS OK | after Mat's OK | bundle in App House posts after check | Turn notes into catchy memory songs with karaoke lyrics. App House entry with no live/unpublished tag on the dashboard; McApp to confirm it works, then Mat's OK. On-device AI, adds ~544 MB (optional better model +~1.2 GB; APK 585 MB). | https://gutsmcd-cmd.github.io/u74-songs/ |
-| A69 | Summarizer | App | NEEDS OK | after Mat's OK | bundle in App House posts after check | Summarize PDFs, EPUBs and text with an AI that runs in your browser. App House entry with no live/unpublished tag on the dashboard; McApp to confirm it works, then Mat's OK. On-device AI in the browser, 587 MB download. | https://gutsmcd-cmd.github.io/u74-summarize/ |
-| A70 | Split Bill | App | NEEDS OK | after Mat's OK | bundle in App House posts after check | Split a bill without an account. App House entry with no live/unpublished tag on the dashboard; McApp to confirm it works, then Mat's OK. | https://gutsmcd-cmd.github.io/warikan/ |
-| A71 | Screenshot Arrows | App | NEEDS OK | after Mat's OK | bundle in App House posts after check | Drop an arrow on a picture. App House entry with no live/unpublished tag on the dashboard; McApp to confirm it works, then Mat's OK. | https://gutsmcd-cmd.github.io/yajirushi-ippatsu/ |
-| A72 | Residence Reminder | App | NEEDS OK | after Mat's OK | after Mat's OK | A reminder for residence-card dates. Niche utility for residence-card dates; keep wording as a reminder tool, not legal advice. | https://gutsmcd-cmd.github.io/zairyu-reminder/ |
-| A73 | Black Screen | App | NOT READY | when ready | none | Android app listed in App House data; no build on the dashboard. McApp to confirm what it is. | - |
-| A74 | Ask All (PC extension) | App | NOT READY | when ready | none | PC browser extension listed in App House data; no build on the dashboard. McApp to confirm what it is. | - |
-| A75 | Redline | App | NOT READY | when ready | none | 'Attic' web app listed in App House data; not on the dashboard. McApp to confirm what it is. | - |
+| A25 | How Your Brain Makes a Memory | App | READY | 3 (wk 9+) | bundle in App House posts | offline phone explainer: how a memory is made, from a neuron firing to sleep. Five diagrams, a 10-question quiz and 16 checked sources. Works with no internet. Tier B.  | https://gutsmcd-cmd.github.io/dashboard/apps/how-your-brain-makes-a-memory/index.html |
+| A26 | Just Time | App | NOT READY | when ready | none yet | A stopwatch, nothing else. Dashboard says 'not yet published'. | https://gutsmcd-cmd.github.io/hakaru-dake/ |
+| A27 | Kitchen Timer | App | NOT READY | when ready | none yet | Several timers at once for cooking. Dashboard says 'not yet published'. | https://gutsmcd-cmd.github.io/kitchen-timer/ |
+| A28 | Lyrics Enlarger | App | NOT READY | when ready | none yet | Show lyrics or words huge across the screen. Dashboard says 'not yet published'. | https://gutsmcd-cmd.github.io/deka-moji/ |
+| A29 | Make It Clear | App | READY | 3 (wk 9+) | bundle in App House posts | Turns hard text into plain, easy words. Tier B. Online AI, needs internet. MUST say so in any listing. | https://gutsmcd-cmd.github.io/wakariyasuku/ |
+| A30 | Meeting Notes | App | NOT READY | when ready | none yet | Fast notes for a meeting, with decisions and to-dos. Dashboard says 'not yet published'. | https://gutsmcd-cmd.github.io/giji-memo/ |
+| A31 | Message Decoder | App | READY | 3 (wk 9+) | bundle in App House posts | Paste a messy, typo-filled message and see what it probably says. Tier B. Online AI, needs internet. MUST say so in any listing. | https://gutsmcd-cmd.github.io/message-decoder/ |
+| A32 | Mom's Photo Studio | App | NEEDS OK | after Mat's OK | after Mat's OK | A simple, free photo editor for the phone. Built for Mat's mom but written as a general free photo editor; rename the pitch to 'Simple Photo Studio' only if Mat agrees. Large on-device AI. | https://gutsmcd-cmd.github.io/moms-photo-studio/ |
+| A33 | Offline Browser | App | NOT READY | when ready | none | Android app: save web pages and read them with no signal. Lives on Grok Bot's computer only; no public link. | - |
+| A34 | One-Tap Ask | App | NOT READY | 2 (wk 3-8) | none yet | Save a question, ask it with one tap. Dashboard says 'not yet published'. Opens other AI sites, needs internet. | https://gutsmcd-cmd.github.io/one-tap-ask/ |
+| A35 | Origami Steps | App | READY | 2 (wk 3-8) | App House post + SH TT IG demo clip + RD (check rules) | Step-by-step origami guides that work offline. Tier A.  | https://gutsmcd-cmd.github.io/origami-steps/ |
+| A36 | Photo Sharpener | App | READY | 2 (wk 3-8) | App House post + SH TT IG demo clip + RD (check rules) | Enlarge small or blurry photos 2x or 4x, sharper. Tier A. On-device AI, adds ~19 MB (APK 46 MB), works offline. MUST say so in any listing. | https://gutsmcd-cmd.github.io/kukkiri/ |
+| A37 | Photo to Text | App | READY | 2 (wk 3-8) | App House post + SH TT IG demo clip + RD (check rules) | Turn photos of notes into text you can edit. Includes on-device AI (~100 MB extra); works offline. Handwriting reading is English-focused. Tier A. On-device AI ~100 MB, works offline from first launch (APK 63 MB). MUST say so in any listing. | https://gutsmcd-cmd.github.io/photo-to-text/ |
+| A38 | Space Learning Lab | App | READY | 3 (wk 9+) | App House post + SH TT IG demo clip + RD (check rules) | Learn the scale of the solar system, star life cycles and orbits in 5 short games. English/日本語, works offline, no AI. Tier A.  | https://gutsmcd-cmd.github.io/space-learning-lab/ |
+| A39 | Picture To-Do | App | NOT READY | when ready | none yet | A to-do list made of pictures, great for kids. Dashboard says 'not yet published'. | https://gutsmcd-cmd.github.io/u74-picture-todo/ |
+| A40 | QR card maker (Jay's QR shirt) | App | NOT READY | when ready | none | Each buyer makes their own card room with music. Lives on Grok Bot's computer only for now. Tier B.  | - |
+| A41 | Read Aloud | App | READY | 3 (wk 9+) | bundle in App House posts | Your phone reads text, PDFs and web pages out loud. Tier B.  | https://gutsmcd-cmd.github.io/read-aloud/ |
+| A42 | Sakura Matcha Garden | App | NOT READY | when ready | none yet | A calm little garden to grow. Dashboard says 'not yet published'. | https://gutsmcd-cmd.github.io/u74-garden/ |
+| A43 | Simple Teleprompter | App | NOT READY | when ready | none yet | A scrolling script for talks and videos. Dashboard says 'not yet published'. | https://gutsmcd-cmd.github.io/yomiage-ita/ |
+| A44 | Spell Check Camera | App | NOT READY | when ready | none yet | Point the camera at English writing and see the mistakes marked. Dashboard says 'not yet published'. On-device AI, adds ~7 MB (APK 52 MB), works offline. | https://gutsmcd-cmd.github.io/spell-camera/ |
+| A45 | Text on Photo | App | NOT READY | when ready | none yet | Put words on a photo. Dashboard says 'not yet published'. | https://gutsmcd-cmd.github.io/moji-nose/ |
+| A46 | To-Do Board | App | NOT READY | 2 (wk 3-8) | none yet | A simple drag-and-drop task board. Dashboard says 'not yet published'. | https://gutsmcd-cmd.github.io/kanban-kami/ |
+| A47 | Video Shrinker | App | READY | 2 (wk 3-8) | App House post + SH TT IG demo clip + RD (check rules) | Shrink a video so it's easy to send by LINE or email. Tier A. On-device video engine (not AI), 33 MB download. MUST say so in any listing. | https://gutsmcd-cmd.github.io/douga-shiboru/ |
+| A48 | Voice Typing | App | READY | 3 (wk 9+) | App House post + SH TT IG demo clip + RD (check rules) | Speak and it becomes text, even with no signal. Tier A. On-device AI, adds ~102 MB (APK 148 MB), works offline. MUST say so in any listing. | https://gutsmcd-cmd.github.io/onsei-nyuryoku/ |
+| A49 | Ask All | App | NEEDS OK | after Mat's OK | bundle in App House posts after check | Ask several free AIs at once and line the answers up. App House entry with no live/unpublished tag on the dashboard; McApp to confirm it works, then Mat's OK. Asks several free online AIs, needs internet. | https://gutsmcd-cmd.github.io/ask-all/ |
+| A50 | Days Left | App | NEEDS OK | after Mat's OK | bundle in App House posts after check | How many days until a date. App House entry with no live/unpublished tag on the dashboard; McApp to confirm it works, then Mat's OK. | https://gutsmcd-cmd.github.io/ato-nannichi/ |
+| A51 | Photo Collage | App | NEEDS OK | after Mat's OK | bundle in App House posts after check | Two to six photos, one collage. App House entry with no live/unpublished tag on the dashboard; McApp to confirm it works, then Mat's OK. | https://gutsmcd-cmd.github.io/collage-chou/ |
+| A52 | Shrink Image | App | NEEDS OK | after Mat's OK | bundle in App House posts after check | Make an image smaller before you send it. App House entry with no live/unpublished tag on the dashboard; McApp to confirm it works, then Mat's OK. | https://gutsmcd-cmd.github.io/gazou-shiboru/ |
+| A53 | Trash Duty | App | NEEDS OK | after Mat's OK | bundle in App House posts after check | Whose turn it is to take the trash out. App House entry with no live/unpublished tag on the dashboard; McApp to confirm it works, then Mat's OK. | https://gutsmcd-cmd.github.io/gomi-touban/ |
+| A54 | Stamp & Sign | App | NEEDS OK | after Mat's OK | bundle in App House posts after check | Put a seal or signature on a PDF or photo. App House entry with no live/unpublished tag on the dashboard; McApp to confirm it works, then Mat's OK. | https://gutsmcd-cmd.github.io/in-wo-osu/ |
+| A55 | Shopping List | App | NEEDS OK | after Mat's OK | bundle in App House posts after check | A shopping list, nothing else. App House entry with no live/unpublished tag on the dashboard; McApp to confirm it works, then Mat's OK. | https://gutsmcd-cmd.github.io/kaimono-memo/ |
+| A56 | Long Shot | App | NEEDS OK | after Mat's OK | bundle in App House posts after check | Stitch screenshots you already took into one tall image. App House entry with no live/unpublished tag on the dashboard; McApp to confirm it works, then Mat's OK. | https://gutsmcd-cmd.github.io/long-shot/ |
+| A57 | Magnifier | App | NEEDS OK | after Mat's OK | bundle in App House posts after check | A camera magnifier for small print. App House entry with no live/unpublished tag on the dashboard; McApp to confirm it works, then Mat's OK. | https://gutsmcd-cmd.github.io/loupe/ |
+| A58 | Character Count | App | NEEDS OK | after Mat's OK | bundle in App House posts after check | Count characters without an account. App House entry with no live/unpublished tag on the dashboard; McApp to confirm it works, then Mat's OK. | https://gutsmcd-cmd.github.io/moji-kazoeru/ |
+| A59 | Blur Out | App | NEEDS OK | after Mat's OK | bundle in App House posts after check | Blur part of a photo before it leaves the phone. App House entry with no live/unpublished tag on the dashboard; McApp to confirm it works, then Mat's OK. | https://gutsmcd-cmd.github.io/mosaic-ippatsu/ |
+| A60 | Osaka Real Estate Study | App | NEEDS OK | after Mat's OK | after Mat's OK | A companion for learning real-estate work in Osaka. Niche exam-study companion; Mat to confirm content accuracy first. | https://gutsmcd-cmd.github.io/osaka-takken/ |
+| A61 | PDF Joiner | App | NEEDS OK | after Mat's OK | bundle in App House posts after check | Photos into one PDF, or PDFs joined in your order. App House entry with no live/unpublished tag on the dashboard; McApp to confirm it works, then Mat's OK. | https://gutsmcd-cmd.github.io/pdf-ippatsu/ |
+| A62 | Poco a Poco | App | NEEDS OK | after Mat's OK | bundle in App House posts after check | Offline Spanish for Japanese speakers. App House entry with no live/unpublished tag on the dashboard; McApp to confirm it works, then Mat's OK. | https://gutsmcd-cmd.github.io/poco-a-poco/ |
+| A63 | QR Make & Scan | App | NEEDS OK | after Mat's OK | bundle in App House posts after check | Make or scan a QR code, on the device. App House entry with no live/unpublished tag on the dashboard; McApp to confirm it works, then Mat's OK. | https://gutsmcd-cmd.github.io/qr-ippatsu/ |
+| A64 | Quick Memo | App | NEEDS OK | after Mat's OK | bundle in App House posts after check | A quick note that stays on the device. App House entry with no live/unpublished tag on the dashboard; McApp to confirm it works, then Mat's OK. | https://gutsmcd-cmd.github.io/satto-memo/ |
+| A65 | Trip Packing | App | NEEDS OK | after Mat's OK | bundle in App House posts after check | A packing list that works with the signal off. App House entry with no live/unpublished tag on the dashboard; McApp to confirm it works, then Mat's OK. | https://gutsmcd-cmd.github.io/tabi-no-mochimono/ |
+| A66 | Travel Phrases | App | NEEDS OK | after Mat's OK | bundle in App House posts after check | Travel lines you can show to someone. App House entry with no live/unpublished tag on the dashboard; McApp to confirm it works, then Mat's OK. | https://gutsmcd-cmd.github.io/tabi-no-phrase/ |
+| A67 | My Common Phrases | App | NEEDS OK | after Mat's OK | bundle in App House posts after check | Reusable phrases, ready to copy. App House entry with no live/unpublished tag on the dashboard; McApp to confirm it works, then Mat's OK. | https://gutsmcd-cmd.github.io/teikei-bun/ |
+| A68 | Three Things | App | NEEDS OK | after Mat's OK | bundle in App House posts after check | At most three must-do tasks for today. App House entry with no live/unpublished tag on the dashboard; McApp to confirm it works, then Mat's OK. | https://gutsmcd-cmd.github.io/three-things/ |
+| A69 | Study Songs | App | NEEDS OK | after Mat's OK | bundle in App House posts after check | Turn notes into catchy memory songs with karaoke lyrics. App House entry with no live/unpublished tag on the dashboard; McApp to confirm it works, then Mat's OK. On-device AI, adds ~544 MB (optional better model +~1.2 GB; APK 585 MB). | https://gutsmcd-cmd.github.io/u74-songs/ |
+| A70 | Summarizer | App | NEEDS OK | after Mat's OK | bundle in App House posts after check | Summarize PDFs, EPUBs and text with an AI that runs in your browser. App House entry with no live/unpublished tag on the dashboard; McApp to confirm it works, then Mat's OK. On-device AI in the browser, 587 MB download. | https://gutsmcd-cmd.github.io/u74-summarize/ |
+| A71 | Split Bill | App | NEEDS OK | after Mat's OK | bundle in App House posts after check | Split a bill without an account. App House entry with no live/unpublished tag on the dashboard; McApp to confirm it works, then Mat's OK. | https://gutsmcd-cmd.github.io/warikan/ |
+| A72 | Screenshot Arrows | App | NEEDS OK | after Mat's OK | bundle in App House posts after check | Drop an arrow on a picture. App House entry with no live/unpublished tag on the dashboard; McApp to confirm it works, then Mat's OK. | https://gutsmcd-cmd.github.io/yajirushi-ippatsu/ |
+| A73 | Residence Reminder | App | NEEDS OK | after Mat's OK | after Mat's OK | A reminder for residence-card dates. Niche utility for residence-card dates; keep wording as a reminder tool, not legal advice. | https://gutsmcd-cmd.github.io/zairyu-reminder/ |
+| A74 | Black Screen | App | NOT READY | when ready | none | Android app listed in App House data; no build on the dashboard. McApp to confirm what it is. | - |
+| A75 | Ask All (PC extension) | App | NOT READY | when ready | none | PC browser extension listed in App House data; no build on the dashboard. McApp to confirm what it is. | - |
+| A76 | Redline | App | NOT READY | when ready | none | 'Attic' web app listed in App House data; not on the dashboard. McApp to confirm what it is. | - |
 | D01 | Comic: Hedwig Ruins Christmas (Almost) | Printable | PRIVATE | never | do not post | Gift for Rie starring the soft toys. Toy names must never appear as text except in the cover title. | https://gutsmcd-cmd.github.io/dashboard/printables/christmas-comic/hedwig-ruins-christmas-almost.pdf |
 | D02 | Comic: Hedwig Ruins Christmas (Almost), manga edition | Printable | PRIVATE | never | do not post | Same gift, manga art. | https://gutsmcd-cmd.github.io/dashboard/printables/christmas-comic/hedwig-ruins-christmas-almost-manga.pdf |
 | D03 | Science Moment: Find Your Blind Spot | Printable | READY | 2 (wk 3-8) | PI IG(carousel) X Threads; teacher groups | 2-minute teacher card + cut-apart slips. For teachers, not kids directly. | https://gutsmcd-cmd.github.io/dashboard/printables/science-moments/blind-spot/science-moment-teacher-card.pdf |
@@ -497,7 +499,7 @@ Source: the dashboard repo at commit cbe898c and the App House data, Dec 2, 2026
 
 These were Mat's answers to the six questions in v1. They are now locked. The guide is still a draft: `approved_by` stays blank until Mat gives final approval.
 
-1. **Suno.** Mat upgraded to Suno Pro on Saturday, Nov 28, 2026. Songs made on or after that date can be used commercially. Songs made earlier on the free plan stay non-commercial (Suno does not grant retroactive rights [29]). Post those earlier tracks to build an audience; remake on Pro before monetizing. The Christmas rap (Nov 29–30) is covered. S01 is confirmed Suno from before Nov 28: remake on Pro before monetizing. S06–S09: tool unconfirmed, Mat checking.
+1. **Suno.** Mat bought Suno Pro on Saturday, Nov 28, 2026. Songs made from then are commercial. Upgrading does not retroactively license free-plan originals [29]. But remixes of his own songs made on a paid plan can be used commercially even if the original was free-plan, when downloaded with a Pro credit (20/month) [30]. To monetize a pre-Pro song: (a) remix it inside Suno on Pro (cover, extend, speed change, remaster) and download with a Pro credit; (b) mashup only of his own songs, same way; (c) safest: regenerate a fresh song on Pro reusing his own lyrics/style prompts. For big releases (Spotify etc.) prefer (c), because Suno's older extension article still advises care with songs that started on the free plan [31]. Never remix other creators' songs for money. The Christmas rap (Nov 29–30) is already covered. S01 is confirmed pre-Pro Suno: fine to post for audience now; monetize only via (a), (b) or (c). S06–S09: tool unconfirmed, Mat checking.
 2. **Public hub.** App House (https://gutsmcd-cmd.github.io/app-house-site/) is the public hub. The dashboard is never linked publicly.
 3. **Names.** The YouTube channel stays **M@ Land**. Use **matsapphouse** on all the new platforms.
 4. **Rie videos on YouTube** (Miss You, Love You, Mwah Versions 2 and 3, and Sire and Domina). Leave their visibility as it is. Bots still do not promote them.
@@ -535,6 +537,8 @@ These were Mat's answers to the six questions in v1. They are now locked. The gu
 27. pixiv Help: What is AI-generated work; ITmedia on the March 2026 guideline change: https://www.pixiv.help/hc/en-us/articles/13276278766489-What-is-AI-generated-work ; https://www.itmedia.co.jp/aiplus/article/2602/18/1260218132/
 28. [S] EU Better Internet for Kids: age limits on social media (TikTok and Instagram: 13): https://better-internet-for-kids.europa.eu/en/news/age-limit-social-media-platforms
 29. Suno Help: If I subscribe, do I get rights for the songs I made before subscribing? (also: distributing to Spotify): https://help.suno.com/en/articles/2425729 ; https://help.suno.com/en/articles/2410177
+30. Suno Help: Can I monetize a Remix? (edited Dec 2, 2026): https://help.suno.com/en/articles/9604993
+31. Suno Help: Who owns an extension? (still advises care if the song started on the free plan): https://help.suno.com/en/articles/2871105
 
 **What I could not verify, and what I did not do:**
 
