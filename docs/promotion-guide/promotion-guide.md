@@ -1,7 +1,7 @@
 ---
 guide: matsapphouse-promotion-guide
-version: 1.4-draft
-date: 2026-12-06
+version: 1.5-draft
+date: 2026-12-09
 author: Grok Bot (for Mat McDaniel)
 status: DRAFT_AWAITING_MAT
 approved_by:
@@ -10,9 +10,9 @@ inventory_source: gutsmcd-cmd/dashboard @ cbe898c (plus App House data, app-hous
 rule: BOTS MUST NOT POST ANYTHING while approved_by is blank.
 ---
 
-# matsapphouse Promotion Guide (v1.4 draft for Mat to check)
+# matsapphouse Promotion Guide (v1.5 draft for Mat to check)
 
-*Prepared by Grok Bot on Dec 6, 2026 (JST). Free platforms only, no money spent, no selling yet. The goal is to build an audience now so Mat can monetize later.*
+*Prepared by Grok Bot on Dec 9, 2026 (JST). Free platforms only, no money spent, no selling yet. The goal is to build an audience now so Mat can monetize later.*
 
 > **Gate:** this guide is a DRAFT. No bot posts, submits or contacts anyone until Mat approves it. When Mat says "approved", Grok Bot fills in `approved_by` and `approved_on` above and publishes the next version over this one.
 
@@ -20,7 +20,7 @@ rule: BOTS MUST NOT POST ANYTHING while approved_by is blank.
 
 1. **What this is:** one shared playbook. For each of Mat's 148 things it says whether it can be promoted, where (free platforms only), roughly when, and what to say.
 
-2. **Status of the 148 items:** READY to post **58 (39%)**, NEEDS Mat's OK **39 (26%)**, NOT READY **39 (26%)**, PRIVATE **12 (8%)**. The full table is in section 11.
+2. **Status of the 148 items:** READY to post **56 (38%)**, NEEDS Mat's OK **39 (26%)**, NOT READY **39 (26%)**, PRIVATE **12 (8%)**, NOT PROMOTED **2 (1%)**. The full table is in section 11.
 
 3. **Best first moves** (section 4): Neon Skyway, the *Eighty-Six Billion Stars* clip, the Animal Senses app + printable, the Bot Family theme song, and the *Why Is the Sky Blue?* classroom card. Seasonal add-on: Christmas Rap, Dec 10-24.
 
@@ -44,9 +44,13 @@ rule: BOTS MUST NOT POST ANYTHING while approved_by is blank.
 8. **Protect people.** Never name Mat's workplace or students, never show children's faces or names, never post family photos, and keep anything for Rie or Mat's mom out of public posts unless Mat says yes for that item.
 9. **Honest copy.** No fake urgency, no engagement bait, no 'viral', no buying followers, no making up numbers. Do not state science facts that were not fact-checked in the item's own script or pack.
 10. **Outbound messages are drafted, not sent.** DMs, emails, collaboration asks and festival submissions go to Mat as drafts for approval (Mat's standing rule).
-11. **Replying is fine.** Warm, short replies to comments on our own posts are allowed. No promises, no arguments, no private details. Hide or ignore abuse; tell Mat if it is serious.
-12. **Re-check the rules before the first post on each platform** and note the date. Platform rules change; section 6 is a snapshot of Dec 2, 2026.
+11. **Comments: never hide or delete them, whatever they say.** Mat is pro free speech. Replying is fine: warm, short replies on our own posts, no promises, no arguments, no private details. If a comment seems legally serious, tell Mat, but do not hide it. Serious abuse is left to the platform, which can deal with it in its own way.
+12. **Re-check the rules before the first post on each platform** and note the date. Platform rules change; section 6 is a snapshot (YouTube to Google Play: Dec 2, 2026; Dailymotion and Odysee: Dec 9, 2026).
 13. **Log every post** (date/time JST, item ID, platform, link) and tell Grok Bot if an item's status changes, so this guide stays true.
+14. **Colour words.** Never mention pink and green (or pink/green hearts) in any public text: bios, captions, descriptions, copy, titles we write. Muted colours may still be used in visuals, in balance, but are never named in text. Bio line: just **Made in Osaka**.
+15. **Language and file names.** File names always use the English name of the item. Every app defaults to **English**, with a Japanese toggle, even the apps on the Japanese site. **App House** defaults to English, with a JP toggle. The planned **Japanese-audience site** defaults to Japanese, with an English toggle. Some apps may need fixing to match (McApp to check).
+16. **No rule is 100% concrete.** If breaking a rule would bring a real benefit, the bot runs the idea by Mat first and only breaks the rule if Mat agrees.
+17. **Backup video channel.** Mirror every YouTube upload on **Dailymotion** (free account, handle matsapphouse), official music videos first. Odysee is optional later.
 
 **Pre-post checklist (every post):**
 
@@ -76,19 +80,20 @@ rule: BOTS MUST NOT POST ANYTHING while approved_by is blank.
 
 | Status | Meaning | Items | Share |
 |---|---|---|---|
-| READY | Public or safe to share, passes the platform rules in this guide. Can post in wave order once Mat approves the guide. | 58 | 39% |
+| READY | Public or safe to share, passes the platform rules in this guide. Can post in wave order once Mat approves the guide. | 56 | 38% |
 | NEEDS OK | Sensitive, kid-facing, personal, spooky, or not verified. Needs Mat's yes for that item first. | 39 | 26% |
 | NOT READY | Unfinished, untested, internal, or not published yet. Wait. | 39 | 26% |
 | PRIVATE | Personal or private. Never promote. | 12 | 8% |
+| NOT PROMOTED | Mat asked to leave it alone. Do not promote it anywhere (V07 and D28, the Pink and Green theme song and theme kit). | 2 | 1% |
 | **Total** | | **148** | 100% |
 
-| Type | READY | NEEDS OK | NOT READY | PRIVATE | Total |
-|---|---|---|---|---|---|
-| Videos | 12 | 4 | 2 | 4 | 22 |
-| Songs | 9 | 0 | 1 | 0 | 10 |
-| Games | 3 | 0 | 4 | 0 | 7 |
-| Apps and sites | 19 | 33 | 23 | 5 | 80 |
-| Printables, packs and docs | 15 | 2 | 9 | 3 | 29 |
+| Type | READY | NEEDS OK | NOT READY | PRIVATE | NOT PROMOTED | Total |
+|---|---|---|---|---|---|---|
+| Videos | 11 | 4 | 2 | 4 | 1 | 22 |
+| Songs | 9 | 0 | 1 | 0 | 0 | 10 |
+| Games | 3 | 0 | 4 | 0 | 0 | 7 |
+| Apps and sites | 19 | 33 | 23 | 5 | 0 | 80 |
+| Printables, packs and docs | 14 | 2 | 9 | 3 | 1 | 29 |
 
 *Why NEEDS OK is large:* 23 of the 39 are App House apps that have no live/unpublished tag on the dashboard. They are probably fine; they just need a quick working check and one yes from Mat as a batch. *Counting notes:* the Photoroom library (14 packs, about 318 files) is one item; apps listed in both 'My sites' and 'Apps' on the dashboard are counted once.
 
@@ -112,21 +117,23 @@ rule: BOTS MUST NOT POST ANYTHING while approved_by is blank.
 
 | Kind of thing | Best free homes | Skip for now |
 |---|---|---|
-| Long music videos and episodes | **YouTube** (home base), later Facebook Page via link | Bandcamp (AI ban) |
+| Long music videos and episodes | **YouTube** (home base), **Dailymotion** mirror (backup), later Facebook Page via link | Bandcamp (AI ban); Odysee optional later |
 | 15-60 s clips of videos | **YouTube Shorts, TikTok, Instagram Reels, Facebook Reels** (same vertical file, native captions) | Reposting with another app's watermark |
 | Songs (audio only) | **SoundCloud**, **Audius**, plus the YouTube video | **Bandcamp** [12]; store distribution only for Suno songs made on Pro on or after Nov 28, 2026, or a Pro remix/download of Mat's own pre-Pro song (prefer a fresh Pro regenerate for store releases) [7][25][29][30][31] |
-| Browser games | **itch.io**, **Game Jolt**, **r/WebGames**, X | **Newgrounds** for AI-built games [17] |
+| Browser games | **itch.io**, **Game Jolt**, **r/WebGames**, X | **Newgrounds** for AI-built games [17] (why: see section 6) |
 | Apps | **App House** (hub), short demo clips on Shorts/TikTok/Reels, X/Threads/Bluesky posts, careful Reddit posts | Google Play until Mat pays the fee [26] |
 | Printables, packs, wallpapers, science cards | **Pinterest**, Instagram carousels, X/Threads | pixiv and DeviantArt are optional later for the Marbling pack |
 | Tools and hobby OS (Petal OS, Hana Remix, Phone PC Share) | **GitHub**, small maker communities | Anything that triggers security warnings without a note |
 
-## 6. Platform rules snapshot (checked Dec 6, 2026 (JST))
+## 6. Platform rules snapshot (checked Dec 9, 2026 (JST))
 
 Numbers below are only ones I found on the cited page. [S] = secondary source (a guide, not the platform itself).
 
 | Platform | Free-tier limits | AI and other rules that matter here | Monetization later |
 |---|---|---|---|
 | **YouTube** (already live as 'M@ Land') | Free. Shorts up to 3 min if vertical/square [6][S]. Long videos stay horizontal. | Disclose realistic AI content, and **music that is the main focus of the video**, with 'AI use: Yes' in Studio [3]. Mass-produced or template-style videos can be refused monetization ('inauthentic content') [4]. Set 'made for kids' accurately per video [5]. | Fan funding at 500 subscribers + 3 public uploads in 90 days + 3,000 watch hours or 3M Shorts views. Ads at 1,000 subscribers + 4,000 watch hours or 10M Shorts views [1]. **From Feb 1, 2027 new ad applicants need 8,000 watch hours or 20M Shorts views** (500-subscriber tier unchanged) [2]. |
+| **Dailymotion** (backup channel) | Free. Standard users: up to 4 GB and 2 hours per file, 15 videos or 10 hours per 24 hours; video only [32]. | Uploaders can switch on an **'AI generated content'** toggle in Studio's advanced settings; the label then shows on the player. It is voluntary, and Dailymotion's terms expect AI-generated or substantially AI-modified content to be labelled [33][34]. Turn it on for our AI-made videos. | Not checked. |
+| **Odysee** (optional later) | Free. | Welcomes AI in original works, but bans low-effort, repetitive or deceptive AI spam [35]. | Not checked. |
 | **TikTok** | Free. Minimum age 13 [28]. | Label AI-generated realistic content; TikTok may add its own label [19]. | Creator Rewards: 18+, 10,000 authentic followers, 100,000 authentic views in 30 days [19]. |
 | **Instagram** | Free professional account. Reels up to 20 min [21][S]. Minimum age 13 [28]. | Meta shows 'AI info' when it detects AI or when you disclose; disclose photorealistic video or realistic audio [20]. | Not checked. |
 | **Facebook Page / Threads** | Free. | Same Meta 'AI info' policy [20]. | Not checked. |
@@ -140,7 +147,7 @@ Numbers below are only ones I found on the cited page. [S] = secondary source (a
 | **Reddit** | Free. | Self-promotion is limited by each subreddit's rules; the 9:1 guideline means mostly contribute, rarely promote [24]. r/WebGames wants browser-playable games, a direct link and a title starting with the game name; r/playmygame allows one post per month [24][S]. | n/a |
 | **GitHub / Pages** | Free (already hosting App House and the dashboard). All 68 public site links I tested returned HTTP 200 on Dec 2. | Public repos are public: keep personal items out. | n/a |
 | **Bandcamp** | Free. | **Not for us:** music generated wholly or in substantial part by AI is not permitted [12]. | skip |
-| **Newgrounds** | Free. | **Not for us yet:** games generated from an AI prompt, AI thumbnails, and AI art/audio in their portals are not allowed; AI-assisted work must be disclosed [17][S]. I could not open the Newgrounds wiki (it blocked my fetch). | skip |
+| **Newgrounds** | Free. | **Not for us yet:** games generated from an AI prompt, AI thumbnails, and AI art/audio in their portals are not allowed; AI-assisted work must be disclosed [17][S]. That is exactly why a site full of AI-built games is not a good fit for us: the games we would bring are largely AI-built. I could not open the Newgrounds wiki (it blocked my fetch). | skip |
 | **pixiv / DeviantArt** | Free. | pixiv requires the 'AI-generated work' flag, and mismatched flags are prohibited since March 2026 [27]. | optional later |
 | **RouteNote Free** (streaming stores) | Free; 85% of net revenue [25]. | Accepts AI music with disclosure and commercial rights; no artist imitation [25]. | **Later**, and only for songs made on Suno Pro on or after Nov 28, 2026, or a Pro remix/download of Mat's own pre-Pro song (prefer a fresh Pro regenerate for store releases). |
 | **Google Play** | **US$25 one-time**; new personal accounts need a closed test with at least 12 testers for 14 days [26]. | Not free, so it is outside this plan. | n/a |
@@ -155,11 +162,13 @@ Numbers below are only ones I found on the cited page. [S] = secondary source (a
 4. Date check (dashboard git history; McReel festival notes where they exist): the **Christmas rap** Suno version was switched in on Nov 29 (commit f0c3ceb, 21:55 JST) and went public on YouTube on Nov 30, so it is commercially usable and needs no remake. **S01** (The Bot Family Theme Song) is confirmed Suno, first on the dashboard Nov 10, before the Nov 28 Pro upgrade: fine to post for audience now; monetize only via (a), (b) or (c) above. **S02–S05** first appeared Oct 16 and are labelled Treblo, not Suno, so the Suno rule does not apply (McReel's Oct 17, 2026 review of Treblo terms said free-tier outputs may be used commercially; re-check Treblo terms before monetizing). **S06–S09** (Study Songs) also first appeared Oct 16: tool unconfirmed, Mat checking (he does not think they were Suno).
 5. Bandcamp still bans music made wholly or substantially by AI, even after a remix or regenerate [12].
 
+**When the YouTube AI label is needed.** Mat talking on camera, edited only by AI-assisted trimming, needs **no** YouTube altered/synthetic label: YouTube does not require disclosure for minor edits or production assistance [3]. The label is for realistic AI content, and for **music that is the main focus of a video**, so music videos with Suno songs that have synthetic vocals **do** get the label [3].
+
 **Disclosure wording.** Use the same honest line everywhere (section 9). On YouTube, every music video has AI-made music as its main focus, so the 'AI use' answer should be **Yes** [3]. McCompetitor: audit the 17 existing uploads once and flag any where it is off (I cannot see Studio settings).
 
 **Kids.**
 
-1. One Little Domino is kid-facing. YouTube requires an accurate 'made for kids' setting [5]; leave comments off and do not push it on TikTok/Instagram (both need users to be 13+ [28]).
+1. One Little Domino is kid-facing. YouTube requires an accurate 'made for kids' setting [5]; do not push it on TikTok/Instagram (both need users to be 13+ [28]).
 2. Science Moments and printables are written for **teachers**. Post them to adult audiences, never with photos of children, never with names of students or school.
 3. Mat works with kids: never name his workplace, and keep his classroom out of every post.
 
@@ -217,7 +226,7 @@ Numbers below are only ones I found on the cited page. [S] = secondary source (a
 ## 9. Cross-promotion plan and house copy
 
 1. **Hub:** App House, https://gutsmcd-cmd.github.io/app-house-site/ . Every bio and every post that links anywhere links here first. Never link the dashboard publicly. The old app-house.grok.me address returns 404 and should not be used.
-2. **Home bases by type:** videos = YouTube, songs = SoundCloud, games = itch.io, printables = Pinterest, apps = App House.
+2. **Home bases by type:** videos = YouTube (mirrored on Dailymotion, the backup channel), songs = SoundCloud, games = itch.io, printables = Pinterest, apps = App House.
 3. **Pinned 'start here' post** on every platform with the bio line below.
 4. **Chain, one step each:** clip -> full video -> song on SoundCloud -> game or app. Printable -> matching app. One call to action per post.
 5. **YouTube description footer** on every video: App House link, SoundCloud link, itch.io link (once they exist).
@@ -225,10 +234,10 @@ Numbers below are only ones I found on the cited page. [S] = secondary source (a
 7. **Measure with the platforms' own free analytics.** No paid link tools.
 8. **McApp to-do:** add a Watch / Listen / Play strip on App House so the hub covers videos, songs and games too.
 
-**Standard AI line (short):** `Made with AI tools by Mat in Osaka 💗💚`  
+**Standard AI line (short):** `Made with AI tools by Mat in Osaka`  
 **Standard AI line (long):** `Heads-up: the music and visuals here were made with AI tools; I direct, test and assemble them. Free to enjoy, nothing for sale.`  
-**Bio (EN, 160 chars):** `Mat's App House: AI-made songs, music videos, art, games and apps exploring science, space, neuroscience and amazing animals. Made in Osaka, in pink & green.`  
-**Bio (JP):** `Mat's App House（マッツ・アップハウス）では、科学・宇宙・脳科学・ふしぎな動物をテーマに、AIで作った音楽、ミュージックビデオ、アート、ゲーム、アプリをお届けします。大阪発、ピンク＆グリーンのクリエイティブ空間。`  
+**Bio (EN, 160 chars):** `Mat's App House: AI-made songs, music videos, art, games and apps exploring science, space, neuroscience and amazing animals. Made in Osaka.`  
+**Bio (JP):** `Mat's App House（マッツ・アップハウス）では、科学・宇宙・脳科学・ふしぎな動物をテーマに、AIで作った音楽、ミュージックビデオ、アート、ゲーム、アプリをお届けします。大阪発。`  
 **Core hashtags:** `#matsapphouse` always; add 2-4 topical ones. AI-made music: `#AIMusic`. Games: `#indiegame #freegame #browsergame`. Apps: `#freeapps #offlineapps #madeinosaka`. Science: `#neuroscience #sciencefun`. Printables: `#freeprintable #teacherresources`.
 
 ## 10. Copy bank (ready to paste)
@@ -237,26 +246,26 @@ Voice: warm, curious, a bit playful, never pushy. Replace `{link}` with the item
 
 ### App House hub (Wave 0, every platform)
 
-**Post:** `Welcome to Mat's App House 💗💚 A pink-and-green house full of free little apps: study tools, photo tools, kitchen helpers, a game room. Open them in your browser, nothing to sign up for. Made in Osaka, AI-assisted. https://gutsmcd-cmd.github.io/app-house-site/`
+**Post:** `Welcome to Mat's App House. A house full of free little apps: study tools, photo tools, kitchen helpers, a game room. Open them in your browser, nothing to sign up for. Made in Osaka, AI-assisted. https://gutsmcd-cmd.github.io/app-house-site/`
 
 **Hashtags:** `#matsapphouse #freeapps #madeinosaka`
 
-### G02 Neon Skyway
+### G02 Neon Skyway (v2.1)
 
 **itch.io title:** `Neon Skyway`  
-**itch.io short description:** `Glide down 30 neon tracks, jump the gaps and try not to fall off the edges. Keyboard or gamepad. Free, plays in your browser.`  
-**itch.io page text:** `I'm Mat, from Osaka. Neon Skyway has 30 tracks, gaps to jump, edges to fall off, and an Insane Mode if you want a real challenge. It was built with AI tools (McGamer to list exactly which parts: code, art, sound) and I tested it. It's the first game I'm sharing outside my own site, so tell me what felt too hard or too easy.`  
-**itch.io AI disclosure field:** Yes (tick what applies).  
-**Reddit r/WebGames title:** `Neon Skyway - glide down 30 neon tracks and jump the gaps (free, no signup, keyboard/gamepad)`  
-**Reddit first comment:** `Hi, I'm Mat. I made this with AI helpers; happy to hear what felt too hard or too easy. Thank you for playing.`  
-**X:** `Neon Skyway is out: 30 neon tracks, gaps to jump, edges to fall off. Free in your browser, keyboard or gamepad. Built with AI tools 💗💚 {link} #indiegame #browsergame #matsapphouse`
+**itch.io short description:** `Arcade hover-racer over a floating neon skyway above night Osaka. 42 tracks in 10 tiers, speed vs fuel, Vs Computer, tunnels, fuel islands, raised blocks. Free, in your browser.`  
+**itch.io page text:** `I'm Mat, from Osaka. Neon Skyway is an arcade hover-racer on a floating neon skyway above night Osaka. There are 42 tracks that get harder in steps of three, in 10 tiers from Cruise up to Neon Legend. Fuel burns every second, so crawling runs you dry: each track shows a minimum speed you need to keep. Red triangles fly, weave and, later, shoot at you; zap them for extra fuel. From tier 3 the road splits into lanes you jump between, and later tracks add fuel islands, tunnels (some with hidden holes) and raised blocks you must jump onto. Vs Computer lets you race a computer car, and Insane Mode reverses the steering. No side walls: fall off and you go back to the last checkpoint. Keyboard, gamepad or touch (portrait and landscape on phones). The code, visuals and chiptune music are procedural and original, made in Godot.`  
+**itch.io AI disclosure field:** Fill in honestly. The 2.1 README says all code, visuals and audio are procedural and original, so answer accordingly.  
+**Reddit r/WebGames title:** `Neon Skyway - hover-racer above night Osaka, 42 tracks, fuel vs speed, Vs Computer (free, no signup, keyboard/gamepad/touch)`  
+**Reddit first comment:** `Hi, I'm Mat. Happy to hear what felt too hard or too easy. Thank you for playing.`  
+**X:** `Neon Skyway 2.1 is out: an arcade hover-racer above night Osaka. 42 tracks, 10 tiers, fuel vs speed, Vs Computer, tunnels and fuel islands. Free in your browser {link} #indiegame #browsergame #matsapphouse`
 
 ### G01 Cube Drop: Kernelport
 
 **itch.io / Game Jolt title:** `Cube Drop: Kernelport`  
 **Short description:** `Five tiny games in one: a racer, a platformer, a shooter, a fighter and Packet Catch. Free, works offline, plays on phones and with game controllers.`  
 **Text:** `A glowing Cube falls onto the city of Kernelport and inside every Cube is a game. You unlock the cubes one by one, earn bronze, silver and gold medals, and Easy mode is on by default so you can always retry. Made by me, Mat, with AI tools. Phone: tap to start and use the on-screen pad.`  
-**X:** `Cube Drop: Kernelport: 5 tiny games in one cube city (racer, platformer, shooter, fighter, Packet Catch). Free, phone or controller, made with AI tools 💗💚 {link} #indiegame #freegame #matsapphouse`
+**X:** `Cube Drop: Kernelport: 5 tiny games in one cube city (racer, platformer, shooter, fighter, Packet Catch). Free, phone or controller, made with AI tools. {link} #indiegame #freegame #matsapphouse`
 
 ### V03 + S05 Eighty-Six Billion Stars
 
@@ -288,9 +297,9 @@ Voice: warm, curious, a bit playful, never pushy. Replace `{link}` with the item
 ### S01 + V02 The Bot Family Theme Song (Extended)
 
 **SoundCloud title:** `The Bot Family Theme Song (Extended)`  
-**SoundCloud description:** `The theme song of my Bot Family Sitcom: a pink-and-green house of bots who code, argue and wait for the weekly reset. Extended with two new verses. AI-generated music, made by Mat in Osaka. Episode 1 is on YouTube: {link}`  
+**SoundCloud description:** `The theme song of my Bot Family Sitcom: a house of bots who code, argue and wait for the weekly reset. Extended with two new verses. AI-generated music, made by Mat in Osaka. Episode 1 is on YouTube: {link}`  
 **Tags:** `#aimusic #themesong #matsapphouse`  
-**Short / Threads:** `Meet the Bot Family 💗💚 A house of pink-and-green bots and their theme song. New verses, same chaos. AI-made, by me in Osaka. {link}`
+**Short / Threads:** `Meet the Bot Family. A house of bots and their theme song. New verses, same chaos. AI-made, by me in Osaka. {link}`
 
 ### V08 Bot Family Sitcom, Episode 1
 
@@ -319,12 +328,6 @@ Voice: warm, curious, a bit playful, never pushy. Replace `{link}` with the item
 **Post:** `Voice Typing: speak and it becomes text, even with no signal. It includes an on-device AI that adds about 102 MB (the Android app is 148 MB in total). Free. {link}`  
 **Hashtags:** `#freeapps #offlineapps #matsapphouse`
 
-### V07 + D28 Pink and Green
-
-**YouTube title:** `Pink and Green (ピンクとグリーン) - theme song`  
-**Description:** `My two favourite colours in a song, in English and 日本語. AI-generated music, made by Mat in Osaka. Free pink-and-green wallpapers: {link}`  
-**Hashtags:** `#pinkandgreen #AIMusic #matsapphouse`
-
 ### V16 Christmas Rap (seasonal, Dec 10-24)
 
 **Post:** `A soft-toy Christmas rap, with English and 日本語 subtitles 🎄 Hedwig Ruins Christmas (Almost). Made with AI tools as a Christmas gift. {link}`  
@@ -342,17 +345,17 @@ Voice: warm, curious, a bit playful, never pushy. Replace `{link}` with the item
 
 ## 11. Master inventory (all 148 items)
 
-Source: the dashboard repo at commit cbe898c and the App House data, Dec 2, 2026. Types: video, song, game, app, site, printable, pack, doc. Platform codes: YT = YouTube, SH = YouTube Shorts, TT = TikTok, IG = Instagram, FB = Facebook Page, X = X, Threads = Threads, Bluesky = Bluesky, PI = Pinterest, SC = SoundCloud, AU = Audius, IT = itch.io, GJ = Game Jolt, RD = Reddit, GH = GitHub. Statuses are defined in section 4. Wave: when it can go out once approved. Items on private Drive have no link here on purpose.
+Source: the dashboard repo at commit cbe898c and the App House data, Dec 2, 2026. Types: video, song, game, app, site, printable, pack, doc. Platform codes: YT = YouTube, SH = YouTube Shorts, TT = TikTok, IG = Instagram, FB = Facebook Page, X = X, Threads = Threads, Bluesky = Bluesky, PI = Pinterest, SC = SoundCloud, AU = Audius, IT = itch.io, GJ = Game Jolt, RD = Reddit, GH = GitHub, DM = Dailymotion. Statuses are defined in section 4. Wave: when it can go out once approved. Items on private Drive have no link here on purpose.
 
 | ID | Item | Type | Status | Wave | Where it goes | Notes / flags | Link |
 |---|---|---|---|---|---|---|---|
 | V01 | The Veins of Elara | Video | READY | 2 (wk 3-8) | YT (live) + clips: SH TT IG FB X | Gothic 'living comic' music video, English + Japanese subtitles. Say 'original song by Mat, made with AI tools' unless Mat corrects. | https://www.youtube.com/watch?v=tspOAN8ClZg |
-| V02 | The Bot Family Theme Song (Extended), video | Video | READY | 1 (wk 1-2) | YT (live) + clips: SH TT IG FB Threads | Pink share-house bots Researchy, dr eggbot, Writing Bot and Scout. Warm, funny, good first-impression clip. | https://www.youtube.com/watch?v=K9HuvmTn0Ek |
+| V02 | The Bot Family Theme Song (Extended), video | Video | READY | 1 (wk 1-2) | YT (live) + clips: SH TT IG FB Threads | Share-house bots Researchy, dr eggbot, Writing Bot and Scout. Warm, funny, good first-impression clip. | https://www.youtube.com/watch?v=K9HuvmTn0Ek |
 | V03 | Eighty-Six Billion Stars (music video) | Video | READY | 1 (wk 1-2) | YT (live) + clips: SH TT IG FB X | Neuroscience song. Science + music hook; fact-check any science line before posting. | https://www.youtube.com/watch?v=i4xeRi3gxFw |
 | V04 | Red Light, Teal Light (music video) | Video | READY | 2 (wk 3-8) | YT (live) + clips: SH TT IG FB X | Song from the 'Steel That Learned to Walk' pair. | https://www.youtube.com/watch?v=XKzgzY8Wi1E |
 | V05 | Is It a Transformer? (music video) | Video | READY | 2 (wk 3-8) | YT (live) + clips: SH TT IG X | Lyrics nod to a real dream-car rumour. Keep it as playful commentary, no logos or real-person voices. | https://www.youtube.com/watch?v=MUeDv6aYs88 |
 | V06 | REWIND: The Night Shift in Your Head | Video | READY | 2 (wk 3-8) | YT (live) + clips: SH TT IG FB X | Neuroscience music video about memory and sleep. | https://www.youtube.com/watch?v=qk8CvBfBiLw |
-| V07 | Pink and Green (music video) | Video | READY | 2 (wk 3-8) | YT (new upload) then SH TT IG FB | Brand theme song in English and Japanese. File is on the dashboard only, not on YouTube yet. Pairs with the Pink & Green Theme Kit (D28). | https://gutsmcd-cmd.github.io/dashboard/media/pink-and-green.mp4 |
+| V07 | Pink and Green (music video) | Video | NOT PROMOTED | not promoted | do not promote | Mat asked to leave this theme song alone (Dec 9, 2026). Not promoted anywhere. | https://gutsmcd-cmd.github.io/dashboard/media/pink-and-green.mp4 |
 | V08 | Bot Family Sitcom, Episode 1: Ninety-Three Percent | Video | READY | 2 (wk 3-8) | YT (live) + clips: SH TT IG FB | Start of the series; use as the 'start here' episode. | https://www.youtube.com/watch?v=xgr0QFAMVQQ |
 | V09 | Bot Family Sitcom, Episode 2: Say Cheese | Video | READY | 2 (wk 3-8) | YT (live) + clips: SH TT IG | Public on YouTube. | https://www.youtube.com/watch?v=F81q7Ia8Re0 |
 | V10 | Bot Family Sitcom, Episode 3: Reply All | Video | READY | 2 (wk 3-8) | YT (live) + clips: SH TT IG | Public on YouTube. | https://www.youtube.com/watch?v=rIp0OSkOABA |
@@ -379,13 +382,13 @@ Source: the dashboard repo at commit cbe898c and the App House data, Dec 2, 2026
 | S09 | Lost Media Hunter (Study Songs) | Song | READY | 3 (wk 9+) | SC AU | About searching for lost TV and film; niche hobby audience. Free to post for audience-building. First on the dashboard Oct 16, 2026 (before the Nov 28 Pro upgrade). Tool unconfirmed, Mat checking (he does not think these were Suno). Fine to post for audience-building. | https://gutsmcd-cmd.github.io/dashboard/media/lost-media-hunter-study-songs.mp3 |
 | S10 | Narrator voice samples (all 14) | Song | NOT READY | when ready | none | Internal voice test file, not a song. | https://gutsmcd-cmd.github.io/dashboard/media/narrator-voice-samples-all-14.mp3 |
 | G01 | Cube Drop: Kernelport (v1.0) | Game | READY | 2 (wk 3-8) | IT GJ RD(r/WebGames) X | 5 games in one: racer, platformer, shooter, fighter + Packet Catch. Phone touch pad and controllers, medals, offline zip. Easy mode by default. | https://gutsmcd-cmd.github.io/dashboard/apps/cube-drop/ |
-| G02 | Neon Skyway (v1.2) | Game | READY | 1 (wk 1-2) | IT GJ RD(r/WebGames) X | 30 tracks, fall off the edges, Insane Mode, keyboard or gamepad. | https://gutsmcd-cmd.github.io/dashboard/apps/neon-skyway/ |
+| G02 | Neon Skyway (v2.1) | Game | READY | 1 (wk 1-2) | IT GJ RD(r/WebGames) X | Arcade hover-racer over a floating neon skyway above night Osaka (v2.1.0, Dec 4, 2026). 42 tracks in 10 difficulty tiers; fuel burns every second so speed matters (each track shows a minimum speed); red-triangle enemies, some that shoot; split lanes; fuel islands, tunnels and raised blocks; Vs Computer; Insane Mode (reversed steering); no side walls (fall off = back to the last checkpoint). Keyboard, gamepad or touch. Browser, Windows, Linux and Android. README: code, visuals and chiptune audio are procedural and original. | https://gutsmcd-cmd.github.io/dashboard/apps/neon-skyway/ |
 | G03 | Rie Quest 3D (v1.0.1) | Game | READY | 2 (wk 3-8) | IT GJ RD(r/WebGames) X | 3D marsh adventure: sniff out axolotls with Korgnir, 12 levels + endless. Mat approved public listing as ages 13+. | https://gutsmcd-cmd.github.io/dashboard/apps/rie-quest-3d/ |
 | G04 | Night Audit (v1.3.0) | Game | NOT READY | hold | none (hold) | On hold: Mat said this is not public for now. | https://gutsmcd-cmd.github.io/dashboard/apps/night-audit/ |
 | G05 | Vine Night (v1.0.1) | Game | NOT READY | hold | none (hold) | On hold: Mat said this is not public for now. | https://gutsmcd-cmd.github.io/dashboard/apps/vine-night/ |
 | G06 | Alley Quest (v0.3) | Game | NOT READY | when ready | none yet | Early version (0.3). 'A rainy night in Osaka.' Wait for McGamer's next build. | https://gutsmcd-cmd.github.io/dashboard/apps/alley-quest/ |
 | G07 | Last Copy (v1.0) | Game | NOT READY | hold | none (hold) | On hold: Mat said this is not public for now. | https://gutsmcd-cmd.github.io/dashboard/apps/last-copy/ |
-| A01 | App House | Site | READY | 0 (setup) | all platforms (this is the hub) | A pink-and-green house of free little apps (rooms: Study, Workshop, Kitchen, Lounge, Game room). Public front door for every app: link here; never link the dashboard publicly. | https://gutsmcd-cmd.github.io/app-house-site/ |
+| A01 | App House | Site | READY | 0 (setup) | all platforms (this is the hub) | A house of free little apps (rooms: Study, Workshop, Kitchen, Lounge, Game room). Public front door for every app: link here; never link the dashboard publicly. | https://gutsmcd-cmd.github.io/app-house-site/ |
 | A02 | Universe 74 | App | NEEDS OK | after Mat's OK | after Mat's OK | Experimental 'alternate-timeline' twin of App House; apps may go online there. | https://gutsmcd-cmd.github.io/universe-74/ |
 | A03 | The OG Site | Site | READY | 3 (wk 9+) | secondary link | Mat's original free-apps site. | https://gutsmcd-cmd.github.io/free-apps/ |
 | A04 | Mom's Art Gallery (demo) | App | NEEDS OK | after Mat's OK | after Mat's OK | Placeholder-art demo made to show Mom; low promo value. | https://gutsmcd-cmd.github.io/shirley-art-demo/ |
@@ -473,7 +476,7 @@ Source: the dashboard repo at commit cbe898c and the App House data, Dec 2, 2026
 | D10 | Apps & games checklist | Doc | NOT READY | when ready | none | Mat's own test checklist. | https://gutsmcd-cmd.github.io/dashboard/docs/app-checklist-a4-bw.pdf |
 | D11 | Classroom printables (animal bingo, Moon phase journal and more) | Printable | READY | 2 (wk 3-8) | PI IG; teacher groups | Black-and-white A4 classroom pack. | https://gutsmcd-cmd.github.io/dashboard/docs/printables-nov11/thermal-printables-nov11-all.pdf |
 | D12 | Thermal-printer printables (planner, to-do, science facts, dot grid) | Printable | READY | 2 (wk 3-8) | PI | Describe as 'prints on a small thermal printer or normal A4'; avoid brand names unless Mat wants them. | https://gutsmcd-cmd.github.io/dashboard/docs/thermal-printables-nov4.pdf |
-| D13 | Marbling Art Pack (pink & green, made with code) | Pack | READY | 2 (wk 3-8) | PI IG X; later pixiv/DeviantArt | 3 phone + 6 desktop wallpapers. Made with code, so not AI-image art (McApp to confirm before saying so). | https://github.com/gutsmcd-cmd/dashboard/releases/download/apks-2026-11-04/marbling-art-pack.zip |
+| D13 | Marbling Art Pack (made with code) | Pack | READY | 2 (wk 3-8) | PI IG X; later pixiv/DeviantArt | 3 phone + 6 desktop wallpapers. Made with code, so not AI-image art (McApp to confirm before saying so). | https://github.com/gutsmcd-cmd/dashboard/releases/download/apks-2026-11-04/marbling-art-pack.zip |
 | D14 | The Map in Your Head: film pack | Doc | NOT READY | when ready | none | Production pack for a new science film ('ready to check'). | https://gutsmcd-cmd.github.io/dashboard/docs/the-map-in-your-head-film-pack.pdf |
 | D15 | AI Creative Hacks Library (66 sourced tips) | Doc | NEEDS OK | after Mat's OK | X Threads Bluesky (article link) | Sourced tips for Grok, music, video, games and printing. Could be a free article; Mat to confirm it is meant to be public. | https://gutsmcd-cmd.github.io/dashboard/docs/ai-creative-hacks.html |
 | D16 | Crew directory (every bot's job) | Doc | PRIVATE | never | none | Internal. | https://gutsmcd-cmd.github.io/dashboard/new/crew-roster.html |
@@ -487,8 +490,8 @@ Source: the dashboard repo at commit cbe898c and the App House data, Dec 2, 2026
 | D24 | Photoroom library (14 packs, ~318 images and sounds, plus sticker top-up) | Pack | NOT READY | when ready | none | Made with free low-res generators. Confirm each generator's terms allow sharing before any public pack. | - |
 | D25 | Axy robot build guide (axolotl robot) | Doc | NEEDS OK | after Mat's OK | X Threads Reddit(maker subs, check rules) | Mat to confirm he wants the build guide public. | https://gutsmcd-cmd.github.io/dashboard/axy/Axy-Build-Guide.pdf |
 | D26 | Petal OS (tiny home-made computer system) | App | NEEDS OK | after Mat's OK | GitHub; Reddit(hobby-OS subs, check rules) | Public GitHub repo. Mat to confirm; do not overclaim. | https://github.com/gutsmcd-cmd/petal-os |
-| D27 | Hana Remix (pink-and-green Linux, 3.2 GB ISO) | App | NEEDS OK | after Mat's OK | GitHub | ISO too big to host; build recipe on GitHub. Mat to confirm. | https://github.com/gutsmcd-cmd/hana-remix |
-| D28 | Pink & Green Theme Kit (wallpapers, icons, colours) | Pack | READY | 2 (wk 3-8) | PI IG X; pairs with V07 | Free wallpapers; easy share. | https://gutsmcd-cmd.github.io/dashboard/oct28/theme-kit-preview.jpg |
+| D27 | Hana Remix (Linux, 3.2 GB ISO) | App | NEEDS OK | after Mat's OK | GitHub | ISO too big to host; build recipe on GitHub. Mat to confirm. | https://github.com/gutsmcd-cmd/hana-remix |
+| D28 | Pink & Green Theme Kit (wallpapers, icons, colours) | Pack | NOT PROMOTED | not promoted | do not promote | Mat asked to leave this alone (Dec 9, 2026). Not promoted anywhere. | https://gutsmcd-cmd.github.io/dashboard/oct28/theme-kit-preview.jpg |
 | D29 | Science video scripts (9 drafts, Oct 28) | Doc | NOT READY | when ready | none | Drafts: check sources before posting. | https://gutsmcd-cmd.github.io/dashboard/oct28/science-video-scripts.pdf |
 | D30 | Fun fact printables (space, brain, animals, mini puzzles, Osaka night sky) | Printable | READY | 2 (wk 3-8) | PI IG; teacher groups | Check the Osaka sky pages are still current month before posting. | https://gutsmcd-cmd.github.io/dashboard/oct28/printables/01_space_facts.pdf |
 | D31 | Simple Home Screen (Android launcher) | App | NOT READY | when ready | none | Not tried on a real phone yet. | https://gutsmcd-cmd.github.io/free-apps/apk/simple-home.apk |
@@ -539,6 +542,10 @@ These were Mat's answers to the six questions in v1. They are now locked. The gu
 29. Suno Help: If I subscribe, do I get rights for the songs I made before subscribing? (also: distributing to Spotify): https://help.suno.com/en/articles/2425729 ; https://help.suno.com/en/articles/2410177
 30. Suno Help: Can I monetize a Remix? (edited Dec 2, 2026): https://help.suno.com/en/articles/9604993
 31. Suno Help: Who owns an extension? (still advises care if the song started on the free plan): https://help.suno.com/en/articles/2871105
+32. Dailymotion Help: Upload policies and technical specifications (updated Dec 7, 2026): https://faq.dailymotion.com/hc/en-us/articles/115009030568-Upload-policies-technical-specifications
+33. Dailymotion Help: AI generated content label (updated Dec 2, 2026): https://faq.dailymotion.com/hc/en-us/articles/27351015488530-AI-generated-content-label
+34. Dailymotion Terms of Use, section 6.1(xi) (labelling AI content): https://legal.dailymotion.com/en/terms-of-use/
+35. Odysee Community Guidelines: synthetic / AI-generated content: https://help.odysee.tv/communityguidelines/
 
 **What I could not verify, and what I did not do:**
 
