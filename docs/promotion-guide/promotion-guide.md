@@ -20,7 +20,7 @@ rule: BOTS MUST NOT POST ANYTHING while approved_by is blank.
 
 1. **What this is:** one shared playbook. For each of Mat's 148 things it says whether it can be promoted, where (free platforms only), roughly when, and what to say.
 
-2. **Status of the 148 items:** READY to post **56 (38%)**, NEEDS Mat's OK **39 (26%)**, NOT READY **39 (26%)**, PRIVATE **12 (8%)**, NOT PROMOTED **2 (1%)**. The full table is in section 11.
+2. **Status of the 148 items:** READY to post **55 (37%)**, NEEDS Mat's OK **39 (26%)**, NOT READY **39 (26%)**, PRIVATE **12 (8%)**, NOT PROMOTED **3 (2%)**. The full table is in section 11.
 
 3. **Best first moves** (section 4): Neon Skyway, the *Eighty-Six Billion Stars* clip, the Animal Senses app + printable, the Bot Family theme song, and the *Why Is the Sky Blue?* classroom card. Seasonal add-on: Christmas Rap, Dec 10-24.
 
@@ -80,17 +80,17 @@ rule: BOTS MUST NOT POST ANYTHING while approved_by is blank.
 
 | Status | Meaning | Items | Share |
 |---|---|---|---|
-| READY | Public or safe to share, passes the platform rules in this guide. Can post in wave order once Mat approves the guide. | 56 | 38% |
+| READY | Public or safe to share, passes the platform rules in this guide. Can post in wave order once Mat approves the guide. | 55 | 37% |
 | NEEDS OK | Sensitive, kid-facing, personal, spooky, or not verified. Needs Mat's yes for that item first. | 39 | 26% |
 | NOT READY | Unfinished, untested, internal, or not published yet. Wait. | 39 | 26% |
 | PRIVATE | Personal or private. Never promote. | 12 | 8% |
-| NOT PROMOTED | Mat asked to leave it alone. Do not promote it anywhere (V07 and D28, the Pink and Green theme song and theme kit). | 2 | 1% |
+| NOT PROMOTED | Mat asked to leave it alone. Do not promote it anywhere (V07, S06 and D28, the Pink and Green theme song, its Study Songs version and the theme kit). | 3 | 2% |
 | **Total** | | **148** | 100% |
 
 | Type | READY | NEEDS OK | NOT READY | PRIVATE | NOT PROMOTED | Total |
 |---|---|---|---|---|---|---|
 | Videos | 11 | 4 | 2 | 4 | 1 | 22 |
-| Songs | 9 | 0 | 1 | 0 | 0 | 10 |
+| Songs | 8 | 0 | 1 | 0 | 1 | 10 |
 | Games | 3 | 0 | 4 | 0 | 0 | 7 |
 | Apps and sites | 19 | 33 | 23 | 5 | 0 | 80 |
 | Printables, packs and docs | 14 | 2 | 9 | 3 | 1 | 29 |
@@ -376,7 +376,7 @@ Source: the dashboard repo at commit cbe898c and the App House data, Dec 2, 2026
 | S03 | Steel That Learned to Walk: The Dream Won't Stop (Treblo) | Song | READY | 2 (wk 3-8) | SC AU + video V05 | Treblo, not Suno. First on the dashboard Oct 16, 2026 (videos from mid-Oct), before the Nov 28 Pro upgrade. The Suno remake rule does not apply. McReel's Oct 17, 2026 review of Treblo terms said free-tier outputs may be used commercially; re-check Treblo terms before monetizing. | https://gutsmcd-cmd.github.io/dashboard/media/steel-that-learned-to-walk-the-dream-won-t-stop.mp3 |
 | S04 | Night Shift in Your Head: Fire Together, Wire Together (Treblo) | Song | READY | 2 (wk 3-8) | SC AU + video V06 | Neuroscience song. Treblo, not Suno. First on the dashboard Oct 16, 2026 (videos from mid-Oct), before the Nov 28 Pro upgrade. The Suno remake rule does not apply. McReel's Oct 17, 2026 review of Treblo terms said free-tier outputs may be used commercially; re-check Treblo terms before monetizing. | https://gutsmcd-cmd.github.io/dashboard/media/night-shift-in-your-head-fire-together-wire-togeth.mp3 |
 | S05 | Night Shift in Your Head: Eighty-Six Billion Stars (Treblo) | Song | READY | 1 (wk 1-2) | SC AU + video V03 | Neuroscience song. Treblo, not Suno. First on the dashboard Oct 16, 2026 (videos from mid-Oct), before the Nov 28 Pro upgrade. The Suno remake rule does not apply. McReel's Oct 17, 2026 review of Treblo terms said free-tier outputs may be used commercially; re-check Treblo terms before monetizing. | https://gutsmcd-cmd.github.io/dashboard/media/night-shift-in-your-head-eighty-six-billion-stars.mp3 |
-| S06 | Pink and Green (Study Songs) | Song | READY | 2 (wk 3-8) | SC AU + video V07 | Brand theme song, English + Japanese lyrics. Free to post for audience-building. First on the dashboard Oct 16, 2026 (before the Nov 28 Pro upgrade). Tool unconfirmed, Mat checking (he does not think these were Suno). Fine to post for audience-building. | https://gutsmcd-cmd.github.io/dashboard/media/pink-and-green-study-songs.mp3 |
+| S06 | Pink and Green (Study Songs) | Song | NOT PROMOTED | not promoted | do not promote | Mat asked to leave this theme song alone (Dec 9, 2026). Not promoted anywhere. (First on the dashboard Oct 16, 2026; tool unconfirmed.) | https://gutsmcd-cmd.github.io/dashboard/media/pink-and-green-study-songs.mp3 |
 | S07 | Osaka Night Run (Study Songs) | Song | READY | 3 (wk 9+) | SC AU | Osaka-themed; good for Japan-based listeners. Free to post for audience-building. First on the dashboard Oct 16, 2026 (before the Nov 28 Pro upgrade). Tool unconfirmed, Mat checking (he does not think these were Suno). Fine to post for audience-building. | https://gutsmcd-cmd.github.io/dashboard/media/osaka-night-run-study-songs.mp3 |
 | S08 | The Mc Family (Study Songs) | Song | READY | 3 (wk 9+) | SC AU | Family-of-bots call-and-response song; niche, best for existing fans. Free to post for audience-building. First on the dashboard Oct 16, 2026 (before the Nov 28 Pro upgrade). Tool unconfirmed, Mat checking (he does not think these were Suno). Fine to post for audience-building. | https://gutsmcd-cmd.github.io/dashboard/media/the-mc-family-study-songs.mp3 |
 | S09 | Lost Media Hunter (Study Songs) | Song | READY | 3 (wk 9+) | SC AU | About searching for lost TV and film; niche hobby audience. Free to post for audience-building. First on the dashboard Oct 16, 2026 (before the Nov 28 Pro upgrade). Tool unconfirmed, Mat checking (he does not think these were Suno). Fine to post for audience-building. | https://gutsmcd-cmd.github.io/dashboard/media/lost-media-hunter-study-songs.mp3 |
