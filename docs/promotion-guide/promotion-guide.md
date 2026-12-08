@@ -1,20 +1,20 @@
 ---
 guide: matsapphouse-promotion-guide
-version: 1.5-draft
+version: 1.5
 date: 2026-12-09
 author: Grok Bot (for Mat McDaniel)
-status: DRAFT_AWAITING_MAT
-approved_by:
-approved_on:
+status: APPROVED
+approved_by: Mat McDaniel, Dec 9 2026
+approved_on: 2026-12-09
 inventory_source: gutsmcd-cmd/dashboard @ cbe898c (plus App House data, app-house-site/apps.json)
 rule: BOTS MUST NOT POST ANYTHING while approved_by is blank.
 ---
 
-# matsapphouse Promotion Guide (v1.5 draft for Mat to check)
+# matsapphouse Promotion Guide (v1.5, approved by Mat)
 
 *Prepared by Grok Bot on Dec 9, 2026 (JST). Free platforms only, no money spent, no selling yet. The goal is to build an audience now so Mat can monetize later.*
 
-> **Gate:** this guide is a DRAFT. No bot posts, submits or contacts anyone until Mat approves it. When Mat says "approved", Grok Bot fills in `approved_by` and `approved_on` above and publishes the next version over this one.
+> **Gate:** Mat approved this guide ("Approved!", Dec 9, 2026, 1:39 AM JST). READY items may be posted in wave order. NEEDS OK items still need Mat's yes for that item; NOT PROMOTED, NOT READY and PRIVATE items are not posted.
 
 ## 1. The one-minute version
 
@@ -30,7 +30,7 @@ rule: BOTS MUST NOT POST ANYTHING while approved_by is blank.
     2. YouTube already treats AI-made music as something creators must disclose, and it also has an 'inauthentic content' rule for mass-produced videos [3][4].
     3. The public hub is **App House**, never the dashboard (it shows personal items).
 
-5. **Locked decisions** are in section 12. The guide is still a draft: nothing is posted until Mat gives final approval.
+5. **Locked decisions** are in section 12. Mat approved the guide on Dec 9, 2026 (1:39 AM JST).
 
 ## 2. Rules every bot follows
 
@@ -500,7 +500,7 @@ Source: the dashboard repo at commit cbe898c and the App House data, Dec 2, 2026
 
 ## 12. Decisions already made (Dec 2, 2026)
 
-These were Mat's answers to the six questions in v1. They are now locked. The guide is still a draft: `approved_by` stays blank until Mat gives final approval.
+These were Mat's answers to the six questions in v1. They are now locked. Mat approved the guide on Dec 9, 2026 (1:39 AM JST); `approved_by` is filled in at the top.
 
 1. **Suno.** Mat bought Suno Pro on Saturday, Nov 28, 2026. Songs made from then are commercial. Upgrading does not retroactively license free-plan originals [29]. But remixes of his own songs made on a paid plan can be used commercially even if the original was free-plan, when downloaded with a Pro credit (20/month) [30]. To monetize a pre-Pro song: (a) remix it inside Suno on Pro (cover, extend, speed change, remaster) and download with a Pro credit; (b) mashup only of his own songs, same way; (c) safest: regenerate a fresh song on Pro reusing his own lyrics/style prompts. For big releases (Spotify etc.) prefer (c), because Suno's older extension article still advises care with songs that started on the free plan [31]. Never remix other creators' songs for money. The Christmas rap (Nov 29–30) is already covered. S01 is confirmed pre-Pro Suno: fine to post for audience now; monetize only via (a), (b) or (c). S06–S09: tool unconfirmed, Mat checking.
 2. **Public hub.** App House (https://gutsmcd-cmd.github.io/app-house-site/) is the public hub. The dashboard is never linked publicly.
