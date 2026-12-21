@@ -39,8 +39,8 @@
     },
     "io.github.gutsmcd.offline.camera_honyaku": {
       "label": "Camera Translator",
-      "versionCode": 5,
-      "versionName": "1.5",
+      "versionCode": 6,
+      "versionName": "1.6",
       "apkUrl": "https://github.com/gutsmcd-cmd/dashboard/releases/download/apks-2026-11-04/Camera-Translator.apk"
     },
     "io.github.gutsmcd.offline.classroom_printables": {
@@ -135,14 +135,14 @@
     },
     "io.github.gutsmcd.offline.keshigomu": {
       "label": "Eraser",
-      "versionCode": 5,
-      "versionName": "1.5",
+      "versionCode": 6,
+      "versionName": "1.6",
       "apkUrl": "https://github.com/gutsmcd-cmd/dashboard/releases/download/apks-2026-11-04/Eraser.apk"
     },
     "io.github.gutsmcd.offline.kirinuki": {
       "label": "Cutout",
-      "versionCode": 5,
-      "versionName": "1.5",
+      "versionCode": 6,
+      "versionName": "1.6",
       "apkUrl": "https://github.com/gutsmcd-cmd/dashboard/releases/download/apks-2026-11-04/Cutout.apk"
     },
     "io.github.gutsmcd.offline.kitchen_timer": {
@@ -153,8 +153,8 @@
     },
     "io.github.gutsmcd.offline.kukkiri": {
       "label": "Photo Sharpener",
-      "versionCode": 5,
-      "versionName": "1.5",
+      "versionCode": 6,
+      "versionName": "1.6",
       "apkUrl": "https://github.com/gutsmcd-cmd/dashboard/releases/download/apks-2026-11-04/Photo-Sharpener.apk"
     },
     "io.github.gutsmcd.offline.last_copy": {
@@ -201,8 +201,8 @@
     },
     "io.github.gutsmcd.offline.moms_photo_studio": {
       "label": "Mom's Photo Studio",
-      "versionCode": 4,
-      "versionName": "1.4",
+      "versionCode": 5,
+      "versionName": "1.5",
       "apkUrl": "https://github.com/gutsmcd-cmd/dashboard/releases/download/apks-2026-11-04/Moms-Photo-Studio.apk"
     },
     "io.github.gutsmcd.offline.mosaic_ippatsu": {
@@ -231,8 +231,8 @@
     },
     "io.github.gutsmcd.offline.onsei_nyuryoku": {
       "label": "Voice Typing",
-      "versionCode": 5,
-      "versionName": "1.5",
+      "versionCode": 7,
+      "versionName": "1.7",
       "apkUrl": "https://github.com/gutsmcd-cmd/dashboard/releases/download/apks-2026-11-04/Voice-Typing.apk"
     },
     "io.github.gutsmcd.offline.osaka_takken": {
@@ -303,8 +303,8 @@
     },
     "io.github.gutsmcd.offline.spell_camera": {
       "label": "Spell Check Camera",
-      "versionCode": 5,
-      "versionName": "1.5",
+      "versionCode": 6,
+      "versionName": "1.6",
       "apkUrl": "https://github.com/gutsmcd-cmd/dashboard/releases/download/apks-2026-11-04/Spell-Check-Camera.apk"
     },
     "io.github.gutsmcd.offline.tabi_no_mochimono": {
@@ -345,8 +345,8 @@
     },
     "io.github.gutsmcd.offline.u74_songs": {
       "label": "Study Songs (U74)",
-      "versionCode": 5,
-      "versionName": "1.5",
+      "versionCode": 7,
+      "versionName": "1.7",
       "apkUrl": "https://github.com/gutsmcd-cmd/dashboard/releases/download/apks-2026-11-04/Study-Songs-U74.apk"
     },
     "io.github.gutsmcd.offline.u74_summarize": {
@@ -405,8 +405,8 @@
     },
     "io.github.gutsmcd.photototext": {
       "label": "Photo to Text",
-      "versionCode": 4,
-      "versionName": "2.0.1",
+      "versionCode": 5,
+      "versionName": "2.1.0",
       "apkUrl": "https://github.com/gutsmcd-cmd/dashboard/releases/download/apks-2026-11-04/Photo-to-Text.apk"
     }
   }
