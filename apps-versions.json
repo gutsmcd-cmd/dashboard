@@ -1,0 +1,413 @@
+{
+  "generated": "2026-12-21",
+  "apps": {
+    "io.github.gutsmcd.blackscreen": {
+      "label": "Black Screen",
+      "versionCode": 3,
+      "versionName": "1.0.2",
+      "apkUrl": ""
+    },
+    "io.github.gutsmcd.hub": {
+      "label": "M@ Apps",
+      "versionCode": 2,
+      "versionName": "2.0",
+      "apkUrl": ""
+    },
+    "io.github.gutsmcd.offline.alley_quest": {
+      "label": "Alley Quest",
+      "versionCode": 4,
+      "versionName": "1.4",
+      "apkUrl": "https://github.com/gutsmcd-cmd/dashboard/releases/download/apks-2026-11-04/alley-quest.apk"
+    },
+    "io.github.gutsmcd.offline.ar_measure": {
+      "label": "AR Tape Measure",
+      "versionCode": 5,
+      "versionName": "1.5",
+      "apkUrl": "https://github.com/gutsmcd-cmd/dashboard/releases/download/apks-2026-11-04/AR-Tape-Measure.apk"
+    },
+    "io.github.gutsmcd.offline.ask_all": {
+      "label": "Ask All",
+      "versionCode": 2,
+      "versionName": "1.2",
+      "apkUrl": ""
+    },
+    "io.github.gutsmcd.offline.ato_nannichi": {
+      "label": "Days Left",
+      "versionCode": 5,
+      "versionName": "1.5",
+      "apkUrl": "https://github.com/gutsmcd-cmd/dashboard/releases/download/apks-2026-11-04/Days-Left.apk"
+    },
+    "io.github.gutsmcd.offline.camera_honyaku": {
+      "label": "Camera Translator",
+      "versionCode": 5,
+      "versionName": "1.5",
+      "apkUrl": "https://github.com/gutsmcd-cmd/dashboard/releases/download/apks-2026-11-04/Camera-Translator.apk"
+    },
+    "io.github.gutsmcd.offline.classroom_printables": {
+      "label": "Classroom Printables",
+      "versionCode": 5,
+      "versionName": "1.5",
+      "apkUrl": "https://github.com/gutsmcd-cmd/dashboard/releases/download/apks-2026-11-04/Classroom-Printables.apk"
+    },
+    "io.github.gutsmcd.offline.collage_chou": {
+      "label": "Photo Collage",
+      "versionCode": 5,
+      "versionName": "1.5",
+      "apkUrl": "https://github.com/gutsmcd-cmd/dashboard/releases/download/apks-2026-11-04/Photo-Collage.apk"
+    },
+    "io.github.gutsmcd.offline.count_ippatsu": {
+      "label": "Count Once",
+      "versionCode": 5,
+      "versionName": "1.5",
+      "apkUrl": "https://github.com/gutsmcd-cmd/dashboard/releases/download/apks-2026-11-04/Count-Once.apk"
+    },
+    "io.github.gutsmcd.offline.cube_drop": {
+      "label": "Cube Drop: Kernelport",
+      "versionCode": 4,
+      "versionName": "1.4",
+      "apkUrl": "https://github.com/gutsmcd-cmd/dashboard/releases/download/apks-2026-11-04/cube-drop.apk"
+    },
+    "io.github.gutsmcd.offline.deka_moji": {
+      "label": "Lyrics Enlarger",
+      "versionCode": 5,
+      "versionName": "1.5",
+      "apkUrl": "https://github.com/gutsmcd-cmd/dashboard/releases/download/apks-2026-11-04/Lyrics-Enlarger.apk"
+    },
+    "io.github.gutsmcd.offline.douga_shiboru": {
+      "label": "Video Shrinker",
+      "versionCode": 5,
+      "versionName": "1.5",
+      "apkUrl": "https://github.com/gutsmcd-cmd/dashboard/releases/download/apks-2026-11-04/Video-Shrinker.apk"
+    },
+    "io.github.gutsmcd.offline.gazou_shiboru": {
+      "label": "Shrink Image",
+      "versionCode": 5,
+      "versionName": "1.5",
+      "apkUrl": "https://github.com/gutsmcd-cmd/dashboard/releases/download/apks-2026-11-04/Shrink-Image.apk"
+    },
+    "io.github.gutsmcd.offline.giji_memo": {
+      "label": "Meeting Notes",
+      "versionCode": 5,
+      "versionName": "1.5",
+      "apkUrl": "https://github.com/gutsmcd-cmd/dashboard/releases/download/apks-2026-11-04/Meeting-Notes.apk"
+    },
+    "io.github.gutsmcd.offline.gomi_touban": {
+      "label": "Trash Duty",
+      "versionCode": 5,
+      "versionName": "1.5",
+      "apkUrl": "https://github.com/gutsmcd-cmd/dashboard/releases/download/apks-2026-11-04/Trash-Duty.apk"
+    },
+    "io.github.gutsmcd.offline.hakaru_dake": {
+      "label": "Just Time",
+      "versionCode": 5,
+      "versionName": "1.5",
+      "apkUrl": "https://github.com/gutsmcd-cmd/dashboard/releases/download/apks-2026-11-04/Just-Time.apk"
+    },
+    "io.github.gutsmcd.offline.iki_wo_suu": {
+      "label": "Breathe",
+      "versionCode": 5,
+      "versionName": "1.5",
+      "apkUrl": "https://github.com/gutsmcd-cmd/dashboard/releases/download/apks-2026-11-04/Breathe.apk"
+    },
+    "io.github.gutsmcd.offline.in_wo_osu": {
+      "label": "Stamp & Sign",
+      "versionCode": 5,
+      "versionName": "1.5",
+      "apkUrl": "https://github.com/gutsmcd-cmd/dashboard/releases/download/apks-2026-11-04/Stamp-and-Sign.apk"
+    },
+    "io.github.gutsmcd.offline.iroawase": {
+      "label": "Color Mix",
+      "versionCode": 5,
+      "versionName": "1.5",
+      "apkUrl": "https://github.com/gutsmcd-cmd/dashboard/releases/download/apks-2026-11-04/Color-Mix.apk"
+    },
+    "io.github.gutsmcd.offline.kaimono_memo": {
+      "label": "Shopping List",
+      "versionCode": 5,
+      "versionName": "1.5",
+      "apkUrl": "https://github.com/gutsmcd-cmd/dashboard/releases/download/apks-2026-11-04/Shopping-List.apk"
+    },
+    "io.github.gutsmcd.offline.kanban_kami": {
+      "label": "To-Do Board",
+      "versionCode": 5,
+      "versionName": "1.5",
+      "apkUrl": "https://github.com/gutsmcd-cmd/dashboard/releases/download/apks-2026-11-04/To-Do-Board.apk"
+    },
+    "io.github.gutsmcd.offline.keshigomu": {
+      "label": "Eraser",
+      "versionCode": 5,
+      "versionName": "1.5",
+      "apkUrl": "https://github.com/gutsmcd-cmd/dashboard/releases/download/apks-2026-11-04/Eraser.apk"
+    },
+    "io.github.gutsmcd.offline.kirinuki": {
+      "label": "Cutout",
+      "versionCode": 5,
+      "versionName": "1.5",
+      "apkUrl": "https://github.com/gutsmcd-cmd/dashboard/releases/download/apks-2026-11-04/Cutout.apk"
+    },
+    "io.github.gutsmcd.offline.kitchen_timer": {
+      "label": "Kitchen Timer",
+      "versionCode": 5,
+      "versionName": "1.5",
+      "apkUrl": "https://github.com/gutsmcd-cmd/dashboard/releases/download/apks-2026-11-04/Kitchen-Timer.apk"
+    },
+    "io.github.gutsmcd.offline.kukkiri": {
+      "label": "Photo Sharpener",
+      "versionCode": 5,
+      "versionName": "1.5",
+      "apkUrl": "https://github.com/gutsmcd-cmd/dashboard/releases/download/apks-2026-11-04/Photo-Sharpener.apk"
+    },
+    "io.github.gutsmcd.offline.last_copy": {
+      "label": "Last Copy",
+      "versionCode": 4,
+      "versionName": "1.4",
+      "apkUrl": "https://github.com/gutsmcd-cmd/dashboard/releases/download/apks-2026-11-04/last-copy.apk"
+    },
+    "io.github.gutsmcd.offline.long_shot": {
+      "label": "Long Shot",
+      "versionCode": 4,
+      "versionName": "1.4",
+      "apkUrl": "https://github.com/gutsmcd-cmd/dashboard/releases/download/apks-2026-11-04/Long-Shot.apk"
+    },
+    "io.github.gutsmcd.offline.loupe": {
+      "label": "Magnifier",
+      "versionCode": 5,
+      "versionName": "1.5",
+      "apkUrl": "https://github.com/gutsmcd-cmd/dashboard/releases/download/apks-2026-11-04/Magnifier.apk"
+    },
+    "io.github.gutsmcd.offline.me_no_taisou": {
+      "label": "Eye Rest",
+      "versionCode": 4,
+      "versionName": "1.4",
+      "apkUrl": "https://github.com/gutsmcd-cmd/dashboard/releases/download/apks-2026-11-04/Eye-Rest.apk"
+    },
+    "io.github.gutsmcd.offline.message_decoder": {
+      "label": "Message Decoder",
+      "versionCode": 2,
+      "versionName": "1.2",
+      "apkUrl": ""
+    },
+    "io.github.gutsmcd.offline.moji_kazoeru": {
+      "label": "Character Count",
+      "versionCode": 5,
+      "versionName": "1.5",
+      "apkUrl": "https://github.com/gutsmcd-cmd/dashboard/releases/download/apks-2026-11-04/Character-Count.apk"
+    },
+    "io.github.gutsmcd.offline.moji_nose": {
+      "label": "Text on Photo",
+      "versionCode": 5,
+      "versionName": "1.5",
+      "apkUrl": "https://github.com/gutsmcd-cmd/dashboard/releases/download/apks-2026-11-04/Text-on-Photo.apk"
+    },
+    "io.github.gutsmcd.offline.moms_photo_studio": {
+      "label": "Mom's Photo Studio",
+      "versionCode": 4,
+      "versionName": "1.4",
+      "apkUrl": "https://github.com/gutsmcd-cmd/dashboard/releases/download/apks-2026-11-04/Moms-Photo-Studio.apk"
+    },
+    "io.github.gutsmcd.offline.mosaic_ippatsu": {
+      "label": "Blur Out",
+      "versionCode": 5,
+      "versionName": "1.5",
+      "apkUrl": "https://github.com/gutsmcd-cmd/dashboard/releases/download/apks-2026-11-04/Blur-Out.apk"
+    },
+    "io.github.gutsmcd.offline.neon_skyway": {
+      "label": "Neon Skyway",
+      "versionCode": 7,
+      "versionName": "2.2.0",
+      "apkUrl": "https://github.com/gutsmcd-cmd/dashboard/releases/download/neon-skyway-2.2.0/neon-skyway-2.2.0.apk"
+    },
+    "io.github.gutsmcd.offline.night_audit": {
+      "label": "Night Audit",
+      "versionCode": 4,
+      "versionName": "1.4",
+      "apkUrl": "https://github.com/gutsmcd-cmd/dashboard/releases/download/apks-2026-11-04/night-audit.apk"
+    },
+    "io.github.gutsmcd.offline.one_tap_ask": {
+      "label": "One-Tap Ask",
+      "versionCode": 2,
+      "versionName": "1.2",
+      "apkUrl": ""
+    },
+    "io.github.gutsmcd.offline.onsei_nyuryoku": {
+      "label": "Voice Typing",
+      "versionCode": 5,
+      "versionName": "1.5",
+      "apkUrl": "https://github.com/gutsmcd-cmd/dashboard/releases/download/apks-2026-11-04/Voice-Typing.apk"
+    },
+    "io.github.gutsmcd.offline.osaka_takken": {
+      "label": "Osaka Real Estate Study",
+      "versionCode": 5,
+      "versionName": "1.5",
+      "apkUrl": "https://github.com/gutsmcd-cmd/dashboard/releases/download/apks-2026-11-04/Osaka-Real-Estate-Study.apk"
+    },
+    "io.github.gutsmcd.offline.pdf_ippatsu": {
+      "label": "PDF Joiner",
+      "versionCode": 5,
+      "versionName": "1.5",
+      "apkUrl": "https://github.com/gutsmcd-cmd/dashboard/releases/download/apks-2026-11-04/PDF-Joiner.apk"
+    },
+    "io.github.gutsmcd.offline.poco_a_poco": {
+      "label": "Poco a Poco",
+      "versionCode": 5,
+      "versionName": "1.5",
+      "apkUrl": "https://github.com/gutsmcd-cmd/dashboard/releases/download/apks-2026-11-04/Poco-a-Poco.apk"
+    },
+    "io.github.gutsmcd.offline.qr_card": {
+      "label": "QR Card",
+      "versionCode": 4,
+      "versionName": "1.4",
+      "apkUrl": "https://github.com/gutsmcd-cmd/dashboard/releases/download/apks-2026-11-04/QR-Card.apk"
+    },
+    "io.github.gutsmcd.offline.qr_ippatsu": {
+      "label": "QR Make & Scan",
+      "versionCode": 5,
+      "versionName": "1.5",
+      "apkUrl": "https://github.com/gutsmcd-cmd/dashboard/releases/download/apks-2026-11-04/QR-Make-and-Scan.apk"
+    },
+    "io.github.gutsmcd.offline.read_aloud": {
+      "label": "Read Aloud",
+      "versionCode": 5,
+      "versionName": "1.5",
+      "apkUrl": "https://github.com/gutsmcd-cmd/dashboard/releases/download/apks-2026-11-04/Read-Aloud.apk"
+    },
+    "io.github.gutsmcd.offline.rie_quest_3d": {
+      "label": "Rie Quest 3D",
+      "versionCode": 4,
+      "versionName": "1.4",
+      "apkUrl": "https://github.com/gutsmcd-cmd/dashboard/releases/download/apks-2026-11-04/rie-quest-3d.apk"
+    },
+    "io.github.gutsmcd.offline.rie_trip": {
+      "label": "Rie Trip",
+      "versionCode": 5,
+      "versionName": "1.5",
+      "apkUrl": "https://github.com/gutsmcd-cmd/dashboard/releases/download/apks-2026-11-04/Rie-Trip.apk"
+    },
+    "io.github.gutsmcd.offline.satto_memo": {
+      "label": "Quick Memo",
+      "versionCode": 5,
+      "versionName": "1.5",
+      "apkUrl": "https://github.com/gutsmcd-cmd/dashboard/releases/download/apks-2026-11-04/Quick-Memo.apk"
+    },
+    "io.github.gutsmcd.offline.shirley_picture_wishes": {
+      "label": "Picture Wishes for Mom",
+      "versionCode": 4,
+      "versionName": "1.4",
+      "apkUrl": "https://github.com/gutsmcd-cmd/dashboard/releases/download/apks-2026-11-04/Picture-Wishes-for-Mom.apk"
+    },
+    "io.github.gutsmcd.offline.space_learning_lab": {
+      "label": "Space Learning Lab",
+      "versionCode": 4,
+      "versionName": "1.4",
+      "apkUrl": "https://github.com/gutsmcd-cmd/dashboard/releases/download/apks-2026-11-04/Space-Learning-Lab.apk"
+    },
+    "io.github.gutsmcd.offline.spell_camera": {
+      "label": "Spell Check Camera",
+      "versionCode": 5,
+      "versionName": "1.5",
+      "apkUrl": "https://github.com/gutsmcd-cmd/dashboard/releases/download/apks-2026-11-04/Spell-Check-Camera.apk"
+    },
+    "io.github.gutsmcd.offline.tabi_no_mochimono": {
+      "label": "Trip Packing",
+      "versionCode": 5,
+      "versionName": "1.5",
+      "apkUrl": "https://github.com/gutsmcd-cmd/dashboard/releases/download/apks-2026-11-04/Trip-Packing.apk"
+    },
+    "io.github.gutsmcd.offline.tabi_no_phrase": {
+      "label": "Travel Phrases",
+      "versionCode": 5,
+      "versionName": "1.5",
+      "apkUrl": "https://github.com/gutsmcd-cmd/dashboard/releases/download/apks-2026-11-04/Travel-Phrases.apk"
+    },
+    "io.github.gutsmcd.offline.teikei_bun": {
+      "label": "My Common Phrases",
+      "versionCode": 5,
+      "versionName": "1.5",
+      "apkUrl": "https://github.com/gutsmcd-cmd/dashboard/releases/download/apks-2026-11-04/My-Common-Phrases.apk"
+    },
+    "io.github.gutsmcd.offline.three_things": {
+      "label": "Three Things",
+      "versionCode": 4,
+      "versionName": "1.4",
+      "apkUrl": "https://github.com/gutsmcd-cmd/dashboard/releases/download/apks-2026-11-04/Three-Things.apk"
+    },
+    "io.github.gutsmcd.offline.u74_garden": {
+      "label": "Sakura Matcha Garden",
+      "versionCode": 5,
+      "versionName": "1.5",
+      "apkUrl": "https://github.com/gutsmcd-cmd/dashboard/releases/download/apks-2026-11-04/Sakura-Matcha-Garden.apk"
+    },
+    "io.github.gutsmcd.offline.u74_picture_todo": {
+      "label": "Picture To-Do",
+      "versionCode": 5,
+      "versionName": "1.5",
+      "apkUrl": "https://github.com/gutsmcd-cmd/dashboard/releases/download/apks-2026-11-04/Picture-To-Do.apk"
+    },
+    "io.github.gutsmcd.offline.u74_songs": {
+      "label": "Study Songs (U74)",
+      "versionCode": 5,
+      "versionName": "1.5",
+      "apkUrl": "https://github.com/gutsmcd-cmd/dashboard/releases/download/apks-2026-11-04/Study-Songs-U74.apk"
+    },
+    "io.github.gutsmcd.offline.u74_summarize": {
+      "label": "Summarizer (U74)",
+      "versionCode": 5,
+      "versionName": "1.5",
+      "apkUrl": "https://github.com/gutsmcd-cmd/dashboard/releases/download/apks-2026-11-04/Summarizer-U74.apk"
+    },
+    "io.github.gutsmcd.offline.universe_74": {
+      "label": "Universe 74",
+      "versionCode": 2,
+      "versionName": "1.2",
+      "apkUrl": ""
+    },
+    "io.github.gutsmcd.offline.vine_night": {
+      "label": "Vine Night",
+      "versionCode": 4,
+      "versionName": "1.4",
+      "apkUrl": "https://github.com/gutsmcd-cmd/dashboard/releases/download/apks-2026-11-04/vine-night.apk"
+    },
+    "io.github.gutsmcd.offline.wakariyasuku": {
+      "label": "Make It Clear",
+      "versionCode": 2,
+      "versionName": "1.2",
+      "apkUrl": ""
+    },
+    "io.github.gutsmcd.offline.warikan": {
+      "label": "Split Bill",
+      "versionCode": 5,
+      "versionName": "1.5",
+      "apkUrl": "https://github.com/gutsmcd-cmd/dashboard/releases/download/apks-2026-11-04/Split-Bill.apk"
+    },
+    "io.github.gutsmcd.offline.yajirushi_ippatsu": {
+      "label": "Screenshot Arrows",
+      "versionCode": 5,
+      "versionName": "1.5",
+      "apkUrl": "https://github.com/gutsmcd-cmd/dashboard/releases/download/apks-2026-11-04/Screenshot-Arrows.apk"
+    },
+    "io.github.gutsmcd.offline.yakusu": {
+      "label": "Yakusu Translate Bookmarklet",
+      "versionCode": 2,
+      "versionName": "1.2",
+      "apkUrl": ""
+    },
+    "io.github.gutsmcd.offline.yomiage_ita": {
+      "label": "Simple Teleprompter",
+      "versionCode": 5,
+      "versionName": "1.5",
+      "apkUrl": "https://github.com/gutsmcd-cmd/dashboard/releases/download/apks-2026-11-04/Simple-Teleprompter.apk"
+    },
+    "io.github.gutsmcd.offline.zairyu_reminder": {
+      "label": "Residence Reminder",
+      "versionCode": 5,
+      "versionName": "1.5",
+      "apkUrl": "https://github.com/gutsmcd-cmd/dashboard/releases/download/apks-2026-11-04/Residence-Reminder.apk"
+    },
+    "io.github.gutsmcd.photototext": {
+      "label": "Photo to Text",
+      "versionCode": 4,
+      "versionName": "2.0.1",
+      "apkUrl": "https://github.com/gutsmcd-cmd/dashboard/releases/download/apks-2026-11-04/Photo-to-Text.apk"
+    }
+  }
+}
